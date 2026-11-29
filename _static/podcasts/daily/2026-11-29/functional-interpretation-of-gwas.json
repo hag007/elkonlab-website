@@ -1,0 +1,133 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "4b084604-6614-3c83-9565-689efe198965",
+  "6de9fde5-4f73-34a8-92ce-4f0cbcf457fd",
+  "cfd7cfa5-c90b-354b-9d67-fec2bb17d975",
+  "dd52a01e-6681-3a9f-a5e2-7e95c2797bdf",
+  "ffdb7e73-2053-3c38-8cb4-a026fd56f8c8"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-11-29",
+ "title": "Functional interpretation of GWAS · Sunday, November 29",
+ "seconds": 194.4,
+ "drive": "https://drive.google.com/open?id=1Q0FwRwPIi3FhQjaAdA0yUiJhkL7qLH49",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Sunday, November 29."
+  },
+  {
+   "t": 7.97,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS, where today's papers move from associations toward cell types and programs."
+  },
+  {
+   "t": 16.19,
+   "s": "B",
+   "text": "The headline is a bioRxiv preprint from the Zhang lab called THREAD. It asks whether GWAS risk is spread across coordinated groups of cell types, rather than pinned on a single cell type."
+  },
+  {
+   "t": 28.68,
+   "s": "A",
+   "text": "THREAD combines summary statistics with single-cell expression. It uses a Dirichlet process mixture over genes to split heritable risk into latent modules, and each module gets its own cell-subtype weights and an LD-aware likelihood."
+  },
+  {
+   "t": 43.58,
+   "s": "B",
+   "text": "In simulations, models with a single coefficient per cell type misassigned risk that was heterogeneous, while THREAD recovered the true programs. In Alzheimer's disease, schizophrenia and bipolar disorder, colorectal cancer and breast cancer, it found disease-specific multicellular programs that replicated and tracked clinical outcomes."
+  },
+  {
+   "t": 67.44,
+   "s": "A",
+   "text": "Promising, but it's a preprint, and the details of ancestry and replication aren't given here."
+  },
+  {
+   "t": 73.21,
+   "s": "B",
+   "text": "The second paper, from a Zhang lab in the Journal of Affective Disorders, traces shared liability between major depression and type 2 diabetes, from variants to tissues. It stacks many tools, from LDSC and MiXeR to spatial mapping and TWAS across 49 GTEx tissues."
+  },
+  {
+   "t": 93.95,
+   "s": "A",
+   "text": "The genetic correlation was modest and positive, yet most type 2 diabetes variants were estimated to be shared with depression. The authors report 112 shared loci and 536 shared TWAS genes, including FADS1 and SLIT1, and the strongest cross-trait TWAS correlation was in amygdala."
+  },
+  {
+   "t": 115.44,
+   "s": "B",
+   "text": "A modest correlation alongside heavy overlap is the interesting contrast. Still, TWAS genes are candidates, not proven causal genes."
+  },
+  {
+   "t": 125.56,
+   "s": "A",
+   "text": "Third, from the Jun lab in Oral Diseases: cis-eQTLs from 15 blood immune cell types were used as Mendelian randomization exposures against two oral cancer GWAS. Of 64 cell and gene pairs found in discovery, 45 replicated and 29 had colocalization support, enriched for T-cell activation."
+  },
+  {
+   "t": 148.4,
+   "s": "B",
+   "text": "In a similar spirit, the Xi lab in OMICS combined aortic eQTL Mendelian randomization with aneurysm GWAS from FinnGen, and prioritized MRTFB as protective and LINC00472 as risk-increasing."
+  },
+  {
+   "t": 166.41,
+   "s": "A",
+   "text": "And a Nature Reviews Neurology perspective from the Scholz lab argues that the X chromosome is underused in GWAS, and that sex-aware functional genomics can help explain sex differences in neurological risk."
+  },
+  {
+   "t": 180.72,
+   "s": "B",
+   "text": "The takeaway: interpretation is moving from single genes and cell types toward cell-specific and multicellular programs, but these findings still need experimental confirmation."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "THREAD: a Bayesian nonparametric framework for resolving polygenic risk into multicellular programs",
+     "authors": "Jiacheng Lou et al.",
+     "source": "bioRxiv",
+     "date": "2026-11-28",
+     "url": "https://doi.org/10.64898/2026.11.25.769208",
+     "start": 16.2
+    },
+    {
+     "title": "Aortic Gene Expression and Aortic Aneurysm Susceptibility: Genetic Associations and Tissue Expression Characteristics",
+     "authors": "G Su et al.",
+     "source": "OMICS: A Journal of Integrative Biology",
+     "date": "2026",
+     "url": "https://doi.org/10.1177/15578100261511711",
+     "start": 148.4
+    },
+    {
+     "title": "Shared genetic architecture of major depressive disorder and type 2 diabetes highlights a candidate axis linking stress and metabolism",
+     "authors": "Yuexiang Li et al.",
+     "source": "Journal of affective disorders",
+     "date": "2026-11-01",
+     "url": "https://doi.org/10.1016/j.jad.2026.122802"
+    },
+    {
+     "title": "Genetic analysis of the X chromosome in neurological disorders",
+     "authors": "Bryan J Traynor et al.",
+     "source": "Nature reviews. Neurology",
+     "date": "2026-11-27",
+     "url": "https://doi.org/10.1038/s41582-026-01264-1",
+     "start": 166.4
+    },
+    {
+     "title": "Blood Single-Cell eQTL Atlas Reveals Immune Cell-Specific Targets for Oral Cancer",
+     "authors": "Jiang Lin and Hou Jun",
+     "source": "Oral diseases",
+     "date": "2026",
+     "url": "https://doi.org/10.1111/odi.70589",
+     "start": 125.6
+    }
+   ]
+  }
+ ]
+}

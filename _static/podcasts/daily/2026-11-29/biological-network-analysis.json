@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2f93a0ef-c7df-3557-a33c-1ba0da23c81e",
+  "39b83b25-ed3f-3f41-b127-28ff7383454e"
+ ],
+ "topic": "Biological network analysis",
+ "slug": "biological-network-analysis",
+ "date": "2026-11-29",
+ "title": "Biological network analysis · Sunday, November 29",
+ "seconds": 160.3,
+ "drive": "https://drive.google.com/open?id=1UHvXKqXoLxqq23hiCoXyo1cV0EqM4ivp",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Biological network analysis, for Sunday, November 29."
+  },
+  {
+   "t": 7.76,
+   "s": "A",
+   "text": "Let's turn to Biological network analysis, where both new papers today build co-expression networks, and both are preprints on Research Square."
+  },
+  {
+   "t": 17.01,
+   "s": "B",
+   "text": "The first is from the Jones lab. The question is practical: what's the best way to build co-expression networks that predict gene function in eukaryotic pathogens and vectors? They used VEuPathDB RNA-seq data from seven genomes."
+  },
+  {
+   "t": 33.48,
+   "s": "A",
+   "text": "They compared preprocessing steps and three network methods: Pearson correlation, mutual rank, and WGCNA. Batch correction helped. All three methods predicted Gene Ontology terms about equally well, but mutual rank was best at recovering protein complexes."
+  },
+  {
+   "t": 50.58,
+   "s": "B",
+   "text": "The finding I like most is that a useful network needed only twenty to sixty samples. That matters for under-studied organisms with small expression compendia. They also showed a biological payoff: the Plasmodium falciparum network correctly pointed to PfABP as a modulator of ATP4."
+  },
+  {
+   "t": 72.54,
+   "s": "A",
+   "text": "The caveat is that one validated prediction is an example, not a systematic benchmark. And how well this works for organisms outside these seven still needs testing."
+  },
+  {
+   "t": 82.96,
+   "s": "B",
+   "text": "The second paper, from the Wang lab, applies WGCNA to human placenta. The authors pooled 339 placental transcriptomes from four public cohorts to find modules linked to pre-eclampsia and to the highest blood pressure before delivery."
+  },
+  {
+   "t": 100.65,
+   "s": "A",
+   "text": "A 543-gene module tracked higher systolic and diastolic pressure across the full cohort. But within pre-eclampsia cases alone, the association wasn't significant, so it may reflect differences between cases and controls more than a gradient within the disease."
+  },
+  {
+   "t": 118.31,
+   "s": "B",
+   "text": "In its favor, the module was preserved in external cohorts and was elevated in both pre-eclampsia and fetal growth restriction. That points to shared placental dysfunction rather than something specific to blood pressure. Still, this is a secondary analysis of heterogeneous public data, so batch effects deserve scrutiny."
+  },
+  {
+   "t": 139.65,
+   "s": "A",
+   "text": "That links straight back to the first paper, which found that batch correction measurably improves co-expression networks."
+  },
+  {
+   "t": 146.53,
+   "s": "B",
+   "text": "The takeaway: co-expression networks can work with modest sample sizes, but how you preprocess and correct for batch largely decides whether the modules you find are real biology."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Biological network analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/biological-network-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Optimising construction of co-expression networks for eukaryotic pathogens and vectors to infer gene function",
+     "authors": "Freyja Redmond et al.",
+     "source": "Research Square",
+     "date": "2026-11-27",
+     "url": "https://doi.org/10.21203/rs.3.rs-11882628/v1",
+     "start": 17.0
+    },
+    {
+     "title": "Placental co-expression signatures associated with pre-eclampsia and antenatal blood pressure: a multi-cohort secondary transcriptomic analysis",
+     "authors": "Qiang Li et al.",
+     "source": "Research Square",
+     "date": "2026-11-27",
+     "url": "https://doi.org/10.21203/rs.3.rs-11359900/v1",
+     "start": 83.0
+    }
+   ]
+  }
+ ]
+}

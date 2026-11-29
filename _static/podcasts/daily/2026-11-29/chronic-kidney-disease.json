@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "1a914f1b-a401-3858-bd0d-eb0f5ea71794",
+  "bad0f607-c2b5-31b8-b975-f9f52d90ab3d"
+ ],
+ "topic": "Chronic Kidney Disease",
+ "slug": "chronic-kidney-disease",
+ "date": "2026-11-29",
+ "title": "Chronic Kidney Disease · Sunday, November 29",
+ "seconds": 161.3,
+ "drive": "https://drive.google.com/open?id=1IsZr2XZwPC25pCTC8uyaB9P66N3s69zO",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Chronic Kidney Disease, for Sunday, November 29."
+  },
+  {
+   "t": 7.03,
+   "s": "A",
+   "text": "Let's turn to Chronic Kidney Disease, where both new papers focus on populations of African ancestry."
+  },
+  {
+   "t": 13.8,
+   "s": "B",
+   "text": "The first is from the Dos-Santos lab, in Kidney360. The question is whether APOL1 high-risk genotypes and sickle cell trait affect kidney disease in an Afro-Brazilian population from Bahia, Brazil."
+  },
+  {
+   "t": 28.85,
+   "s": "A",
+   "text": "They compared 889 newborns, as a population reference, with 424 patients who had biopsy-proven kidney disease. High-risk APOL1 genotypes were more common in the patients, at 4.7 percent versus 1.2 percent in the newborns."
+  },
+  {
+   "t": 46.74,
+   "s": "B",
+   "text": "The biopsies add a lot here. The high-risk genotypes went along with more chronic damage on histology, and the risk of progressing to kidney failure went up with the number of APOL1 risk alleles."
+  },
+  {
+   "t": 59.95,
+   "s": "A",
+   "text": "Sickle cell trait was also linked to worse outcomes, which is worth noting because both variants are common in people of African ancestry. Still, the patient group is modest and comes from a single region, so these estimates need replication."
+  },
+  {
+   "t": 74.93,
+   "s": "B",
+   "text": "The second paper is from the Henneman lab, in EBioMedicine. It's a longitudinal epigenome-wide association study in 274 Ghanaians from the Pros-RODAM cohort, 92 of whom developed chronic kidney disease."
+  },
+  {
+   "t": 91.26,
+   "s": "A",
+   "text": "The authors measured DNA methylation in blood at baseline and again about six years later, then linked it to RNA sequencing. The main signal for incident disease was at INF2, and the HLA-DPB1, ZFP57 and OR2T11 regions came up repeatedly."
+  },
+  {
+   "t": 110.22,
+   "s": "B",
+   "text": "They also found methylation linked to expression at ZFP57, HLA-DRB5 and SLC39A4, which points to immune and metabolic pathways. Very few epigenomic studies of kidney disease have been done in African populations, but 92 cases is a small number, and blood methylation may not reflect what happens in the kidney."
+  },
+  {
+   "t": 136.32,
+   "s": "A",
+   "text": "Together, the two papers look at risk in African-ancestry groups from two sides: inherited variants in Brazil and changes in methylation over time in Ghana."
+  },
+  {
+   "t": 146.67,
+   "s": "B",
+   "text": "The takeaway is that kidney disease genomics is finally reaching under-studied African-ancestry populations, but these early findings come from small samples and need larger studies to confirm them."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Chronic Kidney Disease",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/chronic-kidney-disease/papers.html",
+   "papers": [
+    {
+     "title": "APOL1 Risk Genotypes and Sickle Cell Trait are Associated with Kidney Disease Progression in an Afro-Brazilian Population",
+     "authors": "Dona Jeanne Alladagbin et al.",
+     "source": "Kidney360",
+     "date": "2026-10-08",
+     "url": "https://doi.org/10.34067/kid.0000001378",
+     "start": 13.8
+    },
+    {
+     "title": "Integrative analysis of genome-wide DNA methylation and gene expression profiles associated with incident chronic kidney disease: the longitudinal Pros-RODAM cohort study",
+     "authors": "Muhulo Muhau Mungamba et al.",
+     "source": "EBioMedicine",
+     "date": "2026-11-13",
+     "url": "https://doi.org/10.1016/j.ebiom.2026.106542",
+     "start": 74.9
+    }
+   ]
+  }
+ ]
+}

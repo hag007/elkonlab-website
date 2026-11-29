@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "7d73b243-b73f-35ac-855d-8d3426dc5638"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-11-29",
+ "title": "Integrated risk prediction · Sunday, November 29",
+ "seconds": 115.8,
+ "drive": "https://drive.google.com/open?id=1_14BHe7qfMN_vx5u4D3A7PzkKdi3enzA",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Sunday, November 29."
+  },
+  {
+   "t": 7.33,
+   "s": "A",
+   "text": "Let's turn to Integrated risk prediction. There's one paper today, on early-onset colorectal cancer."
+  },
+  {
+   "t": 13.55,
+   "s": "B",
+   "text": "It comes from the Spanish Early-Onset Colorectal Cancer Consortium and is published in the United European Gastroenterology Journal. It asks how much early-onset disease comes from single high-penetrance variants, and how much from the combined effect of many common ones."
+  },
+  {
+   "t": 31.69,
+   "s": "A",
+   "text": "They studied 101 consecutive patients from a Spanish cohort spread over several centres. Each patient had exome screening for pathogenic variants. Each also got a polygenic score built from 203 colorectal cancer risk variants."
+  },
+  {
+   "t": 47.23,
+   "s": "B",
+   "text": "About 14 percent carried a pathogenic variant, mostly in mismatch-repair genes. So a clear monogenic explanation turned up in a minority of patients."
+  },
+  {
+   "t": 58.59,
+   "s": "A",
+   "text": "Then there are the patients without a pathogenic variant. Roughly 15 percent of them had a polygenic score above the ninety-fifth percentile of controls."
+  },
+  {
+   "t": 68.05,
+   "s": "B",
+   "text": "And that's the interesting part. That rate is similar to what is seen in late-onset colorectal cancer, so high polygenic burden alone doesn't seem to set early-onset cases apart."
+  },
+  {
+   "t": 80.66,
+   "s": "A",
+   "text": "There are some cautions. A hundred and one patients is a small sample, and the cohort comes from one country, so it's an open question how this carries over to other populations and ancestries."
+  },
+  {
+   "t": 92.38,
+   "s": "B",
+   "text": "Still, the design is useful. Looking at both layers in the same patients shows what exome testing finds and what a polygenic score adds for the people it leaves unexplained."
+  },
+  {
+   "t": 104.62,
+   "s": "A",
+   "text": "The takeaway is that in early-onset colorectal cancer, monogenic and polygenic risk each account for only part of the picture, even when you combine them."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "High-Penetrance and Polygenic Germline Determinants of Early-Onset Colorectal Cancer: Insights From a Prospective Cohort",
+     "authors": "Hortensia Rivera et al.",
+     "source": "United European Gastroenterology Journal",
+     "date": "2026",
+     "url": "https://doi.org/10.1002/ueg2.70332",
+     "start": 13.6
+    }
+   ]
+  }
+ ]
+}

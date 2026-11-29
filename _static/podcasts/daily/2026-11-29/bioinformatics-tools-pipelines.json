@@ -1,0 +1,139 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "23572b50-2725-331d-a205-c47d25dce7d1",
+  "2d4fafac-e3af-3817-991b-15664a33ac7d",
+  "2ea98fca-54d7-3875-92a8-999e46af88dc",
+  "b542caf0-2c60-3acd-bc65-bba280303d0e",
+  "be002f3a-f8be-3cb4-adba-1878e7c22dbd"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-11-29",
+ "title": "Bioinformatics tools & pipelines · Sunday, November 29",
+ "seconds": 168.4,
+ "drive": "https://drive.google.com/open?id=1QejV9Zi_91E5CFfkTt3upZlhhrPyROrC",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Sunday, November 29."
+  },
+  {
+   "t": 8.12,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines, where reproducibility is the common thread today."
+  },
+  {
+   "t": 14.38,
+   "s": "B",
+   "text": "First is glycoRIP, a Research Square preprint from the Li lab. GlycoRNA sequencing studies have relied on project-specific code, with no formal enrichment test."
+  },
+  {
+   "t": 26.91,
+   "s": "A",
+   "text": "So the authors built a containerized Nextflow pipeline that turns immunoprecipitation and input FASTQ files into a ranked candidate table and an HTML report in one command, testing enrichment with edgeR."
+  },
+  {
+   "t": 41.7,
+   "s": "B",
+   "text": "Against a published gold standard, about 82 to 84 percent of known glycoRNAs were enriched as expected, versus roughly 55 to 58 percent under the null. On synthetic data it was perfect."
+  },
+  {
+   "t": 56.77,
+   "s": "A",
+   "text": "The gold standard result is the one to weigh, since synthetic data tends to flatter a method."
+  },
+  {
+   "t": 62.41,
+   "s": "B",
+   "text": "Next, SRAscout, a bioRxiv preprint from the Georgakopoulos-Soares lab, tackles messy SRA metadata. It indexes about 714,000 BioProjects and harmonizes attributes like tissue, cell line and treatment."
+  },
+  {
+   "t": 80.02,
+   "s": "A",
+   "text": "You can query by DOI, PubMed ID, free text or accession, and it returns harmonized metadata tables, ready-made ENA download scripts, and a public API."
+  },
+  {
+   "t": 91.83,
+   "s": "B",
+   "text": "Useful for assembling public cohorts, though there's no accuracy figure for the harmonization, so spot-check what it returns."
+  },
+  {
+   "t": 100.43,
+   "s": "A",
+   "text": "Third, in Genome Medicine, the Godmer lab used average nucleotide identity across 2,737 genomes to redraw boundaries in the Mycobacterium avium complex. They found 15 species-level clusters that agreed 99.9 percent with the GTDB toolkit."
+  },
+  {
+   "t": 120.39,
+   "s": "B",
+   "text": "Their k-mer classifiers reproduced those groups almost perfectly, and they released them as the MAC-Explorer web tool."
+  },
+  {
+   "t": 128.85,
+   "s": "A",
+   "text": "Briefly, WormIE, a bioRxiv preprint from the Richardson lab, gives C elegans researchers differential expression and enrichment that runs entirely in the browser, matching R almost exactly."
+  },
+  {
+   "t": 142.47,
+   "s": "B",
+   "text": "And a Malaria Journal review from the Menard lab compares Nextflow, Snakemake, WDL and Galaxy for Plasmodium falciparum surveillance, including the barriers in endemic settings."
+  },
+  {
+   "t": 156.06,
+   "s": "A",
+   "text": "The takeaway is that one-command, packaged tools are making analyses easier to reproduce, but how well they hold up against real gold standards is still the part to read closely."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "glycoRIP: a dedicated pipeline for statistical differential analysis of glycoRNA sequencing data",
+     "authors": "Wei Li",
+     "source": "Research Square",
+     "date": "2026-11-27",
+     "url": "https://doi.org/10.21203/rs.3.rs-11864092/v1",
+     "start": 14.4
+    },
+    {
+     "title": "WormIE: an Integrated Explorer for multi-source Caenorhabditis elegans annotations and transcriptomic data interpretation",
+     "authors": "S P Wijaya et al.",
+     "source": "bioRxiv",
+     "date": "2026-11-17",
+     "url": "https://doi.org/10.64898/2026.11.07.764304",
+     "start": 128.8
+    },
+    {
+     "title": "SRAscout: Semantic discovery of public sequencing data through harmonized SRA and BioProject metadata",
+     "authors": "D Grigoriadis et al.",
+     "source": "bioRxiv",
+     "date": "2026-11-17",
+     "url": "https://doi.org/10.64898/2026.11.15.766670",
+     "start": 62.4
+    },
+    {
+     "title": "MAC-explorer: bridging genome-based taxonomy and an identification tool for the Mycobacterium avium complex",
+     "authors": "C Poignon et al.",
+     "source": "Genome Medicine",
+     "date": "2026-10-10",
+     "url": "https://doi.org/10.1186/s13073-026-01783-y",
+     "start": 100.4
+    },
+    {
+     "title": "Workflow management systems and reproducible pipelines for Plasmodium falciparum genomic surveillance: tools, design principles and infrastructure challenges",
+     "authors": "C Igiraneza et al.",
+     "source": "Malaria Journal",
+     "date": "2026-09-05",
+     "url": "https://doi.org/10.1186/s12936-026-06123-4",
+     "start": 142.5
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "37f07dab-7e7b-3d6d-a653-ac0711fcf0d7",
+  "94089b34-2404-395e-8327-6fe78763e3b2",
+  "ce0e2f65-5117-3911-9e3c-8cf435f9a413",
+  "e1af9e14-4a88-3819-926c-f4887912539b"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2026-11-29",
+ "title": "Methylation risk prediction · Sunday, November 29",
+ "seconds": 170.6,
+ "drive": "https://drive.google.com/open?id=1F7b4UAyvfapZ1EyaDfblVw3PkopYec9W",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Sunday, November 29."
+  },
+  {
+   "t": 7.39,
+   "s": "A",
+   "text": "Let's turn to methylation risk prediction, where today's papers keep asking what a clock really measures."
+  },
+  {
+   "t": 13.56,
+   "s": "B",
+   "text": "First, a medRxiv preprint from the Curtius lab. They used a methylation clock built for Barrett's esophagus tissue on biopsies from three UK cohorts. The aim was to estimate when the lesion began and how long it existed before diagnosis."
+  },
+  {
+   "t": 30.38,
+   "s": "A",
+   "text": "The answer is surprisingly early. Estimated onset was around age thirty. The lesion had existed longer in patients with dysplasia or cancer."
+  },
+  {
+   "t": 39.39,
+   "s": "B",
+   "text": "The key number comes from their longitudinal cohort. If the lesion had existed for more than about twenty years, the odds of progressing to high-grade dysplasia or adenocarcinoma were twelve times higher."
+  },
+  {
+   "t": 53.25,
+   "s": "A",
+   "text": "That could help decide who needs closer surveillance. But it's a preprint, all the cohorts are British, and that odds ratio comes from a single longitudinal cohort. It needs replication before anyone changes how often patients get endoscopies."
+  },
+  {
+   "t": 68.51,
+   "s": "B",
+   "text": "Next, the Scheer lab in GeroScience offers a caution about blood clocks. They used Danish twins sampled ten years apart. The question was whether comparing each person with themselves over time removes the effect of changing blood cell composition."
+  },
+  {
+   "t": 85.07,
+   "s": "A",
+   "text": "It doesn't. Change in estimated leukocyte fractions explained up to forty-one percent of the variance in ten-year PhenoAge change. For the Horvath clock it explained much less, and a shift from lymphoid to myeloid cells replicated in other cohorts."
+  },
+  {
+   "t": 101.32,
+   "s": "B",
+   "text": "So the paper recommends reporting clock change both with and without adjustment for cell composition. Tissue clocks like the Barrett's one avoid this particular problem."
+  },
+  {
+   "t": 112.36,
+   "s": "A",
+   "text": "The Yaffe lab, in Neurology Genetics, combined telomere length, CausAge epigenetic age and mitochondrial DNA copy number in six hundred forty ADNI participants. On its own, epigenetic age was not associated with any outcome."
+  },
+  {
+   "t": 128.15,
+   "s": "B",
+   "text": "Older epigenetic age predicted poorer language performance only when mitochondrial copy number was higher. That interaction should be replicated before anyone reads much into it."
+  },
+  {
+   "t": 140.51,
+   "s": "A",
+   "text": "Briefly, a Campbell lab review in Clinical Epigenetics links faster epigenetic aging in breast cancer to estrogen exposure, BMI, breast density and pregnancy. It calls for longitudinal studies in ancestrally diverse cohorts."
+  },
+  {
+   "t": 156.29,
+   "s": "B",
+   "text": "The takeaway is that methylation clocks can carry real risk information, especially when measured in the affected tissue. In blood, though, you have to check how much of the signal is just changing cell types."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Leukocyte composition change persists through within-person differencing in ten-year blood methylation measures of aging",
+     "authors": "F Scheer",
+     "source": "GeroScience",
+     "date": "2026",
+     "url": "https://doi.org/10.1007/s11357-026-02672-3",
+     "start": 68.5
+    },
+    {
+     "title": "Molecular age of Barrett's esophagus indicates onset often occurs decades before diagnosis",
+     "authors": "Talita Oliveira et al.",
+     "source": "medRxiv",
+     "date": "2026-11-16",
+     "url": "https://doi.org/10.64898/2026.11.13.26367463",
+     "start": 13.6
+    },
+    {
+     "title": "Integrative Effects of Telomere Length, Epigenetic Age, and Mitochondrial DNA Abundance in Alzheimer Disease",
+     "authors": "Shea J Andrews et al.",
+     "source": "Neurology Genetics",
+     "date": "2026-11-24",
+     "url": "https://doi.org/10.1212/nxg.0000000000200455",
+     "start": 112.4
+    },
+    {
+     "title": "Breast cancer risk, epigenetic aging and DNA methylation clocks",
+     "authors": "Khalid B Mir et al.",
+     "source": "Clinical Epigenetics",
+     "date": "2026-09-05",
+     "url": "https://doi.org/10.1186/s13148-026-02238-2",
+     "start": 140.5
+    }
+   ]
+  }
+ ]
+}

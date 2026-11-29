@@ -1,0 +1,88 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "8ca8b9cf-8e17-3352-97a3-aa8348478d93"
+ ],
+ "topic": "Resources: GWASs",
+ "slug": "resources-gwass",
+ "date": "2026-11-29",
+ "title": "Resources: GWASs · Sunday, November 29",
+ "seconds": 120.9,
+ "drive": "https://drive.google.com/open?id=19k6TG5P2xrOoX5C1CP4jGfS6FQYH85mN",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: GWASs, for Sunday, November 29."
+  },
+  {
+   "t": 7.33,
+   "s": "A",
+   "text": "Let's turn to Resources: GWASs."
+  },
+  {
+   "t": 10.03,
+   "s": "B",
+   "text": "We have one paper today, from the Renthal lab in Neurology Genetics. It is a migraine genome-wide association study in the Million Veteran Program, run separately by sex and across four ancestry groups."
+  },
+  {
+   "t": 24.58,
+   "s": "A",
+   "text": "What is the scale? Migraine studies have mostly drawn on European-ancestry cohorts, so a multi-ancestry design is the part that caught my eye."
+  },
+  {
+   "t": 34.15,
+   "s": "B",
+   "text": "There are ninety thousand six hundred cases and about five hundred fifty-eight thousand controls. The authors ran association analyses within each ancestry and sex stratum, then combined them in a multi-ancestry meta-analysis."
+  },
+  {
+   "t": 50.03,
+   "s": "A",
+   "text": "And what did they find?"
+  },
+  {
+   "t": 51.7,
+   "s": "B",
+   "text": "Thirty-six lead variants, twelve of them new. They also report signals specific to particular ancestries or to one sex. Pathway analysis pointed to JAK STAT signaling and synaptic vesicle trafficking."
+  },
+  {
+   "t": 65.9,
+   "s": "A",
+   "text": "The sex-specific part is interesting in this cohort. Migraine is more common in women, but a veterans cohort is probably mostly men, so the female stratum may be much smaller."
+  },
+  {
+   "t": 76.92,
+   "s": "B",
+   "text": "Right, so I'd treat the sex-specific and ancestry-specific hits as leads until they replicate. The non-European strata are probably smaller too, and the summary doesn't say whether the new loci were replicated in an independent cohort."
+  },
+  {
+   "t": 92.8,
+   "s": "A",
+   "text": "Still, that's a useful resource. Summary statistics stratified by ancestry and sex are exactly what we'd want for fine-mapping or for testing how well polygenic scores transfer across groups."
+  },
+  {
+   "t": 105.31,
+   "s": "B",
+   "text": "The takeaway: large biobanks like the Million Veteran Program can add new migraine loci and ancestry-specific signals, but the stratified results need independent replication before we build on them."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: GWASs",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-gwass/papers.html",
+   "papers": [
+    {
+     "title": "A Multiancestry, Sex-Specific, Genome-Wide Association Study of Migraine in the Million Veteran Program",
+     "authors": "Xiao Michelle Androulakis et al.",
+     "source": "Neurology Genetics",
+     "date": "2026-11-20",
+     "url": "https://doi.org/10.1212/nxg.0000000000200458",
+     "start": 10.0
+    }
+   ]
+  }
+ ]
+}
