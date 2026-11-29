@@ -1,6 +1,6 @@
 # References
 
-683 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+684 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -463,9 +463,10 @@
 67. Zhaoyi Wu, Zhiying Yuan, Ruihuan Yang, et al.. A non-coding 2p24.2 variant confers susceptibility to non-syndromic orofacial cleft via FOXP2 condensate-mediated transcriptional regulation of MYCN. *Journal of genetics and genomics = Yi chuan xue bao*. 2026. doi: [10.1016/j.jgg.2026.11.007](https://doi.org/10.1016/j.jgg.2026.11.007) PMID: [43078426](https://pubmed.ncbi.nlm.nih.gov/43078426/)
 68. Chao Yan, Ruiyang He, Sara Fernandez, et al.. SPACE-Tag Enables High-Throughput Spatial Chromatin Profiling With CUT&Tag. *bioRxiv*. 2026. doi: [10.64898/2026.11.06.764689](https://doi.org/10.64898/2026.11.06.764689) PMID: [43060587](https://pubmed.ncbi.nlm.nih.gov/43060587/)
 69. Y Yang, M A Beer. A Framework for Identifying Determinants of Epigenomic State: Decoding Variable CTCF Occupancy and Contact Frequency. *bioRxiv*. 2026. doi: [10.64898/2026.11.25.769053](https://doi.org/10.64898/2026.11.25.769053)
-70. Lubna Younas, Mujahid Ali, Xinpei Zhang, et al.. Dosage compensation is regulated by segregated chromatin modules during development in Drosophila. *Molecular systems biology*. 2026. doi: [10.1038/s44320-026-00254-1](https://doi.org/10.1038/s44320-026-00254-1) PMID: [43058163](https://pubmed.ncbi.nlm.nih.gov/43058163/)
-71. Y Zhang, J Yuan, X Zeng, et al.. A human-accelerated enhancer rewires FOXC1-dependent skeletal development. *bioRxiv*. 2026. doi: [10.64898/2026.11.25.769351](https://doi.org/10.64898/2026.11.25.769351)
-72. Y Zhou, Y Wang, H Wang, et al.. A Super-Enhancer-Like Element and a Positive Feedback Loop Drive Ultra-High Expression of CCS for Red Pepper Ripening. *Plant Cell*. 2026. doi: [10.1093/plcell/koag364](https://doi.org/10.1093/plcell/koag364) PMID: [43066964](https://pubmed.ncbi.nlm.nih.gov/43066964/)
+70. Pingjin Yang, Zongmin Liang, Shusheng Zhu, et al.. Pharmacological disruption of the super-enhancer-PGC-1α/ERRα axis reverses oxidative-tolerant radioresistance in hepatocellular carcinoma stem cells. *International Immunopharmacology*. 2026. doi: [10.1016/j.intimp.2026.117732](https://doi.org/10.1016/j.intimp.2026.117732) PMID: [43103139](https://pubmed.ncbi.nlm.nih.gov/43103139/)
+71. Lubna Younas, Mujahid Ali, Xinpei Zhang, et al.. Dosage compensation is regulated by segregated chromatin modules during development in Drosophila. *Molecular systems biology*. 2026. doi: [10.1038/s44320-026-00254-1](https://doi.org/10.1038/s44320-026-00254-1) PMID: [43058163](https://pubmed.ncbi.nlm.nih.gov/43058163/)
+72. Y Zhang, J Yuan, X Zeng, et al.. A human-accelerated enhancer rewires FOXC1-dependent skeletal development. *bioRxiv*. 2026. doi: [10.64898/2026.11.25.769351](https://doi.org/10.64898/2026.11.25.769351)
+73. Y Zhou, Y Wang, H Wang, et al.. A Super-Enhancer-Like Element and a Positive Feedback Loop Drive Ultra-High Expression of CCS for Red Pepper Ripening. *Plant Cell*. 2026. doi: [10.1093/plcell/koag364](https://doi.org/10.1093/plcell/koag364) PMID: [43066964](https://pubmed.ncbi.nlm.nih.gov/43066964/)
 
 ## Hearing loss genetics
 
