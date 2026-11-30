@@ -71,6 +71,11 @@
       title="This paper in the topic's paper manager: move, remove, lab members (library server, password)">Manage 🔒</a>` : "";
   };
 
+  // ✨ Ask Claude: a new chat on claude.ai with the question started (the reader edits it before sending).
+  const askLink = (p, cls) => `<a class="${cls}" href="https://claude.ai/new?q=${encodeURIComponent(
+    `Ask about the paper "${p.title}"${p.doi ? ` (https://doi.org/${p.doi})` : ""}: `)}" target="_blank" rel="noopener"
+    title="Opens a new Claude chat with a question about this paper, ready to edit">✨ Ask Claude</a>`;
+
   function card(p, terms) {
     const meta = [p.authors.length > 3 ? p.authors.slice(0, 3).join(", ") + " et al." : p.authors.join(", "),
                   p.source, p.pub_date || p.year, p.impact != null ? `IF ≈ ${p.impact}` : ""].filter(Boolean).join(" · ");
@@ -100,7 +105,8 @@
                   ].filter(Boolean).join("");
     const links = [p.doi &&`<a href="https://doi.org/${encodeURI(p.doi)}" target="_blank" rel="noopener">DOI</a>`,
                    p.pmid && `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p.pmid)}/" target="_blank" rel="noopener">PubMed</a>`,
-                   p.arxiv && `<a href="https://arxiv.org/abs/${esc(p.arxiv)}" target="_blank" rel="noopener">arXiv</a>`].filter(Boolean).join("");
+                   p.arxiv && `<a href="https://arxiv.org/abs/${esc(p.arxiv)}" target="_blank" rel="noopener">arXiv</a>`,
+                   askLink(p, "pl-ask")].filter(Boolean).join("");
     const snip = snippet(p.abstract, terms);
     return `<div class="pl-card" id="paper-${esc(p.id)}">
       <h3>${p.doi ? `<a href="https://doi.org/${encodeURI(p.doi)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</h3>

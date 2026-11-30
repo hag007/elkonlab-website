@@ -107,6 +107,10 @@ window.plMembersDialog = window.plMembersDialog || function (url, title) {
     return url ? srv(url, "wn-edit", "Manage 🔒", "This paper in the topic's paper manager: move, remove, lab members (library server, password)") : "";
   };
 
+  // ✨ Ask Claude: a new chat on claude.ai with the question started (the reader edits it before sending).
+  const askLink = (p, cls) => `<a class="${cls}" href="https://claude.ai/new?q=${encodeURIComponent(
+    `Ask about the paper "${p.title}"${p.doi ? ` (https://doi.org/${p.doi})` : ""}: `)}" target="_blank" rel="noopener"
+    title="Opens a new Claude chat with a question about this paper, ready to edit">✨ Ask Claude</a>`;
   const clock = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
   const LICENSES = { cc_by: "CC BY", "cc-by": "CC BY", cc_by_nc: "CC BY-NC", "cc-by-nc": "CC BY-NC", cc_by_sa: "CC BY-SA",
                      "cc-by-sa": "CC BY-SA", cc_by_nc_sa: "CC BY-NC-SA", "cc-by-nc-sa": "CC BY-NC-SA", cc0: "CC0" };
@@ -135,6 +139,7 @@ window.plMembersDialog = window.plMembersDialog || function (url, title) {
         <div class="wn-gist">${esc(p.synopsis)}</div>
         <div class="wn-foot">${topics}<span class="wn-files">${[
           listen,
+          askLink(p, "wn-ask"),
           p.pdf_url && srv(p.pdf_url, "wn-pdf", "PDF 🔒", "Opens on the library server (password)"),
           suppLinks(p),
           p.files_url && (p.has_pdf ? srv(filesLink(p), "wn-edit", "Edit files", "Replace the PDF or add supplementary files (password)")
