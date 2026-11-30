@@ -1,4 +1,4 @@
-// The papers on the landing pages, as cards: newest additions first (each day's sync adds its papers at the top),
+// The papers on the landing pages, as cards: newest publications first (by publication date, not when added),
 // 100 at a time with "Show more", so no card ever drops off. Each card: a figure (openly licensed papers), the lab,
 // journal and date, a synopsis, and links: the paper's card on its topic's Papers page (highlighted), the podcast
 // moment, the PDF and files, Manage, and 👤 lab members (a small window on the library server, password). Calm on
@@ -165,9 +165,9 @@ window.plMembersDialog = window.plMembersDialog || function (url, title) {
   // no-cache: always ask the server whether the list changed (a quick 304 when it did not).
   fetch(base + "feed.json", { cache: "no-cache" }).then(r => r.json()).then(papers => {
     [...new Set(papers.flatMap(p => p.topics))].sort().forEach((f, i) => color[f] = i % 8);
-    // Newest additions first (each day's sync adds its papers at the top), then by publication date.
+    // Newest publications first (a paper with no publication date: when it was added), then newest additions.
     const inPage = papers.filter(p => !topic || p.topics.includes(topic))
-      .sort((a, b) => (b.added || "").localeCompare(a.added || "") || (b.date || "").localeCompare(a.date || ""));
+      .sort((a, b) => (b.date || "").localeCompare(a.date || "") || (b.added || "").localeCompare(a.added || ""));
     // The home page: filter by topic (several at once, like the Podcast page), remembered in this browser.
     const picked = new Set((() => { try { return JSON.parse(localStorage.getItem("pl-cards-topics") || "[]"); } catch { return []; } })()
       .filter(t => !topic && inPage.some(p => p.topics.includes(t))));
