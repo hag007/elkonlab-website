@@ -55,3 +55,26 @@ show up without downloading the skill again.
 > /papers-by-topic Fine mapping: how do the methods handle a mismatched LD reference?
 
 > /papers-by-topic PRS: which methods work best across ancestries?
+
+## /paper: ask about one paper
+
+The same again, but limited to **one paper** of the library. Name it by its title (or part of it), DOI, or first
+author and year; Claude finds it in the library in Google Drive, reads its PDF, and answers from that paper only
+(what it cites counts only as "the paper says…"). If the name fits several papers, it lists them to pick from.
+
+```{raw} html
+<p><a class="pl-edit-topics" href="_static/skills/paper.zip" download>⬇ Download paper.zip</a></p>
+```
+
+**Install:** as for /papers above, with `paper.zip`.
+
+**Use:**
+
+> /paper Excluded causal variants produce false discoveries in genetic fine-mapping: how large is the effect?
+
+> /paper 10.1038/s41588-026-02844-z: what data did they use?
+
+> /paper Tsuo 2026: what are the main limitations?
+
+Tip: each paper's **✨ Ask Claude** link on the website starts a chat with the paper's title and DOI filled in; put
+`/paper` in front to keep the answer to that paper.
