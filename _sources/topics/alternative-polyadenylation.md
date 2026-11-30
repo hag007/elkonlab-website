@@ -13,5 +13,5 @@
 
 ```{raw} html
 <div id="whats-new" data-days="90" data-max="10" data-fallback="3" data-folder="Alternative polyadenylation"></div>
-<script src="../_static/library/whatsnew.js?v=0485cbff"></script>
+<script src="../_static/library/whatsnew.js?v=a5a91eed"></script>
 ```

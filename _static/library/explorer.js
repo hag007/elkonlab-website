@@ -71,10 +71,10 @@
       title="This paper in the topic's paper manager: move, remove, lab members (library server, password)">Manage 🔒</a>` : "";
   };
 
-  // ✨ Ask Claude: a new chat on claude.ai with the question started (the reader edits it before sending).
+  // ✨ Ask Claude: a new chat on claude.ai started with the /paper skill and this paper (the reader adds the question).
   const askLink = (p, cls) => `<a class="${cls}" href="https://claude.ai/new?q=${encodeURIComponent(
-    `Ask about the paper "${p.title}"${p.doi ? ` (https://doi.org/${p.doi})` : ""}: `)}" target="_blank" rel="noopener"
-    title="Opens a new Claude chat with a question about this paper, ready to edit">✨ Ask Claude</a>`;
+    `/paper ${p.title}${p.doi ? ` (https://doi.org/${p.doi})` : ""}: `)}" target="_blank" rel="noopener"
+    title="Opens a new Claude chat about this paper (the /paper skill), ready for your question">✨ Ask Claude</a>`;
 
   function card(p, terms) {
     const meta = [p.authors.length > 3 ? p.authors.slice(0, 3).join(", ") + " et al." : p.authors.join(", "),

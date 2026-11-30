@@ -76,5 +76,5 @@ author and year; Claude finds it in the library in Google Drive, reads its PDF, 
 
 > /paper Tsuo 2026: what are the main limitations?
 
-Tip: each paper's **✨ Ask Claude** link on the website starts a chat with the paper's title and DOI filled in; put
-`/paper` in front to keep the answer to that paper.
+Each paper's **✨ Ask Claude** link on the website opens a claude.ai chat with `/paper`, the paper's title and DOI
+already typed in: add your question and send (needs this skill installed).

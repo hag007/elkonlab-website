@@ -107,10 +107,10 @@ window.plMembersDialog = window.plMembersDialog || function (url, title) {
     return url ? srv(url, "wn-edit", "Manage 🔒", "This paper in the topic's paper manager: move, remove, lab members (library server, password)") : "";
   };
 
-  // ✨ Ask Claude: a new chat on claude.ai with the question started (the reader edits it before sending).
+  // ✨ Ask Claude: a new chat on claude.ai started with the /paper skill and this paper (the reader adds the question).
   const askLink = (p, cls) => `<a class="${cls}" href="https://claude.ai/new?q=${encodeURIComponent(
-    `Ask about the paper "${p.title}"${p.doi ? ` (https://doi.org/${p.doi})` : ""}: `)}" target="_blank" rel="noopener"
-    title="Opens a new Claude chat with a question about this paper, ready to edit">✨ Ask Claude</a>`;
+    `/paper ${p.title}${p.doi ? ` (https://doi.org/${p.doi})` : ""}: `)}" target="_blank" rel="noopener"
+    title="Opens a new Claude chat about this paper (the /paper skill), ready for your question">✨ Ask Claude</a>`;
   const clock = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
   const LICENSES = { cc_by: "CC BY", "cc-by": "CC BY", cc_by_nc: "CC BY-NC", "cc-by-nc": "CC BY-NC", cc_by_sa: "CC BY-SA",
                      "cc-by-sa": "CC BY-SA", cc_by_nc_sa: "CC BY-NC-SA", "cc-by-nc-sa": "CC BY-NC-SA", cc0: "CC0" };
