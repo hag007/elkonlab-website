@@ -1,0 +1,111 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "4896736e-d28e-33a1-a390-2aa701f85c5a",
+  "9389d185-616e-33a3-9d68-396c0bb13be3",
+  "9ef232c8-69b0-3685-9b9d-fc96480bb6ea"
+ ],
+ "topic": "Non-coding variant effect prediction",
+ "slug": "non-coding-variant-effect-prediction",
+ "date": "2026-12-01",
+ "title": "Non-coding variant effect prediction · Tuesday, December 1",
+ "seconds": 170.0,
+ "drive": "https://drive.google.com/open?id=1ApFXsRTDE-reT1lnbj9jh083d5ee8yir",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Non-coding variant effect prediction, for Tuesday, December 1."
+  },
+  {
+   "t": 7.44,
+   "s": "A",
+   "text": "Let's turn to non-coding variant effect prediction, with three new papers today."
+  },
+  {
+   "t": 12.4,
+   "s": "B",
+   "text": "The first is a bioRxiv preprint from the Haerty lab. It asks whether models trained on well-studied model species can predict functional non-coding regions in species with little data. The authors trained and benchmarked convolutional neural network models on model species, then tested how well they transfer to other species."
+  },
+  {
+   "t": 35.02,
+   "s": "A",
+   "text": "Precision and recall across species were comparable to performance within a species. The main challenge was class imbalance, and filtering by conservation and by transcription factor motifs helped reduce it."
+  },
+  {
+   "t": 48.08,
+   "s": "B",
+   "text": "They then applied the approach to the cheetah and flagged putatively deleterious non-coding variants, some of them near fertility-related genes. These are predictions in a non-model species, so they still need functional follow-up."
+  },
+  {
+   "t": 63.39,
+   "s": "A",
+   "text": "The second paper, from the Saykin lab in Cell Reports, used AlphaGenome to score about 9,900 rare variants in 85 Alzheimer's disease genes. The variants come from 24,595 participants in the Alzheimer's Disease Sequencing Project."
+  },
+  {
+   "t": 82.13,
+   "s": "B",
+   "text": "Variants with a high predicted impact on RNA-seq were more often enriched in cases, with an equivalent odds ratio of about 1.37. CAGE and histone ChIP predictions pointed the same way, and the direction held in an independent replication cohort."
+  },
+  {
+   "t": 101.64,
+   "s": "A",
+   "text": "The caveat matters, though. Effects per variant were small and did not hold up when variants were clustered by gene. So the scores capture a shift at the population level and don't work as a classifier for individual variants."
+  },
+  {
+   "t": 114.15,
+   "s": "B",
+   "text": "That raises the question of how we benchmark these models at all. The third paper, a bioRxiv preprint from the Wang lab, argues that standard benchmarks mix cis-regulatory effects with trans-acting and environmental variation."
+  },
+  {
+   "t": 130.73,
+   "s": "A",
+   "text": "To isolate cis effects, the authors compare the two haplotypes within each individual, using GTEx and MAGE data. In this framework, Enformer, Borzoi and AlphaGenome perform much better, without any fine-tuning."
+  },
+  {
+   "t": 144.18,
+   "s": "B",
+   "text": "That suggests standard benchmarks may understate how well these models predict personal regulatory effects. It could also give a cleaner yardstick for disease applications like the Alzheimer's study, though this paper is still a preprint."
+  },
+  {
+   "t": 158.95,
+   "s": "A",
+   "text": "The takeaway is that sequence-to-function models are proving useful across species and in disease cohorts, but how we benchmark them strongly shapes how good they look."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Non-coding variant effect prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/non-coding-variant-effect-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Machine learning applications to predict functional non-coding regions in non-model species",
+     "authors": "Jessica Peers et al.",
+     "source": "bioRxiv",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.64898/2026.11.27.767885",
+     "start": 12.4
+    },
+    {
+     "title": "Case-enriched rare variants in Alzheimer's disease show higher predicted regulatory impact",
+     "authors": "Taeho Jo et al.",
+     "source": "Cell Reports",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.celrep.2026.118374",
+     "start": 63.4
+    },
+    {
+     "title": "Haplotype-resolved expression provides a cis-specific benchmark for sequence-to-function models",
+     "authors": "Zhuoran Xu et al.",
+     "source": "bioRxiv",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.64898/2026.11.27.769793",
+     "start": 114.2
+    }
+   ]
+  }
+ ]
+}

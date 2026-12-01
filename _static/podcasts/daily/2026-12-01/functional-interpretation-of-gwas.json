@@ -1,0 +1,120 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "0f1abe37-6cbe-3587-9c94-1b2092b2553d",
+  "a2dc3d07-bf08-341f-bcd3-f075213030ea",
+  "be4538cf-b092-335e-97fb-1adf6f930f1f",
+  "c09de61e-d182-315b-a371-ebd965c0d691"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-01",
+ "title": "Functional interpretation of GWAS · Tuesday, December 1",
+ "seconds": 164.3,
+ "drive": "https://drive.google.com/open?id=1K7TL0DL3jlRreAelrjRH6uH3xQf_IG5K",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Tuesday, December 1."
+  },
+  {
+   "t": 7.56,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS, where today's theme is moving from loci to genes and drug targets."
+  },
+  {
+   "t": 15.33,
+   "s": "B",
+   "text": "The strongest paper is from the Cai lab in EBioMedicine. It asks which genes explain the roughly one hundred known lung cancer GWAS loci. The authors trained lung tissue expression models on 314 in-house samples plus 466 from GTEx."
+  },
+  {
+   "t": 34.71,
+   "s": "A",
+   "text": "They applied those models to a GWAS of about fifty-five thousand cases. Then they followed up with colocalization, SMR, knockdowns and cell-type-specific colocalization. They report 109 risk genes, 71 of them new, and 22 likely causal ones."
+  },
+  {
+   "t": 51.58,
+   "s": "B",
+   "text": "Seven of those genes colocalized in specific cell types, including alveolar type one and two cells, dendritic cells and NK cells. Seventeen are targets of approved or late-stage drugs."
+  },
+  {
+   "t": 65.26,
+   "s": "A",
+   "text": "The Zhang lab, in CNS Neuroscience and Therapeutics, takes a protein angle on Alzheimer's disease. They ran a two-stage pQTL Mendelian randomization with Icelandic and Fenland plasma proteomes, checked with colocalization and reverse MR."
+  },
+  {
+   "t": 82.01,
+   "s": "B",
+   "text": "The authors nominate eight proteins, including ACE, PACAP, PILRA and GRID2, where genetically higher levels go with lower risk. Bulk and single-cell brain data support some of them, such as PILRA in microglia, and three are targets of approved drugs."
+  },
+  {
+   "t": 100.22,
+   "s": "A",
+   "text": "Plasma is only a proxy for the brain, so I'd give the most weight to that single-cell support."
+  },
+  {
+   "t": 105.95,
+   "s": "B",
+   "text": "The Yang lab, in Clinics, ran SMR on myocardial infarction GWAS from FinnGen and UK Biobank using blood expression, methylation and protein QTLs. DDR1 is supported at the methylation and expression levels but not the protein level, and the genes are enriched for pathways linked to fibrotic remodelling."
+  },
+  {
+   "t": 130.1,
+   "s": "A",
+   "text": "And the Song lab, in Odontology, screened about forty-five hundred druggable genes for periodontitis, and only MMP25 passed every test, though a PheWAS flagged possible off-target links."
+  },
+  {
+   "t": 143.81,
+   "s": "B",
+   "text": "Three of these four studies rely on blood QTLs. The lung study shows what you gain from matched tissue and cell-type resolution."
+  },
+  {
+   "t": 152.44,
+   "s": "A",
+   "text": "The takeaway is that QTL-based target nomination is now routine, but the strongest results pair the right tissue with colocalization and experimental follow-up."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Identification of genetically supported therapeutic target genes for periodontitis through systematic druggable genome-wide Mendelian randomization",
+     "authors": "Zhong-Wei Cheng et al.",
+     "source": "Odontology",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.1007/s10266-026-01629-4",
+     "start": 130.1
+    },
+    {
+     "title": "Blood-derived genetic marker associated with myocardial infarction: a multi-omics SMR analysis",
+     "authors": "Yapan Yang et al.",
+     "source": "Clinics (Sao Paulo, Brazil)",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.clinsp.2026.101244",
+     "start": 34.7
+    },
+    {
+     "title": "Integrative Proteogenomics and Mendelian Randomization Analysis Identified Plasma Druggable Proteins in Alzheimer's Disease",
+     "authors": "Ting Wang et al.",
+     "source": "CNS neuroscience & therapeutics",
+     "date": "2026",
+     "url": "https://doi.org/10.1002/cns.71289",
+     "start": 65.3
+    },
+    {
+     "title": "Susceptibility genes and drug targets underlying lung cancer risk: a lung tissue-based transcriptome-wide association study",
+     "authors": "Shuai Xu et al.",
+     "source": "EBioMedicine",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.ebiom.2026.106562",
+     "start": 15.3
+    }
+   ]
+  }
+ ]
+}
