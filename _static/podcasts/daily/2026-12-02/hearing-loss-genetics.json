@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "5e5d6a26-71d5-35cf-9de1-bce74a66f51b"
+ ],
+ "topic": "Hearing loss genetics",
+ "slug": "hearing-loss-genetics",
+ "date": "2026-12-02",
+ "title": "Hearing loss genetics · Wednesday, December 2",
+ "seconds": 101.5,
+ "drive": "https://drive.google.com/open?id=1qIstE7UNUPeql6ws5KXUbzMkbbx6IM5n",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Hearing loss genetics, for Wednesday, December 2."
+  },
+  {
+   "t": 6.46,
+   "s": "A",
+   "text": "Let's turn to Hearing loss genetics. Today there's one paper, from the Kelley lab in The Journal of Neuroscience, asking which genes act downstream of Atoh1 as cochlear hair cells develop."
+  },
+  {
+   "t": 18.01,
+   "s": "B",
+   "text": "Atoh1 is the master regulator here, since without it hair cells don't form. The authors ran RNA-seq on embryonic cochlear epithelia from Atoh1 knockout and wild-type mice and found 155 genes that went down in the knockouts."
+  },
+  {
+   "t": 35.94,
+   "s": "A",
+   "text": "What surprised me is that about half of those genes weren't previously known to be expressed in the cochlea at all. They checked several of them with single-molecule FISH, so it isn't just a list from sequencing."
+  },
+  {
+   "t": 47.81,
+   "s": "B",
+   "text": "Then they knocked out a few candidates. Two hair-cell genes, Tafa3 and Slc52a3, gave no auditory phenotype, which is interesting because Slc52a3 is already a known human hearing-loss gene."
+  },
+  {
+   "t": 64.48,
+   "s": "A",
+   "text": "That's a useful reminder that a gene being expressed downstream of Atoh1 doesn't make it essential for hearing in the mouse. The clearest result was Myt1. Losing it gave extra hair cells and extra supporting cells, and it changed Notch signaling."
+  },
+  {
+   "t": 79.19,
+   "s": "B",
+   "text": "So Myt1 looks like it plays a part in patterning the cochlea. Keep in mind this is all embryonic mouse work, so how it carries over to human hearing loss is still open."
+  },
+  {
+   "t": 90.42,
+   "s": "A",
+   "text": "The takeaway: this Atoh1 target list turns up many genes new to the cochlea, and Myt1 stands out as a candidate regulator of cochlear patterning."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Hearing loss genetics",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/hearing-loss-genetics/papers.html",
+   "papers": [
+    {
+     "title": "Analysis of transcriptional changes in the embryonic mouse cochlea in the absence of Atoh1",
+     "authors": "Elizabeth Carroll Driver et al.",
+     "source": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+     "date": "2026",
+     "url": "https://doi.org/10.1523/jneurosci.1011-26.2026",
+     "start": 6.5
+    }
+   ]
+  }
+ ]
+}

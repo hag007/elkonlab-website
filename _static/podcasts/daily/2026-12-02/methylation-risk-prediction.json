@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2083e940-4891-3178-9272-769f58fa881a",
+  "d0da9ad8-7ebf-3955-8463-3f0d0ea686b7"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2026-12-02",
+ "title": "Methylation risk prediction · Wednesday, December 2",
+ "seconds": 127.9,
+ "drive": "https://drive.google.com/open?id=1SsezVYF4IyGhxtoyQQuG6xGqWQnLjukO",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Wednesday, December 2."
+  },
+  {
+   "t": 6.88,
+   "s": "A",
+   "text": "Let's turn to methylation risk prediction. Today both papers are about epigenetic aging clocks, and one asks a fairly direct prediction question."
+  },
+  {
+   "t": 16.04,
+   "s": "B",
+   "text": "That one is from the Karaoğlu lab, in the European Spine Journal. The question is whether biological aging clocks are linked to low back pain and functional limitation in older adults."
+  },
+  {
+   "t": 28.59,
+   "s": "A",
+   "text": "They used 2,053 NHANES adults aged 50 and over. They tested eight epigenetic clocks, three clinical clocks built from routine measurements, and telomere measures."
+  },
+  {
+   "t": 39.5,
+   "s": "B",
+   "text": "The result is mostly null. After correction, no clock was associated with low back pain, and none improved discrimination beyond routine variables."
+  },
+  {
+   "t": 50.22,
+   "s": "A",
+   "text": "The one exception was DunedinPoAm, a pace of aging measure, which was associated with functional limitation. It's worth noting that the signal came from a rate-of-aging clock and not from the age-estimate clocks."
+  },
+  {
+   "t": 63.22,
+   "s": "B",
+   "text": "A caveat: we only have the summary, so we don't know effect sizes. NHANES is also cross-sectional, so the study can't say which comes first."
+  },
+  {
+   "t": 72.68,
+   "s": "A",
+   "text": "The second paper is a narrative review from the Chen lab in Biogerontology. It grades epigenetic, proteomic and metabolomic clocks on an evidence-maturity scale, asking whether they could serve as endpoints in intervention trials."
+  },
+  {
+   "t": 87.47,
+   "s": "B",
+   "text": "It finds that GrimAge and DunedinPACE have the strongest links to mortality and multimorbidity. That fits the spine result, where the pace-of-aging clock was the only one with a signal."
+  },
+  {
+   "t": 99.66,
+   "s": "A",
+   "text": "But the review also finds that different clocks respond differently to the same intervention. It concludes that no clock is ready to be a surrogate endpoint in registration trials."
+  },
+  {
+   "t": 110.38,
+   "s": "B",
+   "text": "So pick the clock deliberately, and don't expect any of them to stand in for a clinical outcome yet."
+  },
+  {
+   "t": 116.62,
+   "s": "A",
+   "text": "The takeaway: pace-of-aging methylation clocks show the most consistent signals, but neither paper shows that clocks add predictive value beyond routine measures."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Low back pain, disability, and biological aging: routinely measurable clinical clocks versus epigenetic clocks (NHANES)",
+     "authors": "Adil Can Karaoğlu",
+     "source": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.1007/s00586-026-10546-7",
+     "start": 16.0
+    },
+    {
+     "title": "Circulating biological age biomarkers for evaluating aging intervention effects",
+     "authors": "Zhirun Wang and Xue Chen",
+     "source": "Biogerontology",
+     "date": "2026",
+     "url": "https://doi.org/10.1007/s10522-026-10548-4",
+     "start": 72.7
+    }
+   ]
+  }
+ ]
+}

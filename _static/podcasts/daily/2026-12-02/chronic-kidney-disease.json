@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "a0cb3727-edeb-3dc6-934f-21637131a2f0",
+  "dccef9e7-5600-364d-9b30-e6502fd14cd5"
+ ],
+ "topic": "Chronic Kidney Disease",
+ "slug": "chronic-kidney-disease",
+ "date": "2026-12-02",
+ "title": "Chronic Kidney Disease · Wednesday, December 2",
+ "seconds": 137.9,
+ "drive": "https://drive.google.com/open?id=1Fh8RbHG7gqRShvs4vLhna9BhPBPNPk4j",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Chronic Kidney Disease, for Wednesday, December 2."
+  },
+  {
+   "t": 6.48,
+   "s": "A",
+   "text": "Let's turn to Chronic Kidney Disease, with two papers from opposite ends of the genetic spectrum."
+  },
+  {
+   "t": 12.48,
+   "s": "B",
+   "text": "The first, from the Wang lab in Renal Failure, is a genome-wide association study in Chinese stroke survivors who also have type 2 diabetes. Kidney disease was defined by estimated glomerular filtration rate and albumin-to-creatinine ratio, with 1,089 cases and 2,230 controls."
+  },
+  {
+   "t": 36.58,
+   "s": "A",
+   "text": "They found three loci at suggestive significance. The strongest was a variant in BICD1, which the authors checked in two external cohorts and annotated in silico."
+  },
+  {
+   "t": 46.91,
+   "s": "B",
+   "text": "They also built a kidney disease polygenic score from the same cohort. In an exploratory analysis, a higher score was linked to worse disability one year after stroke."
+  },
+  {
+   "t": 58.4,
+   "s": "A",
+   "text": "That link between kidney risk and stroke recovery is interesting, but I'd be cautious. About three thousand people is small for this kind of study, the hits are suggestive rather than genome-wide significant, and a score built and tested in the same cohort may be overfitted."
+  },
+  {
+   "t": 75.0,
+   "s": "B",
+   "text": "The population is also narrow, so we don't know if this holds in other ancestries or in people who haven't had a stroke. The second paper, from the Salah lab in Pediatric Nephrology, is a single case report."
+  },
+  {
+   "t": 89.13,
+   "s": "A",
+   "text": "A nine-month-old from a consanguineous family had nephritic-nephrotic syndrome, acute kidney injury and immune dysregulation. Exome sequencing found a novel homozygous variant in the SH2 domain of ZAP70."
+  },
+  {
+   "t": 104.18,
+   "s": "B",
+   "text": "It's classified as a variant of uncertain significance. The authors propose ZAP-70 deficiency as an immune-mediated cause of glomerular disease in infants, but no biopsy was done and causality is unproven."
+  },
+  {
+   "t": 120.43,
+   "s": "A",
+   "text": "So it's worth keeping in mind for infants who have both glomerular disease and immune features, until more families are reported."
+  },
+  {
+   "t": 128.67,
+   "s": "B",
+   "text": "One is a common-variant signal and the other a rare candidate gene, and both are leads that still need replication."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Chronic Kidney Disease",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/chronic-kidney-disease/papers.html",
+   "papers": [
+    {
+     "title": "Genome-wide association study of chronic kidney disease in stroke survivors with type 2 diabetes",
+     "authors": "Yu Wu et al.",
+     "source": "Ren Fail",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.1080/0886022x.2026.2766678",
+     "start": 12.5
+    },
+    {
+     "title": "A novel homozygous ZAP70 variant presenting as infantile nephritic-nephrotic syndrome with multisystem immune dysregulation",
+     "authors": "Bassil Leghrouz et al.",
+     "source": "Pediatr Nephrol",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.1007/s00467-026-07632-9",
+     "start": 75.0
+    }
+   ]
+  }
+ ]
+}

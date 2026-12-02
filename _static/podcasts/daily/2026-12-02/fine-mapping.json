@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "0e155fcc-d053-37e8-a2c8-415e8db57f8e"
+ ],
+ "topic": "Fine mapping",
+ "slug": "fine-mapping",
+ "date": "2026-12-02",
+ "title": "Fine mapping · Wednesday, December 2",
+ "seconds": 105.6,
+ "drive": "https://drive.google.com/open?id=1PVZ63o1XJk0yEDg1BVi_Xwa0eBgurWR2",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Fine mapping, for Wednesday, December 2."
+  },
+  {
+   "t": 5.88,
+   "s": "A",
+   "text": "Let's turn to Fine mapping, where we have one new preprint today."
+  },
+  {
+   "t": 9.71,
+   "s": "B",
+   "text": "It's from the Chen lab, posted on bioRxiv. Their question is a practical one: in multi-ancestry fine-mapping, can reference linkage disequilibrium panels stand in for in-sample LD when the in-sample data aren't available?"
+  },
+  {
+   "t": 25.74,
+   "s": "A",
+   "text": "That happens all the time, because consortia often share summary statistics but not genotypes. So how did they test it?"
+  },
+  {
+   "t": 33.4,
+   "s": "B",
+   "text": "They used a published schizophrenia fine-mapping study that had in-sample LD as the benchmark. Then they reran multi-ancestry fine-mapping with carefully chosen reference panels and checked how closely the results matched."
+  },
+  {
+   "t": 48.37,
+   "s": "A",
+   "text": "And the headline numbers?"
+  },
+  {
+   "t": 50.1,
+   "s": "B",
+   "text": "Ancestry-aware methods using reference LD recovered the same top variant at 83 to 92 percent of loci. Methods that used merged LD managed only 50 to 69 percent. Precision was similar across the two."
+  },
+  {
+   "t": 66.5,
+   "s": "A",
+   "text": "So the gap comes from modeling LD separately for each ancestry, not from the reference panel itself. A few caveats, though. It's a preprint, the benchmark is a single trait, and the panels were carefully chosen, so a casually picked panel might not do as well."
+  },
+  {
+   "t": 82.4,
+   "s": "B",
+   "text": "Agreed. It's also benchmarked against one in-sample analysis, so I'd want to see the same result for other traits and ancestry mixes."
+  },
+  {
+   "t": 91.69,
+   "s": "A",
+   "text": "The takeaway: if in-sample LD isn't available, ancestry-aware fine-mapping with well-matched reference panels looks like a reasonable substitute, and merging LD across ancestries does not."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Fine mapping",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/fine-mapping/papers.html",
+   "papers": [
+    {
+     "title": "An empirical benchmark of reference linkage disequilibrium for multi-ancestry fine-mapping",
+     "authors": "Qin He et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-01",
+     "url": "https://doi.org/10.64898/2026.11.30.770261",
+     "start": 9.7
+    }
+   ]
+  }
+ ]
+}

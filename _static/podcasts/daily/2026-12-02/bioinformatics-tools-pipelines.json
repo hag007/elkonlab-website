@@ -1,0 +1,156 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "1c3b2f6a-9d47-31e1-a267-87963acb74bf",
+  "57d8e0ef-70e0-3e79-ab79-f5b1ecc4f09d",
+  "79ceb061-fb8d-3bf4-a00b-fd2fa3498864",
+  "85a2ffa3-af2a-3d77-805c-c754721ad073",
+  "ad0acfba-52df-3163-b114-b2aed0d53d6c",
+  "b8c8632f-03c2-3cca-b0c9-a29ffab73c71",
+  "de8ccb65-14df-36cf-8b22-e0433c0b3a82",
+  "fcc0ded8-f272-33c7-a407-08177f961971"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-02",
+ "title": "Bioinformatics tools & pipelines · Wednesday, December 2",
+ "seconds": 169.9,
+ "drive": "https://drive.google.com/open?id=1jePP_9-bt1ro8ogZh8O1_tRmFFDNxDJu",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Wednesday, December 2."
+  },
+  {
+   "t": 7.65,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines, where today's theme is making standard analyses reproducible."
+  },
+  {
+   "t": 14.83,
+   "s": "B",
+   "text": "First, from the Broin lab in Bioinformatics: nf-hlamajority. Majority voting across HLA typers was known to beat any single tool, but nobody had built a pipeline for it. This Nextflow pipeline runs four typers and takes the majority call for each class one gene."
+  },
+  {
+   "t": 34.5,
+   "s": "A",
+   "text": "It reached about ninety-nine percent accuracy for HLA-A, B and C on 1000 Genomes exomes, and it's built into the LENS neoantigen pipeline. Since HLA diversity varies across populations, it's worth checking accuracy by ancestry."
+  },
+  {
+   "t": 51.41,
+   "s": "B",
+   "text": "Next, from the Ralser lab on bioRxiv: PrePAIReD, for mass-spec proteomics. Batch correction there has no community standard. This suite offers forty-four methods for imputation, batch correction and summarisation, with full provenance tracking."
+  },
+  {
+   "t": 68.48,
+   "s": "A",
+   "text": "On COVID-19 plasma and cell-line data, it removed technical artefacts while keeping the biological signal. It's a preprint, though, and with forty-four options you still have to choose wisely."
+  },
+  {
+   "t": 80.55,
+   "s": "B",
+   "text": "The third is close to our own work: exploreSE from the Billmann lab, also a preprint. It's an R package and Shiny app that lets wet-lab and clinician scientists explore RNA-seq results without much coding."
+  },
+  {
+   "t": 95.53,
+   "s": "A",
+   "text": "It overlays genes backed by human genetic evidence, from GWAS, rare-variant burden tests and monogenic disease, so collaborators can quickly see which hits have genetic support."
+  },
+  {
+   "t": 107.53,
+   "s": "B",
+   "text": "Briefly, the Lombardi lab's mETHYLotest brings array, short-read and long-read methylation analysis into one R package. The Amendola lab's GENETH'OFF is a one-command Snakemake workflow for finding CRISPR off-target sites."
+  },
+  {
+   "t": 123.86,
+   "s": "A",
+   "text": "The Hofmockel lab's SAMWISE is a Nextflow workflow from short reads to metagenome-assembled genomes. And the Sharma lab's rRNA database covers about five thousand genomes; in Vibrio, using 16S, 23S and 5S together resolved species better than 16S alone."
+  },
+  {
+   "t": 143.39,
+   "s": "B",
+   "text": "Last, the Hoehn lab's SIRUP preprint combines spatial B and T cell receptor repertoires with spatial transcriptomics. In myasthenia gravis it found thymic B-cell clones still in the blood a year after thymectomy."
+  },
+  {
+   "t": 158.86,
+   "s": "A",
+   "text": "The takeaway: Nextflow, Snakemake and Shiny are fast becoming the standard way to ship reproducible methods, but each tool still needs checking on your own data."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences between normal and ectopic germinal centers in myasthenia gravis",
+     "authors": "Hunter Melton et al.",
+     "source": "bioRxiv",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.64898/2026.11.28.768937",
+     "start": 143.4
+    },
+    {
+     "title": "16S-23S-5S rRNA database: an integrated database and webserver of archaeal and bacterial rRNA sequences, alignments, intragenomic heterogeneity, and secondary structures",
+     "authors": "Jaimin Chodvadiya et al.",
+     "source": "Microbiology spectrum",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.1128/spectrum.02768-26",
+     "start": 123.9
+    },
+    {
+     "title": "SAMWISE: Scalable, Accelerated Metagenomics Workflow with Integrated Search and Exploration",
+     "authors": "Josué A Rodríguez-Ramos et al.",
+     "source": "Microbiology resource announcements",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.1128/mra.01102-26",
+     "start": 123.9
+    },
+    {
+     "title": "GENETH'OFF: a flexible workflow for genome wide profiling of CRISPR/Cas off targets",
+     "authors": "Guillaume Corre et al.",
+     "source": "Bioinformatics (Oxford, England)",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/bioinformatics/btag898",
+     "start": 107.5
+    },
+    {
+     "title": "mETHYLotest: a unified toolkit for reproducible multi-platform DNA methylation analysis",
+     "authors": "Nicolas Doldi et al.",
+     "source": "Bioinformatics (Oxford, England)",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.1093/bioinformatics/btag884",
+     "start": 107.5
+    },
+    {
+     "title": "exploreSE: interactive exploration of RNA-Seq data in the context of human genetic evidence",
+     "authors": "Jasper Spitzer et al.",
+     "source": "bioRxiv",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.64898/2026.11.25.769159",
+     "start": 80.5
+    },
+    {
+     "title": "PrePAIReD: Preprocessing of Proteomic data sets to obtain robust and AI-Ready Data",
+     "authors": "Oliver Lemke et al.",
+     "source": "bioRxiv",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.64898/2026.11.27.769732",
+     "start": 51.4
+    },
+    {
+     "title": "nf-hlamajority: an automated Nextflow pipeline for consensus HLA genotyping in neoantigen prediction workflows",
+     "authors": "Kevin Ryan et al.",
+     "source": "Bioinformatics (Oxford, England)",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.1093/bioinformatics/btag891",
+     "start": 14.8
+    }
+   ]
+  }
+ ]
+}

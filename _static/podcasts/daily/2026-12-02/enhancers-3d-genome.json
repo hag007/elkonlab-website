@@ -1,0 +1,143 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2220b73b-5a5d-3260-b045-0e4915811383",
+  "448b2731-83fc-3e1e-8463-525ea6a81616",
+  "57850b66-faaf-3e6d-952a-5c0a8096a8c5",
+  "8237a50a-a282-3181-95db-0decfd914f81",
+  "bd5075bd-1b45-34b3-9e6d-0423a5e54f92",
+  "d9b85162-d670-3f20-a852-21306f0f43d7"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-02",
+ "title": "Enhancers & 3D genome · Wednesday, December 2",
+ "seconds": 181.5,
+ "drive": "https://drive.google.com/open?id=1J_hpKDgZFLv-xnHHdoI2YPfLta6Hm05B",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Wednesday, December 2."
+  },
+  {
+   "t": 7.12,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome. The first paper is from the Milne lab in Molecular Cell, and it asks whether nucleosome organization shapes promoter architecture and enhancer-promoter architecture."
+  },
+  {
+   "t": 20.61,
+   "s": "B",
+   "text": "They degraded the histone chaperone FACT in mouse embryonic stem cells and mapped contacts at base-pair resolution with Micro Capture-C ultra. Losing nucleosomes erased nanoscale domains, widened nucleosome-free regions and increased promoter-promoter contacts, some of them across TAD boundaries."
+  },
+  {
+   "t": 42.57,
+   "s": "A",
+   "text": "Yet the changes in transcription were gene-specific. They could not be predicted from how much the structure changed."
+  },
+  {
+   "t": 49.09,
+   "s": "B",
+   "text": "That's a useful warning for anyone using contact maps to assign enhancers to genes. Keep in mind that it's one cell type and one perturbation."
+  },
+  {
+   "t": 58.93,
+   "s": "A",
+   "text": "Assigning enhancers to genes is the job of SAVI, from the Keleş lab in Bioinformatics. It uses spatial data that measure both expression and chromatin accessibility, and it fits a graph-guided fused lasso that accounts for tissue position and latent cell state."
+  },
+  {
+   "t": 76.07,
+   "s": "B",
+   "text": "It beat existing linking methods in simulations and on mouse brain and human hippocampus data. In the developing mouse brain, it separated links that vary with space, with latent state, or with both."
+  },
+  {
+   "t": 89.71,
+   "s": "A",
+   "text": "From the sequence side, the Chang lab has a preprint on Research Square called MCIENet. It's a multi-scale convolutional network that predicts CTCF loops from DNA. On GM12878 and HeLa-S3 ChIA-PET data it had the best area under the precision-recall curve, while DNABERT-2 generalized poorly to HeLa-S3."
+  },
+  {
+   "t": 113.55,
+   "s": "B",
+   "text": "The authors note that it is very sensitive to small shifts of the anchor window, which is probably true of anchor-based predictors in general. And it hasn't been peer reviewed yet."
+  },
+  {
+   "t": 124.57,
+   "s": "A",
+   "text": "Briefly, HiCInterpolate from the Oluwadare lab, in Bioinformatics, predicts Hi-C maps at time points that weren't measured, and the authors used it to track changes during early mammalian development."
+  },
+  {
+   "t": 137.97,
+   "s": "B",
+   "text": "Also in Bioinformatics, EpiTADformer from the Dozmorov lab calls TAD boundaries at finer resolution than Hi-C allows, using epigenomic signals. Its attention analysis suggests new boundary roles for ZZZ3 and UBTF."
+  },
+  {
+   "t": 156.54,
+   "s": "A",
+   "text": "And a review from the Bailey lab in Epigenomics proposes combining whole-genome sequencing, chromatin architecture and transcription-factor-bound open regions to prioritize causal non-coding variants for diagnosis."
+  },
+  {
+   "t": 170.93,
+   "s": "B",
+   "text": "The takeaway is that our maps of contacts and enhancer links keep getting better, but the FACT study reminds us that a contact doesn't mean control."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "MCIENet: Multi-scale Chromatin Interaction Extraction Network for sequence-based CTCF loop prediction",
+     "authors": "Yen-Nan Ho and Jia-Ming Chang",
+     "source": "Research Square",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.21203/rs.3.rs-11779822/v1",
+     "start": 89.7
+    },
+    {
+     "title": "In the footsteps of transcription factors: interpreting non-coding variation for disease diagnosis and patient stratification",
+     "authors": "Ansley Gnanapragasam et al.",
+     "source": "Epigenomics",
+     "date": "2026",
+     "url": "https://doi.org/10.1080/17501911.2026.2771696",
+     "start": 156.5
+    },
+    {
+     "title": "HiCInterpolate: 4D Spatiotemporal Interpolation and Analysis of Hi-C Data for Dynamic Genome Architecture",
+     "authors": "H M A Mohit Chowdhury and Oluwatosin Oluwadare",
+     "source": "Bioinformatics (Oxford, England)",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/bioinformatics/btag890",
+     "start": 124.6
+    },
+    {
+     "title": "EpiTADformer: A Transformer-Based Model for High-Resolution TAD Boundary Detection Us-ing Epigenomic Signal Embeddings",
+     "authors": "My Nguyen et al.",
+     "source": "Bioinformatics (Oxford, England)",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/bioinformatics/btag892",
+     "start": 20.6
+    },
+    {
+     "title": "Nucleosome organization defines promoter architecture but does not dictate transcriptional output",
+     "authors": "A M Dopico-Fernandez et al.",
+     "source": "Molecular Cell",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.molcel.2026.11.011",
+     "start": 7.1
+    },
+    {
+     "title": "Learning spatially varying gene-enhancer interactions from spatial multi-modal data with SAVI",
+     "authors": "Shuyang Chen and Sündüz Keleş",
+     "source": "Bioinformatics (Oxford, England)",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/bioinformatics/btag867",
+     "start": 58.9
+    }
+   ]
+  }
+ ]
+}

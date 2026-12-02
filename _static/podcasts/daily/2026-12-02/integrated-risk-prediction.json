@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "6eaa1581-a051-39b7-953f-b160d9bb1b8a"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-02",
+ "title": "Integrated risk prediction · Wednesday, December 2",
+ "seconds": 109.3,
+ "drive": "https://drive.google.com/open?id=1MKBcDSK9ai-3RBPa5iQh95eSdS4bzv5P",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Wednesday, December 2."
+  },
+  {
+   "t": 6.9,
+   "s": "A",
+   "text": "Let's turn to integrated risk prediction. Today there's one paper, on how a lifestyle factor combines with a strong genetic risk factor."
+  },
+  {
+   "t": 15.27,
+   "s": "B",
+   "text": "It's from the Kotsopoulos lab, in Cancer Epidemiology, Biomarkers and Prevention. The question is whether alcohol, a known breast cancer risk factor in the general population, also changes risk in women carrying a pathogenic BRCA1 or BRCA2 variant."
+  },
+  {
+   "t": 35.12,
+   "s": "A",
+   "text": "That matters for counseling. Carriers face very high baseline risk and often ask which modifiable factors are worth acting on. If alcohol adds risk, it belongs in their risk models."
+  },
+  {
+   "t": 46.52,
+   "s": "B",
+   "text": "The design is prospective. The authors followed 3,940 cancer-free carriers for about eight years, looking at both ever drinking and total lifetime intake."
+  },
+  {
+   "t": 58.71,
+   "s": "A",
+   "text": "And the answer was essentially null. Neither measure was linked to higher risk, with a hazard ratio of about 1.06 and no dose-response trend."
+  },
+  {
+   "t": 68.45,
+   "s": "B",
+   "text": "A few cautions. We only have the summary, so we can't comment on confidence intervals, BRCA1 versus BRCA2, or the cohort's ancestry. Lifetime intake is also self-reported, which could push the estimate toward no effect."
+  },
+  {
+   "t": 85.89,
+   "s": "A",
+   "text": "Still, it's a sizable carrier cohort with follow-up over time, and worth replicating in other carrier populations."
+  },
+  {
+   "t": 93.19,
+   "s": "B",
+   "text": "The takeaway: in this large prospective cohort, alcohol didn't add measurable breast cancer risk for BRCA carriers. A general-population risk factor doesn't automatically carry over to high-penetrance carriers."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Lifetime Alcohol Consumption and Risk of Breast Cancer Among Women with a Pathogenic Variant in BRCA1 or BRCA2",
+     "authors": "Aghaghia Mokhber et al.",
+     "source": "Cancer Epidemiology, Biomarkers & Prevention",
+     "date": "2026",
+     "url": "https://doi.org/10.1158/1055-9965.epi-26-1390",
+     "start": 15.3
+    }
+   ]
+  }
+ ]
+}

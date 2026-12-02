@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "fcf4f657-64d4-3cc8-a116-936774bf174b"
+ ],
+ "topic": "Single-cell omics & GWAS integration",
+ "slug": "single-cell-omics-gwas-integration",
+ "date": "2026-12-02",
+ "title": "Single-cell omics & GWAS integration · Wednesday, December 2",
+ "seconds": 123.6,
+ "drive": "https://drive.google.com/open?id=1VlLMo82rcZI_dbN_zQppLGL0i7LHC00T",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Single-cell omics & GWAS integration, for Wednesday, December 2."
+  },
+  {
+   "t": 8.01,
+   "s": "A",
+   "text": "Let's turn to single-cell omics and GWAS integration, where today we have one methods paper from the Ni lab, published in Bioinformatics."
+  },
+  {
+   "t": 17.11,
+   "s": "B",
+   "text": "The question is about cell-cell communication. Most tools infer signaling from ligand-receptor co-expression, but co-expression can't separate causal signaling from confounding."
+  },
+  {
+   "t": 28.81,
+   "s": "A",
+   "text": "So the authors built MR-CCC, a Bayesian Mendelian randomization method. It uses cell-type-specific cis-eQTLs as instruments for ligand expression in the sending cell and receptor expression in the receiving cell."
+  },
+  {
+   "t": 43.49,
+   "s": "B",
+   "text": "And it adds a receptor-by-ligand interaction term with a spike-and-slab prior. The idea is that the signal should depend on both partners being expressed, not just one."
+  },
+  {
+   "t": 54.57,
+   "s": "A",
+   "text": "In simulations it kept false positives low. It also had more power than standard Mendelian randomization when instruments were weak, which is the usual situation with single-cell eQTL data."
+  },
+  {
+   "t": 67.64,
+   "s": "B",
+   "text": "They then applied it to OneK1K, the blood single-cell eQTL cohort, and found forty-six candidate causal signals across twenty cell-type pairs. One example is IL-18 receptor-chain effects in signaling from NK cells to monocytes."
+  },
+  {
+   "t": 86.1,
+   "s": "A",
+   "text": "Some caution is needed here. The authors call these candidates, OneK1K covers only blood immune cells, and the summary doesn't mention replication in a second cohort."
+  },
+  {
+   "t": 97.29,
+   "s": "B",
+   "text": "Mendelian randomization assumptions also matter, especially pleiotropy among cis-eQTLs. Still, using genetic variation to anchor communication networks is a useful step past co-expression."
+  },
+  {
+   "t": 111.42,
+   "s": "A",
+   "text": "Takeaway: genetic instruments can turn cell-cell signaling maps from correlations into testable causal hypotheses, but each hit still needs experimental validation."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Single-cell omics & GWAS integration",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/single-cell-omics-gwas-integration/papers.html",
+   "papers": [
+    {
+     "title": "MR-CCC: Bayesian Mendelian Randomization for Causal Cell-Cell Communication",
+     "authors": "Bitan Sarkar and Yang Ni",
+     "source": "Bioinformatics",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/bioinformatics/btag852",
+     "start": 8.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "7e76764f-3968-3e4b-a54a-cfa2f0449653"
+ ],
+ "topic": "Resources: GWASs",
+ "slug": "resources-gwass",
+ "date": "2026-12-02",
+ "title": "Resources: GWASs · Wednesday, December 2",
+ "seconds": 124.2,
+ "drive": "https://drive.google.com/open?id=1bkvgrjiGENQ9t3xTsz1EZybiW_GPH8AD",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: GWASs, for Wednesday, December 2."
+  },
+  {
+   "t": 6.84,
+   "s": "A",
+   "text": "Let's turn to Resources: GWASs. Today there's one large study, from the Kwong lab in Nature Genetics: a multi-ancestry genome-wide association study of adolescent-onset depression."
+  },
+  {
+   "t": 19.88,
+   "s": "B",
+   "text": "The question is whether depression that starts in adolescence has its own genetic architecture, or whether it's just lifetime depression starting earlier. They ran it with the Psychiatric Genomics Consortium major depression working group."
+  },
+  {
+   "t": 35.72,
+   "s": "A",
+   "text": "The sample is large for an age-of-onset phenotype, about 107 thousand cases and 451 thousand controls across several ancestries. The multi-ancestry meta-analysis found 66 independent variants at 19 loci."
+  },
+  {
+   "t": 52.35,
+   "s": "B",
+   "text": "They also ran a European-only analysis, which found 27 loci and a SNP heritability of about 11 percent. More loci came from the European subset than from the multi-ancestry analysis, which is worth keeping in mind when you compare the two."
+  },
+  {
+   "t": 70.45,
+   "s": "A",
+   "text": "The biology is the interesting part. Many of the mapped genes differ from those for lifetime depression, and they point to inhibitory interneurons."
+  },
+  {
+   "t": 79.12,
+   "s": "B",
+   "text": "Polygenic scores predicted adolescent depression and poor outcomes across ancestries. That matters for anyone building risk models, though we only have the summary, so we don't know effect sizes or how well it transfers to each ancestry."
+  },
+  {
+   "t": 95.62,
+   "s": "A",
+   "text": "Defining onset age usually depends on recall or on records, so I'd want to see how robust the case definition is before reading too much into the differences from lifetime depression."
+  },
+  {
+   "t": 107.47,
+   "s": "B",
+   "text": "Agreed. Still, the summary statistics should be a useful new resource for the lab."
+  },
+  {
+   "t": 112.91,
+   "s": "A",
+   "text": "The takeaway: adolescent-onset depression looks partly distinct genetically, with an interneuron signal and polygenic scores that carry across ancestries."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: GWASs",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-gwass/papers.html",
+   "papers": [
+    {
+     "title": "Multi-ancestry genome-wide association study of adolescent-onset depression",
+     "authors": "Poppy Z Grimes et al.",
+     "source": "Nature Genetics",
+     "date": "2026-11-30",
+     "url": "https://doi.org/10.1038/s41588-026-02849-8",
+     "start": 6.8
+    }
+   ]
+  }
+ ]
+}
