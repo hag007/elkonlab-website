@@ -1,6 +1,6 @@
 # References
 
-737 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+738 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -811,3 +811,7 @@
 100. Xinruo Zhang, Ashley W Scadden, Amarnath Marthi, et al.. Alterations in DNA Methylation, Proteomic, and Metabolomic Profiles in African Ancestry Populations with APOL1 Risk Alleles. *Journal of the American Society of Nephrology : JASN*. 2025. doi: [10.1681/asn.0000000688](https://doi.org/10.1681/asn.0000000688) PMID: [40193202](https://pubmed.ncbi.nlm.nih.gov/40193202/)
 101. Xiaohong Zhou, Dianchun Shi, JinJin Xu, et al.. Genome-wide DNA methylation analysis revealed epigenetic mechanism underlying end-stage renal disease. *Nature communications*. 2026. doi: [10.1038/s41467-026-76153-8](https://doi.org/10.1038/s41467-026-76153-8) PMID: [42675038](https://pubmed.ncbi.nlm.nih.gov/42675038/)
 102. Xiaohong Zhou, Dianchun Shi, Ming Li, et al.. Identification of end-stage renal disease-associated loci in X chromosome: an X chromosome-wide association study. *MedScience*. 2026. doi: [10.1007/s11684-026-1205-3](https://doi.org/10.1007/s11684-026-1205-3) PMID: [42189395](https://pubmed.ncbi.nlm.nih.gov/42189395/)
+
+## Unfiled
+
+1. Layla Siraj, Rodrigo I. Castro, Hannah B. Dewey, et al.. Functional dissection of complex trait variants at single-nucleotide resolution. *Nature*. 2026. doi: [10.1038/s41586-026-10121-6](https://doi.org/10.1038/s41586-026-10121-6)
