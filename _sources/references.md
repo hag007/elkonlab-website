@@ -1,6 +1,6 @@
 # References
 
-778 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+780 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -618,11 +618,13 @@
 11. Lucia A. Hindorff, Praveen Sethupathy, Heather A. Junkins, et al.. Potential etiologic and functional implications of genome-wide association loci for human diseases and traits. *Proc. Natl. Acad. Sci. U.S.A.*. 2009. doi: [10.1073/pnas.0903103106](https://doi.org/10.1073/pnas.0903103106) PMID: [19474294](https://pubmed.ncbi.nlm.nih.gov/19474294/)
 12. Anubha Mahajan, Daniel Taliun, Matthias Thurner, et al.. Fine-mapping type 2 diabetes loci to single-variant resolution using high-density imputation and islet-specific epigenome maps. *Nat Genet*. 2018. doi: [10.1038/s41588-018-0241-6](https://doi.org/10.1038/s41588-018-0241-6) PMID: [30297969](https://pubmed.ncbi.nlm.nih.gov/30297969/)
 13. Kyriaki Michailidou, Sara Lindström, Joe Dennis, et al.. Association analysis identifies 65 new breast cancer risk loci. *Nature*. 2017. doi: [10.1038/nature24284](https://doi.org/10.1038/nature24284) PMID: [29059683](https://pubmed.ncbi.nlm.nih.gov/29059683/)
-14. Vassily Trubetskoy, Antonio F. Pardiñas, Ting Qi, et al.. Mapping genomic loci implicates genes and synaptic biology in schizophrenia. *Nature*. 2022. doi: [10.1038/s41586-022-04434-5](https://doi.org/10.1038/s41586-022-04434-5) PMID: [35396580](https://pubmed.ncbi.nlm.nih.gov/35396580/)
-15. Emil Uffelmann, Qin Qin Huang, Nchangwi Syntia Munung, et al.. Genome-wide association studies. *Nat Rev Methods Primers*. 2021. doi: [10.1038/s43586-021-00056-9](https://doi.org/10.1038/s43586-021-00056-9)
-16. Kyoko Watanabe, Sven Stringer, Oleksandr Frei, et al.. A global overview of pleiotropy and genetic architecture in complex traits. *Nat Genet*. 2019. doi: [10.1038/s41588-019-0481-0](https://doi.org/10.1038/s41588-019-0481-0) PMID: [31427789](https://pubmed.ncbi.nlm.nih.gov/31427789/)
-17. Loïc Yengo, Sailaja Vedantam, Eirini Marouli, et al.. A saturated map of common genetic variants associated with human height. *Nature*. 2022. doi: [10.1038/s41586-022-05275-y](https://doi.org/10.1038/s41586-022-05275-y) PMID: [36224396](https://pubmed.ncbi.nlm.nih.gov/36224396/)
-18. Wei Zhou, Masahiro Kanai, Kuan-Han H. Wu, et al.. Global Biobank Meta-analysis Initiative: Powering genetic discovery across human disease. *Cell Genomics*. 2022. doi: [10.1016/j.xgen.2022.100192](https://doi.org/10.1016/j.xgen.2022.100192) PMID: [36777996](https://pubmed.ncbi.nlm.nih.gov/36777996/)
+14. Daniel Suveges, Annalisa Buniello, Carlos Cruz-Castillo, et al.. Open Targets Platform: a unified resource for target-disease associations and therapeutic hypothesis building. *Nucleic Acids Research*. 2026. doi: [10.1093/nar/gkag1232](https://doi.org/10.1093/nar/gkag1232) PMID: [43122383](https://pubmed.ncbi.nlm.nih.gov/43122383/)
+15. Vassily Trubetskoy, Antonio F. Pardiñas, Ting Qi, et al.. Mapping genomic loci implicates genes and synaptic biology in schizophrenia. *Nature*. 2022. doi: [10.1038/s41586-022-04434-5](https://doi.org/10.1038/s41586-022-04434-5) PMID: [35396580](https://pubmed.ncbi.nlm.nih.gov/35396580/)
+16. Emil Uffelmann, Qin Qin Huang, Nchangwi Syntia Munung, et al.. Genome-wide association studies. *Nat Rev Methods Primers*. 2021. doi: [10.1038/s43586-021-00056-9](https://doi.org/10.1038/s43586-021-00056-9)
+17. Kyoko Watanabe, Sven Stringer, Oleksandr Frei, et al.. A global overview of pleiotropy and genetic architecture in complex traits. *Nat Genet*. 2019. doi: [10.1038/s41588-019-0481-0](https://doi.org/10.1038/s41588-019-0481-0) PMID: [31427789](https://pubmed.ncbi.nlm.nih.gov/31427789/)
+18. Shihao Wu, Chen Jin, Mengping Wang, et al.. Novel insight into genetic predisposition and ethnic variations in smoking behaviors. *Addiction*. 2026. doi: [10.1111/add.70713](https://doi.org/10.1111/add.70713) PMID: [43120161](https://pubmed.ncbi.nlm.nih.gov/43120161/)
+19. Loïc Yengo, Sailaja Vedantam, Eirini Marouli, et al.. A saturated map of common genetic variants associated with human height. *Nature*. 2022. doi: [10.1038/s41586-022-05275-y](https://doi.org/10.1038/s41586-022-05275-y) PMID: [36224396](https://pubmed.ncbi.nlm.nih.gov/36224396/)
+20. Wei Zhou, Masahiro Kanai, Kuan-Han H. Wu, et al.. Global Biobank Meta-analysis Initiative: Powering genetic discovery across human disease. *Cell Genomics*. 2022. doi: [10.1016/j.xgen.2022.100192](https://doi.org/10.1016/j.xgen.2022.100192) PMID: [36777996](https://pubmed.ncbi.nlm.nih.gov/36777996/)
 
 ## Resources: Atlases
 
