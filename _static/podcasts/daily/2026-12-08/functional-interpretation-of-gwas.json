@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "5391c7de-389b-398b-b6c2-f06ee06b2bcb"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-08",
+ "title": "Functional interpretation of GWAS · Tuesday, December 8",
+ "seconds": 109.7,
+ "drive": "https://drive.google.com/open?id=1G7YvuX5RcfUOsAjrfo2Jqsq5dNzC2700",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Tuesday, December 8."
+  },
+  {
+   "t": 7.59,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS. We have one paper today, from the Schunkert lab in Cardiovascular Research, asking how much of the coronary artery disease signal acts through genetically regulated RNA splicing rather than expression levels."
+  },
+  {
+   "t": 24.39,
+   "s": "B",
+   "text": "The approach is a splicing version of a transcriptome-wide association study. The authors trained splicing prediction models in disease-relevant tissues from GTEx and STARNET, then applied them to the CARDIoGRAMplusC4D GWAS, with about one hundred eighty-one thousand cases."
+  },
+  {
+   "t": 44.98,
+   "s": "A",
+   "text": "They report one hundred twenty significant splicing genes, falling in sixty-three of the three hundred twenty-nine known coronary artery disease loci, so roughly a fifth of known loci have a splicing candidate."
+  },
+  {
+   "t": 58.33,
+   "s": "B",
+   "text": "The genes mostly tie to lipid, blood pressure and obesity pathways, which fits the disease's risk factors. And they followed up one new gene, IP6K2, experimentally. Knocking it out in adipocytes lowered adipogenesis and triglyceride storage."
+  },
+  {
+   "t": 75.91,
+   "s": "A",
+   "text": "That functional step is valuable, because association from predicted splicing does not by itself establish causality. A significant gene can still reflect linkage with a different mechanism, so the other hits are candidates."
+  },
+  {
+   "t": 89.55,
+   "s": "B",
+   "text": "And the knockout shows the gene matters in fat cells, not that the specific splicing change drives risk."
+  },
+  {
+   "t": 96.54,
+   "s": "A",
+   "text": "The takeaway: splicing offers a plausible mechanism at a meaningful share of coronary disease loci, and it deserves a place alongside expression when interpreting GWAS signals."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Effects of genetically modulated differential splicing on coronary artery disease risk",
+     "authors": "C Yang et al.",
+     "source": "Cardiovascular Research",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/cvr/cvag286",
+     "start": 7.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "b89138db-e33c-3130-a089-debd5712216f"
+ ],
+ "topic": "Single-cell omics & GWAS integration",
+ "slug": "single-cell-omics-gwas-integration",
+ "date": "2026-12-08",
+ "title": "Single-cell omics & GWAS integration · Tuesday, December 8",
+ "seconds": 109.9,
+ "drive": "https://drive.google.com/open?id=1PGOwFzsUbPFGFvJuBB8sDvTDUy_C94As",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Single-cell omics & GWAS integration, for Tuesday, December 8."
+  },
+  {
+   "t": 8.06,
+   "s": "A",
+   "text": "Let's turn to single-cell omics and GWAS integration, where we have one new paper today."
+  },
+  {
+   "t": 13.62,
+   "s": "B",
+   "text": "It's a bioRxiv preprint from the Kilpinen lab, with a practical question. If you model brain disease with stem cell-derived neurons, which cell types and developmental stages actually carry the genetic risk?"
+  },
+  {
+   "t": 28.47,
+   "s": "A",
+   "text": "That matters because protocols and harvest days are often chosen for convenience. So what did the authors build?"
+  },
+  {
+   "t": 35.35,
+   "s": "B",
+   "text": "A uniformly processed atlas of two point nine million cells, combining two-dimensional and three-dimensional cortical and midbrain cultures, plus fetal brain as the in vivo reference."
+  },
+  {
+   "t": 48.48,
+   "s": "A",
+   "text": "Then they partitioned heritability for twenty-nine brain-related traits, across cell types and along differentiation trajectories. So not just which cell, but when."
+  },
+  {
+   "t": 58.36,
+   "s": "B",
+   "text": "Three findings stand out. Risk enrichment was comparable between cultured cells and fetal brain. It was concentrated in post-mitotic excitatory and inhibitory neurons. And it localized to specific timepoints and cell states in both culture systems."
+  },
+  {
+   "t": 75.7,
+   "s": "A",
+   "text": "The first is reassuring for variant follow-up. Some cautions, though. This is a preprint, not yet peer reviewed, and from the summary alone we can't speak to effect sizes, which traits drive the signal, or GWAS ancestry."
+  },
+  {
+   "t": 89.57,
+   "s": "B",
+   "text": "And the comparison is fetal brain, so it speaks to developmental stages rather than the adult brain."
+  },
+  {
+   "t": 96.68,
+   "s": "A",
+   "text": "The takeaway: stem cell-derived neurons appear to capture brain trait heritability about as well as fetal tissue, but the cell state and the timepoint you sample may decide whether you see it."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Single-cell omics & GWAS integration",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/single-cell-omics-gwas-integration/papers.html",
+   "papers": [
+    {
+     "title": "Single-cell transcriptomics of stem cell-derived human neurons reveals critical developmental timepoints for brain diseases",
+     "authors": "N. Assaf et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-07",
+     "url": "https://doi.org/10.64898/2026.12.03.765567",
+     "start": 13.6
+    }
+   ]
+  }
+ ]
+}

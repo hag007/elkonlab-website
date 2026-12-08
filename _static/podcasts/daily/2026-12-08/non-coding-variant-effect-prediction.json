@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "543e13ed-bc9f-3896-9f30-6913d8953a2b"
+ ],
+ "topic": "Non-coding variant effect prediction",
+ "slug": "non-coding-variant-effect-prediction",
+ "date": "2026-12-08",
+ "title": "Non-coding variant effect prediction · Tuesday, December 8",
+ "seconds": 100.5,
+ "drive": "https://drive.google.com/open?id=1hi08iwDFyQOi94JTNnJ43tBvQgZ-c4Se",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Non-coding variant effect prediction, for Tuesday, December 8."
+  },
+  {
+   "t": 7.46,
+   "s": "A",
+   "text": "Let's turn to non-coding variant effect prediction, with one new paper today, and it takes us into plants."
+  },
+  {
+   "t": 13.95,
+   "s": "B",
+   "text": "It's a preprint on arXiv from the Ahn lab, asking where genomic language models stop being useful. These models learn conservation and sequence grammar, and they've been proposed as tools for crop breeding."
+  },
+  {
+   "t": 27.3,
+   "s": "A",
+   "text": "And the gap is that nobody has really checked, in breeding-scale panels, whether the model scores reach molecular consequences or complex traits."
+  },
+  {
+   "t": 36.5,
+   "s": "B",
+   "text": "What they found: the variants the models scored as most damaging were concentrated among rare variants, with odds ratios between one point four and five point seven."
+  },
+  {
+   "t": 48.33,
+   "s": "A",
+   "text": "Which creates a mismatch, because the association scans in these panels excluded rare variants. The variants the models are most confident about are the ones the trait analysis never tests."
+  },
+  {
+   "t": 59.96,
+   "s": "B",
+   "text": "Right. In these panels the models read sequence grammar and flagged stop-gain variants, but they did not pick out the common trait-associated ones."
+  },
+  {
+   "t": 70.25,
+   "s": "A",
+   "text": "A few cautions. This is a preprint, and we only have a short summary, so we can't tell you which models, which species or how large the panels were."
+  },
+  {
+   "t": 79.29,
+   "s": "B",
+   "text": "And it's about plant models, so I wouldn't carry it over directly to human regulatory variant prediction, though the rare versus common question is familiar there too."
+  },
+  {
+   "t": 90.56,
+   "s": "A",
+   "text": "The takeaway: a language model score for how damaging a variant looks is not the same as evidence that a common variant drives a trait."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Non-coding variant effect prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/non-coding-variant-effect-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Scale-Resolved Diagnostics Reveal the Operational Boundaries of Plant Genomic Language Models",
+     "authors": "Dasol Kim et al.",
+     "source": "arXiv",
+     "date": "2026",
+     "url": null,
+     "start": 13.9
+    }
+   ]
+  }
+ ]
+}

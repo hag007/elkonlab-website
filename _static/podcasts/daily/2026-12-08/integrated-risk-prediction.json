@@ -1,0 +1,116 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "4abc733e-17b7-39fd-8ea7-e8c31965f69c",
+  "a277215a-0764-3eb1-a751-fb955d1b1f8a",
+  "a3177896-0f80-3b08-9c11-f20cc77a852d"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-08",
+ "title": "Integrated risk prediction · Tuesday, December 8",
+ "seconds": 164.0,
+ "drive": "https://drive.google.com/open?id=1-ZaBRsmZJb2JyZ8IXXKTAOFqWluvyQI_",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Tuesday, December 8."
+  },
+  {
+   "t": 6.95,
+   "s": "A",
+   "text": "Let's turn to integrated risk prediction, where three new papers ask what polygenic scores add once you already know someone's clinical or lifestyle profile."
+  },
+  {
+   "t": 16.92,
+   "s": "B",
+   "text": "The first is a medRxiv preprint from the Yu lab, so not yet peer reviewed. The authors tested fifteen published ischemic stroke polygenic scores in British adults of Bangladeshi and Pakistani ancestry."
+  },
+  {
+   "t": 31.59,
+   "s": "A",
+   "text": "They used Genes and Health, about twenty thousand eight hundred participants and three hundred eight incident strokes, adding each score in turn to a clinical risk factor model."
+  },
+  {
+   "t": 41.96,
+   "s": "B",
+   "text": "And the result is a useful negative. The best score had a hazard ratio of one point two seven per standard deviation, but none of the fifteen improved the clinical model's C-index of zero point seven six."
+  },
+  {
+   "t": 56.48,
+   "s": "A",
+   "text": "So association is not the same as added discrimination. One caution is that three hundred eight events is modest for detecting small gains."
+  },
+  {
+   "t": 65.51,
+   "s": "B",
+   "text": "The second paper, from the Zhang lab in the International Journal of Cancer, asks whether the Life's Essential 8 cardiovascular health score predicts bladder cancer, and whether it offsets polygenic risk."
+  },
+  {
+   "t": 79.17,
+   "s": "A",
+   "text": "This is UK Biobank, about two hundred fifty-seven thousand participants and eight hundred forty-six cases. High versus low scores were linked to thirty-eight percent lower risk."
+  },
+  {
+   "t": 90.45,
+   "s": "B",
+   "text": "People with a high score and low polygenic risk had the lowest risk. But the polygenic score did not modify the lifestyle association, and this is observational, so not proof of causation."
+  },
+  {
+   "t": 103.74,
+   "s": "A",
+   "text": "The third paper, from the Berndt lab in the journal Cancer, asks a similar question for colorectal cancer. The authors followed about fifty-nine thousand European-ancestry participants in the PLCO trial for a median of eighteen years, with one thousand fifty-two cases."
+  },
+  {
+   "t": 120.97,
+   "s": "B",
+   "text": "The polygenic score carried a hazard ratio of one point five one per standard deviation, and here there were significant additive interactions with lifestyle. People with high genetic risk and an unhealthy lifestyle had the highest risk."
+  },
+  {
+   "t": 137.04,
+   "s": "A",
+   "text": "So no modification for bladder cancer, but additive interaction for colorectal cancer, though the cohorts and scores differ. And the colorectal result is limited to European ancestry."
+  },
+  {
+   "t": 148.57,
+   "s": "B",
+   "text": "The takeaway is that a polygenic score can be clearly associated with disease and still add little to a good clinical model, so its value has to be shown in combination, and in the population where it will be used."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Validation of 15 Polygenic Scores for Ischemic Stroke Risk Prediction in Individuals of Bangladeshi and Pakistani Ancestry",
+     "authors": "P Lacaze et al.",
+     "source": "medRxiv",
+     "date": "2026-12-07",
+     "url": "https://doi.org/10.64898/2026.12.04.26369720",
+     "start": 16.9
+    },
+    {
+     "title": "Life's Essential 8, Genetic Susceptibility, and Risk of Bladder Cancer: A Prospective Cohort Study",
+     "authors": "W Liu et al.",
+     "source": "International Journal of Cancer",
+     "date": "2026",
+     "url": "https://doi.org/10.1002/ijc.70845",
+     "start": 65.5
+    },
+    {
+     "title": "Relationship between polygenic risk score, lifestyle-dietary patterns, and colorectal cancer risk",
+     "authors": "W Y Huang et al.",
+     "source": "Cancer",
+     "date": "2026",
+     "url": "https://doi.org/10.1002/cncr.70670",
+     "start": 103.7
+    }
+   ]
+  }
+ ]
+}
