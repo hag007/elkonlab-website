@@ -1,6 +1,6 @@
 # References
 
-826 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+827 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -623,10 +623,11 @@
 15. Jack W Staples, Samantha L White, Adam Giacalone, et al.. Menopause in the All of Us Research Program: a descriptive summary of electronic health record and survey response across sociodemographic characteristics. *Menopause (New York, N.Y.)*. 2026. doi: [10.1097/gme.0000000000002884](https://doi.org/10.1097/gme.0000000000002884) PMID: [42709559](https://pubmed.ncbi.nlm.nih.gov/42709559/)
 16. Cathie Sudlow, John Gallacher, Naomi Allen, et al.. UK Biobank: An Open Access Resource for Identifying the Causes of a Wide Range of Complex Diseases of Middle and Old Age. *PLoS Med*. 2015. doi: [10.1371/journal.pmed.1001779](https://doi.org/10.1371/journal.pmed.1001779) PMID: [25826379](https://pubmed.ncbi.nlm.nih.gov/25826379/)
 17. Daniel Taliun, Daniel N. Harris, Michael D. Kessler, et al.. Sequencing of 53,831 diverse genomes from the NHLBI TOPMed Program. *Nature*. 2021. doi: [10.1038/s41586-021-03205-y](https://doi.org/10.1038/s41586-021-03205-y) PMID: [33568819](https://pubmed.ncbi.nlm.nih.gov/33568819/)
-18. Ahmad Abou Tayoun, Ikram Chekroun, Radwa Sharaf, et al.. Implementing population-informed clinical genomics at scale in a Middle Eastern Health system. *Research Square*. 2026. doi: [10.21203/rs.3.rs-11895808/v1](https://doi.org/10.21203/rs.3.rs-11895808/v1)
-19. Sarbani Thakur, James Li, Sabrina Chang, et al.. Characterization of DNA methylation profiles obtained from long-read sequencing of 12,983 All of Us participants. *bioRxiv*. 2026. doi: [10.64898/2026.12.02.770950](https://doi.org/10.64898/2026.12.02.770950)
-20. Bharathram Uppili, Ankit Mukherjee, Sanjay Deshpande, et al.. GI-DB: a comprehensive variant database for exploring the extensive genetic diversity of the Indian population. *Nucleic Acids Research*. 2026. doi: [10.1093/nar/gkag1179](https://doi.org/10.1093/nar/gkag1179) PMID: [43053325](https://pubmed.ncbi.nlm.nih.gov/43053325/)
-21. SB Whitbourne, AR Williams, JVV Brewer, et al.. Overview of recruitment strategies to reach the million milestone and characterization of the Million Veteran Program cohort. *PLoS One*. 2026. doi: [10.1371/journal.pone.0362460](https://doi.org/10.1371/journal.pone.0362460) PMID: [43071672](https://pubmed.ncbi.nlm.nih.gov/43071672/)
+18. Auwal Ibrahim Tanko, Sara Deola, Said Ismail. An evidence-tiered haematological malignancy predisposition panel reveals limited Middle Eastern variant frequency evidence in gnomAD. *Research Square*. 2026. doi: [10.21203/rs.3.rs-11459821/v1](https://doi.org/10.21203/rs.3.rs-11459821/v1)
+19. Ahmad Abou Tayoun, Ikram Chekroun, Radwa Sharaf, et al.. Implementing population-informed clinical genomics at scale in a Middle Eastern Health system. *Research Square*. 2026. doi: [10.21203/rs.3.rs-11895808/v1](https://doi.org/10.21203/rs.3.rs-11895808/v1)
+20. Sarbani Thakur, James Li, Sabrina Chang, et al.. Characterization of DNA methylation profiles obtained from long-read sequencing of 12,983 All of Us participants. *bioRxiv*. 2026. doi: [10.64898/2026.12.02.770950](https://doi.org/10.64898/2026.12.02.770950)
+21. Bharathram Uppili, Ankit Mukherjee, Sanjay Deshpande, et al.. GI-DB: a comprehensive variant database for exploring the extensive genetic diversity of the Indian population. *Nucleic Acids Research*. 2026. doi: [10.1093/nar/gkag1179](https://doi.org/10.1093/nar/gkag1179) PMID: [43053325](https://pubmed.ncbi.nlm.nih.gov/43053325/)
+22. SB Whitbourne, AR Williams, JVV Brewer, et al.. Overview of recruitment strategies to reach the million milestone and characterization of the Million Veteran Program cohort. *PLoS One*. 2026. doi: [10.1371/journal.pone.0362460](https://doi.org/10.1371/journal.pone.0362460) PMID: [43071672](https://pubmed.ncbi.nlm.nih.gov/43071672/)
 
 ## Resources: GWASs
 
