@@ -1,0 +1,121 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "120daf54-f47a-3b51-a7fc-56e46928d4c3",
+  "862ce6e8-372e-3cf0-a9b0-a14cbef0dfff",
+  "93e0a8f2-e7a7-39fa-bbee-053d8ec97fde"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-09",
+ "title": "Bioinformatics tools & pipelines · Wednesday, December 9",
+ "seconds": 156.6,
+ "drive": "https://drive.google.com/open?id=1acrXCI_I7MuOAYPclFsert5Tr2EG5tEQ",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Wednesday, December 9."
+  },
+  {
+   "t": 7.74,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines, where we have three papers today, all about making heavy analyses run faster or more easily."
+  },
+  {
+   "t": 17.22,
+   "s": "B",
+   "text": "The first is an arXiv preprint from the Kao lab on scientific workflows. It asks how to offload jobs across several compute clusters so results arrive on time without overspending."
+  },
+  {
+   "t": 29.75,
+   "s": "A",
+   "text": "Their approach, called SOU, simulates the makespan, meaning the total time a workflow takes, on each cluster, and uses that to decide where jobs should go."
+  },
+  {
+   "t": 39.81,
+   "s": "B",
+   "text": "The authors report an average simulation error of 5.9 percent. Workflows met their time constraints in almost every case, at 40.6 percent lower cost than naive offloading."
+  },
+  {
+   "t": 52.92,
+   "s": "A",
+   "text": "It is a preprint with only a short summary, so whether it carries over to genomics pipelines is open."
+  },
+  {
+   "t": 59.26,
+   "s": "B",
+   "text": "The second paper is peer reviewed, from the Perez-Riverol lab in Molecular and Cellular Proteomics. Public data-independent acquisition proteomics datasets are hard to reuse, because each was processed differently."
+  },
+  {
+   "t": 73.67,
+   "s": "A",
+   "text": "Their tool, quantmsdiann, is an open-source Nextflow workflow that runs DIA-NN in parallel on cloud or high-performance computing systems and exports harmonized tables and quality control reports."
+  },
+  {
+   "t": 87.35,
+   "s": "B",
+   "text": "They reanalyzed a single-cell dataset of 2,300 runs in 2.2 hours on 300 nodes. Results matched single-machine DIA-NN, with up to 59 percent more protein groups than the original submissions."
+  },
+  {
+   "t": 103.89,
+   "s": "A",
+   "text": "That is an upper bound, and 300 nodes is not something every lab has."
+  },
+  {
+   "t": 108.81,
+   "s": "B",
+   "text": "The third is a bioRxiv preprint from the Koszul lab, called Chromosomix. It is a web genome browser showing epigenomic tracks, chromatin contact maps and three-dimensional models on one coordinate system."
+  },
+  {
+   "t": 123.45,
+   "s": "A",
+   "text": "It reads files in place, with no installation or server. More than 30 analyses run in the browser, handling billion-contact maps within minutes, the authors say."
+  },
+  {
+   "t": 133.53,
+   "s": "B",
+   "text": "For anyone combining Hi-C with epigenomic data, that could remove friction. Still, it is a preprint without detailed benchmarks, so worth testing ourselves."
+  },
+  {
+   "t": 144.25,
+   "s": "A",
+   "text": "The takeaway is that all three push toward reproducible analysis at scale, whether by smarter scheduling, standardized reprocessing or putting the analysis directly in the browser."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "Offloading Scientific Workflow Jobs Across Multi-Cluster Environments via Prediction-Based Makespan Simulation",
+     "authors": "Niklas Fomin et al.",
+     "source": "arXiv",
+     "date": "2026",
+     "url": null,
+     "start": 17.2
+    },
+    {
+     "title": "quantmsdiann: a scalable SDRF-driven DIA-NN workflow for reanalysis of single-cell, spatial, and bulk proteomics datasets",
+     "authors": "QX Yue et al.",
+     "source": "Molecular & Cellular Proteomics",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.mcpro.2026.101720",
+     "start": 59.3
+    },
+    {
+     "title": "Chromosomix integrates exploration and analysis of multi-dimensional chromatin data in the web browser",
+     "authors": "J. SERIZAY et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-07",
+     "url": "https://doi.org/10.64898/2026.12.03.771293",
+     "start": 108.8
+    }
+   ]
+  }
+ ]
+}

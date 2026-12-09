@@ -1,0 +1,130 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "809e66f0-5812-392f-ac3b-94039ee9ba60",
+  "a8842730-241e-37fa-84fa-16f14ce8a672",
+  "c2fe0cca-3259-33ce-a9ed-21eb401182f9",
+  "e487da8e-6e3e-3747-9639-a43bd16d73e5"
+ ],
+ "topic": "Non-coding variant effect prediction",
+ "slug": "non-coding-variant-effect-prediction",
+ "date": "2026-12-09",
+ "title": "Non-coding variant effect prediction · Wednesday, December 9",
+ "seconds": 169.6,
+ "drive": "https://drive.google.com/open?id=15Th8sobR_Cy6_WaqK02SF5MgMmiL3c4p",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Non-coding variant effect prediction, for Wednesday, December 9."
+  },
+  {
+   "t": 7.48,
+   "s": "A",
+   "text": "Let's turn to non-coding variant effect prediction, where today's most useful paper is a warning about models many of us rely on."
+  },
+  {
+   "t": 15.77,
+   "s": "B",
+   "text": "That is the bioRxiv preprint from the Kundaje lab. The authors ask whether the motif effects that chromatin accessibility models predict are biologically plausible in each cell context."
+  },
+  {
+   "t": 28.4,
+   "s": "A",
+   "text": "Using attribution and counterfactual perturbation, they found every multitask model tested gave well-known motifs implausible effects in off-target cell types."
+  },
+  {
+   "t": 39.34,
+   "s": "B",
+   "text": "And it gets worse. Multitask training amplifies the artifact, it survives single-task fine-tuning, and standard evaluations miss it."
+  },
+  {
+   "t": 49.22,
+   "s": "A",
+   "text": "There is a constructive side though. Single-task models trained with compositionally matched backgrounds are unaffected, and they can guide a counterfactual fine-tuning that removes the spurious responses without losing accuracy."
+  },
+  {
+   "t": 63.37,
+   "s": "B",
+   "text": "So if you score variants in one cell type with a multitask model, a predicted effect could reflect a motif learned from another context. It is a preprint, so this still needs peer review."
+  },
+  {
+   "t": 75.97,
+   "s": "A",
+   "text": "The second preprint, from the Hansen lab on bioRxiv, moves to three-dimensional genome structure. XChroma, trained only on mouse embryonic stem cell Micro-C, predicts one-kilobase contact maps in unseen human and mouse cell types without fine-tuning."
+  },
+  {
+   "t": 92.85,
+   "s": "B",
+   "text": "Paired with cell-type-specific accessibility predictors, it allows in silico mutagenesis from DNA sequence alone. The summary says it predicts enhancer-promoter loops from synthetic insertions that AlphaGenome does not."
+  },
+  {
+   "t": 108.01,
+   "s": "A",
+   "text": "Deletion experiments also confirmed two regulatory elements the model implicated at the Brachyury locus. That is one locus, so encouraging rather than a general validation."
+  },
+  {
+   "t": 119.24,
+   "s": "B",
+   "text": "And notice the connection: XChroma depends on accessibility predictors, exactly the kind of model where spurious off-target motif effects were found."
+  },
+  {
+   "t": 129.68,
+   "s": "A",
+   "text": "Two shorter mentions. From the Daniel lab in Bioinformatics, GFMBench-API is an open-source Python interface for comparing genomic foundation models consistently, including on variant effect scoring."
+  },
+  {
+   "t": 144.02,
+   "s": "B",
+   "text": "And from the Biswas lab in Biotechnology Advances, a review of more than fifty prediction tools finds that fragmented resources and weak causal inference still limit interpretation."
+  },
+  {
+   "t": 157.11,
+   "s": "A",
+   "text": "The takeaway: good benchmark accuracy does not guarantee a model learned the right biology in each cell context, so check plausibility before trusting a predicted variant effect."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Non-coding variant effect prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/non-coding-variant-effect-prediction/papers.html",
+   "papers": [
+    {
+     "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models",
+     "authors": "Ariel Larey et al.",
+     "source": "Bioinformatics",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/bioinformatics/btag919",
+     "start": 129.7
+    },
+    {
+     "title": "Mapping non-coding regulatory landscapes and predictive frameworks for functional variant interpretation",
+     "authors": "Arnab Mukherjee et al.",
+     "source": "Biotechnology Advances",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.biotechadv.2026.109128",
+     "start": 144.0
+    },
+    {
+     "title": "High-resolution prediction and in silico mutagenesis of 3D genome structure in unseen cell types",
+     "authors": "Xu Yan et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.64898/2026.12.04.771483",
+     "start": 76.0
+    },
+    {
+     "title": "Multitask sequence-to-omics models learn spurious off-target effects of predictive motifs across cell contexts",
+     "authors": "Kamal Obbad et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.64898/2026.12.07.772074",
+     "start": 15.8
+    }
+   ]
+  }
+ ]
+}

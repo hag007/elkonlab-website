@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "422d23db-4b17-3f86-bcf4-80aa6aa7cb9d"
+ ],
+ "topic": "Hearing loss genetics",
+ "slug": "hearing-loss-genetics",
+ "date": "2026-12-09",
+ "title": "Hearing loss genetics · Wednesday, December 9",
+ "seconds": 99.7,
+ "drive": "https://drive.google.com/open?id=1nPe6xjyHAZxpNe20wUpjI1zloa5IG4Qq",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Hearing loss genetics, for Wednesday, December 9."
+  },
+  {
+   "t": 6.54,
+   "s": "A",
+   "text": "Let's turn to Hearing loss genetics, where we have one paper today, from the Guo lab in Molecular Genetics and Genomics."
+  },
+  {
+   "t": 14.12,
+   "s": "B",
+   "text": "It concerns a splice site variant in S L C 26 A 4, written c dot 919 minus 2 A to G. That is the most common deafness allele of this gene in Chinese patients, and it causes exon 8 to be skipped."
+  },
+  {
+   "t": 30.81,
+   "s": "A",
+   "text": "So can any splicing factor push exon 8 back in? The authors screened 23 splicing factors against a minigene carrying the mutation."
+  },
+  {
+   "t": 39.87,
+   "s": "B",
+   "text": "Two of them raised exon 8 inclusion: h n R N P G and U 1 A. Most of the S R proteins did the opposite and lowered inclusion further."
+  },
+  {
+   "t": 50.63,
+   "s": "A",
+   "text": "They also mapped where the two helpers act. h n R N P G works through a C C A enhancer inside the exon, and U 1 A through a U G C A C element in the intron."
+  },
+  {
+   "t": 62.09,
+   "s": "B",
+   "text": "And tethering either factor to its site was enough to increase inclusion. The authors suggest these elements as targets for splicing-directed therapy."
+  },
+  {
+   "t": 71.77,
+   "s": "A",
+   "text": "A note of caution, though. This is a minigene system, so we do not know how much correctly spliced transcript you would recover from the native gene, or in inner ear cells."
+  },
+  {
+   "t": 81.86,
+   "s": "B",
+   "text": "Agreed, and whether that yields enough functional protein is a separate question."
+  },
+  {
+   "t": 87.19,
+   "s": "A",
+   "text": "The takeaway: for a common deafness splice mutation, two factors and their binding sites now offer specific handles for restoring exon inclusion, pending tests beyond the minigene."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Hearing loss genetics",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/hearing-loss-genetics/papers.html",
+   "papers": [
+    {
+     "title": "Splicing regulation of a common deafness-associated SLC26A4 c.919-2 A > G mutant by hnRNP G and U1A",
+     "authors": "Shaodong Meng et al.",
+     "source": "Molecular Genetics and Genomics",
+     "date": "2026",
+     "url": "https://doi.org/10.1007/s00438-026-02556-3",
+     "start": 6.5
+    }
+   ]
+  }
+ ]
+}

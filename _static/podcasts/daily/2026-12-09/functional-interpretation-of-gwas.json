@@ -1,0 +1,116 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2110dfb7-5281-3141-8d53-a3ce9f64318e",
+  "76e2a580-25ce-3b40-9771-364ead1a7492",
+  "9dba42e7-f701-3ea2-88cf-d76de4cd3dfe"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-09",
+ "title": "Functional interpretation of GWAS · Wednesday, December 9",
+ "seconds": 174.1,
+ "drive": "https://drive.google.com/open?id=1my0vDaMyOotB_NFH_vSDdUwj197yrGBI",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Wednesday, December 9."
+  },
+  {
+   "t": 7.54,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS, with three papers that all try to pin risk variants to a specific cell context."
+  },
+  {
+   "t": 15.85,
+   "s": "B",
+   "text": "First, from the Thaçi lab in Communications Biology, a study of psoriatic arthritis. Which genetic risk is specific to the arthritis, and which is shared with psoriasis?"
+  },
+  {
+   "t": 28.08,
+   "s": "A",
+   "text": "Their GWAS meta-analysis of 13,512 cases and 712,552 controls found 40 loci, 21 of them new outside the MHC. eQTL follow-up nominated effector genes such as PRR5L."
+  },
+  {
+   "t": 45.92,
+   "s": "B",
+   "text": "Cell type-resolved eQTL and single-cell data pointed to NADK-positive monocyte subsets and genes like ETS1. They also found arthritis-specific signals inside known psoriasis loci, including the IL23R region."
+  },
+  {
+   "t": 64.11,
+   "s": "A",
+   "text": "One caution: eQTL-nominated genes are candidates, not demonstrated mechanisms. And ancestry and replication are worth checking in the paper."
+  },
+  {
+   "t": 73.93,
+   "s": "B",
+   "text": "The second paper, from the Tyekucheva lab in Cancer Epidemiology, Biomarkers and Prevention, asks whether prostate cancer risk variants act through expression in stroma, a compartment earlier eQTL studies mostly missed."
+  },
+  {
+   "t": 90.39,
+   "s": "A",
+   "text": "They tested 380 risk variants in 176 tumor-adjacent and 90 benign-adjacent stromal samples. Forty variants were cis-eQTLs for 48 genes in tumor-adjacent stroma, and 45 for 55 genes in benign-adjacent stroma."
+  },
+  {
+   "t": 108.59,
+   "s": "B",
+   "text": "And only four were shared. I would be careful there: with samples this small and unequal, low overlap can partly reflect limited power rather than true context specificity."
+  },
+  {
+   "t": 120.87,
+   "s": "A",
+   "text": "The third is a tool, a bioRxiv preprint from the CARDINAL Consortium, called cellink. It is a Python framework that keeps donor genotypes, samples and single cells in one synchronized data object."
+  },
+  {
+   "t": 133.85,
+   "s": "B",
+   "text": "On that object it runs association testing, fine-mapping, colocalization and GWAS enrichment. At the XCL2 locus in CD8-positive effector-memory T cells, it singles out one fine-mapped candidate, which replicates in two other cohorts."
+  },
+  {
+   "t": 152.65,
+   "s": "A",
+   "text": "That is one showcase locus in a preprint, so it shows the workflow rather than benchmarking it. Still, it is the kind of pipeline the first two studies assembled by hand."
+  },
+  {
+   "t": 162.66,
+   "s": "B",
+   "text": "The takeaway: where you look for the regulatory effect, which cell type and which compartment, largely determines which genes a GWAS locus will point to."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Genome-wide meta-analysis and integrative fine-mapping identify novel susceptibility loci and effector genes in psoriatic arthritis",
+     "authors": "Yask Gupta et al.",
+     "source": "Communications Biology",
+     "date": "2026-12-07",
+     "url": "https://doi.org/10.1038/s42003-026-11475-3",
+     "start": 15.8
+    },
+    {
+     "title": "Association of prostate cancer risk variants with gene expression in prostate stroma",
+     "authors": "Chaoran Ma et al.",
+     "source": "Cancer Epidemiology, Biomarkers & Prevention",
+     "date": "2026-12-07",
+     "url": "https://doi.org/10.1158/1055-9965.epi-26-1201",
+     "start": 73.9
+    },
+    {
+     "title": "cellink bridges donor genotypes and single-cell profiles for end-to-end single-cell genetics",
+     "authors": "Lucas Arnoldt et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-07",
+     "url": "https://doi.org/10.64898/2026.12.04.771383",
+     "start": 120.9
+    }
+   ]
+  }
+ ]
+}

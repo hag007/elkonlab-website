@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "6fd08ade-4951-3a37-8efb-f0aa3bf5bd07"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-09",
+ "title": "Enhancers & 3D genome · Wednesday, December 9",
+ "seconds": 109.3,
+ "drive": "https://drive.google.com/open?id=1DBdAUuNnGCo4ysh7Xe4SO_ISmdQh3CBa",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Wednesday, December 9."
+  },
+  {
+   "t": 7.18,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome. There is one paper today, from the Nathans lab, in the Proceedings of the National Academy of Sciences."
+  },
+  {
+   "t": 16.28,
+   "s": "B",
+   "text": "It asks a basic question for the blood-brain barrier field: among the open chromatin regions sitting near brain endothelial genes, which ones genuinely behave as enhancers in a living animal?"
+  },
+  {
+   "t": 29.79,
+   "s": "A",
+   "text": "The approach was an in vivo reporter screen. Fifty-five accessible segments near sixteen brain endothelial genes were each coupled to a GFP reporter and delivered to mouse brain endothelium by AAV. Fourteen drove expression."
+  },
+  {
+   "t": 44.73,
+   "s": "B",
+   "text": "So most open regions near these genes did not act as enhancers in that setting, which is a healthy corrective to reading accessibility as a readout of function."
+  },
+  {
+   "t": 55.77,
+   "s": "A",
+   "text": "Mutagenesis of six active elements pointed to a shared grammar. ERG or ETS sites and LEF or TCF sites were consistently required, while FOX and ZIC sites mattered in some elements but not others."
+  },
+  {
+   "t": 70.78,
+   "s": "B",
+   "text": "The occupancy data complicate that picture. Binding profiles for ERG, LEF1, KLF4 and ZIC3 showed signal at nearly all the candidates, with only a modest increase at the active ones."
+  },
+  {
+   "t": 85.89,
+   "s": "A",
+   "text": "Worth keeping in mind that this is mouse endothelium in a reporter context, so these are elements sufficient to drive expression, not yet shown to be the endogenous drivers of their neighbouring genes."
+  },
+  {
+   "t": 98.38,
+   "s": "B",
+   "text": "The takeaway is that binding by the right factors is common while enhancer activity is rare, so functional testing still has to follow the maps."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "Functional landscape of enhancers that control the blood-brain barrier",
+     "authors": "Zhongming Li et al.",
+     "source": "Proceedings of the National Academy of Sciences of the United States of America",
+     "date": "2026",
+     "url": "https://doi.org/10.1073/pnas.2632220123",
+     "start": 7.2
+    }
+   ]
+  }
+ ]
+}
