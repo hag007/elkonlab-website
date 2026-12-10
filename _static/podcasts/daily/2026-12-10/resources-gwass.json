@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "4636ba63-d14e-312f-b493-92e27101a765",
+  "468214d5-21e0-382a-84e2-3a4eb99ab75f"
+ ],
+ "topic": "Resources: GWASs",
+ "slug": "resources-gwass",
+ "date": "2026-12-10",
+ "title": "Resources: GWASs · Thursday, December 10",
+ "seconds": 151.8,
+ "drive": "https://drive.google.com/open?id=1_dHQMVoFsFVFJHMQbkoedtwAfFpFvac2",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: GWASs, for Thursday, December 10."
+  },
+  {
+   "t": 6.97,
+   "s": "A",
+   "text": "Let's turn to Resources: GWASs. Two new papers today, both about extending GWAS beyond European-only samples."
+  },
+  {
+   "t": 14.66,
+   "s": "B",
+   "text": "The first is a medRxiv preprint from the Sanchez-Roige lab. The question is unusual: what is the genetic architecture of how people feel the first time they take a prescription opioid, and does that relate to opioid use disorder?"
+  },
+  {
+   "t": 30.54,
+   "s": "A",
+   "text": "The data come from about one hundred sixty-nine thousand 23andMe participants of European-like, Latin-like and African-like ancestry. The multi-ancestry analysis of positive and negative subjective effects found thirteen loci."
+  },
+  {
+   "t": 46.04,
+   "s": "B",
+   "text": "And some are very plausible biologically: the well-known missense variant in OPRM1, the mu opioid receptor gene, and a signal near CYP2D6, which is involved in opioid metabolism."
+  },
+  {
+   "t": 61.15,
+   "s": "A",
+   "text": "Several of the subjective effects were genetically correlated with opioid use disorder, between zero point four seven and zero point seven seven. Adding their polygenic scores to an opioid use disorder score raised the variance explained, but only slightly."
+  },
+  {
+   "t": 77.39,
+   "s": "B",
+   "text": "So I would be careful about the prediction angle. These are also self-reported, remembered experiences, and the preprint is not yet peer reviewed."
+  },
+  {
+   "t": 87.24,
+   "s": "A",
+   "text": "The second paper is from the Chang lab, in Nephrology Dialysis Transplantation. It is a GWAS meta-analysis of kidney stone disease in about four hundred seventy-four thousand people from two Taiwanese cohorts."
+  },
+  {
+   "t": 101.13,
+   "s": "B",
+   "text": "The authors found sixteen independent loci. Fifteen were already known, such as CLDN14 and SLC34A1, and one is new, at FADS1."
+  },
+  {
+   "t": 112.53,
+   "s": "A",
+   "text": "They then checked the signals in Biobank Japan and UK Biobank. Six loci had the same effect direction in Taiwanese, Japanese and European data."
+  },
+  {
+   "t": 122.29,
+   "s": "B",
+   "text": "The others replicated less consistently, so the new FADS1 locus deserves independent confirmation. Still, a discovery sample of this size in East Asian populations is a useful resource in itself."
+  },
+  {
+   "t": 136.29,
+   "s": "A",
+   "text": "The takeaway: both studies show that large non-European and multi-ancestry cohorts are now recovering known biology and adding new loci, but the new signals and the modest prediction gains still need replication."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: GWASs",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-gwass/papers.html",
+   "papers": [
+    {
+     "title": "The genetic architecture of initial subjective effects of opioids and their relationship with opioid use disorder",
+     "authors": "Jean Gonzalez et al.",
+     "source": "medRxiv",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.64898/2026.12.04.26369710",
+     "start": 14.7
+    },
+    {
+     "title": "Cross-ancestry genomic analysis of nephrolithiasis in east asian and european populations",
+     "authors": "Min-Rou Lin et al.",
+     "source": "Nephrology Dialysis Transplantation",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/ndt/gfag276",
+     "start": 87.2
+    }
+   ]
+  }
+ ]
+}

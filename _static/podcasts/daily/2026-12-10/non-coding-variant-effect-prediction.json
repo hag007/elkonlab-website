@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "0a08a196-b531-3e49-b648-7bdd50e37fc3",
+  "b9a1eb76-fd92-375b-b460-5097fbbe86f1"
+ ],
+ "topic": "Non-coding variant effect prediction",
+ "slug": "non-coding-variant-effect-prediction",
+ "date": "2026-12-10",
+ "title": "Non-coding variant effect prediction · Thursday, December 10",
+ "seconds": 157.4,
+ "drive": "https://drive.google.com/open?id=1bBtLgeK9WLVXn-9i-30G6yoquC-ov4lW",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Non-coding variant effect prediction, for Thursday, December 10."
+  },
+  {
+   "t": 7.44,
+   "s": "A",
+   "text": "Let's turn to non-coding variant effect prediction, with two preprints that both test how far current sequence models can be trusted."
+  },
+  {
+   "t": 15.47,
+   "s": "B",
+   "text": "The first is from the Patil lab, on bioRxiv, and it focuses on a single gene, NF1. The question is whether splicing and missense predictors, together with the ClinGen NF1 rules, catch the splicing defects that matter clinically."
+  },
+  {
+   "t": 32.16,
+   "s": "A",
+   "text": "The authors evaluated SpliceAI, Pangolin, MaxEntScan and AlphaGenome against NF1-specific RNA and functional data, plus gnomAD and ClinVar. The key result is a hybrid: Pangolin at exon edges and SpliceAI everywhere else."
+  },
+  {
+   "t": 49.36,
+   "s": "B",
+   "text": "That combination detected 95 of 96 pathogenic splicing variants, compared with 83 for SpliceAI alone. The cost is more false positives, 30 versus 16 out of 2,992 benign variants."
+  },
+  {
+   "t": 66.48,
+   "s": "A",
+   "text": "Which is why the conclusion is careful. The claim is that the ClinGen rules under-call exon-edge splicing defects, and that a second predictor should trigger RNA testing rather than count as evidence in itself. Keep in mind it is a preprint, on one gene, with 96 pathogenic splicing variants."
+  },
+  {
+   "t": 85.33,
+   "s": "B",
+   "text": "The second preprint, from the Engreitz lab, also on bioRxiv, moves from splicing to distal regulation. It asks how well long-context models, AlphaGenome 1 and 2 and Cerberus, predict the effects of distal elements and variants on expression."
+  },
+  {
+   "t": 103.32,
+   "s": "A",
+   "text": "The benchmarks are perturbation data, CRISPR interference and prime editing. Both AlphaGenome versions beat simpler models in K562, but only AlphaGenome 2 did so in other cell types."
+  },
+  {
+   "t": 116.77,
+   "s": "B",
+   "text": "And predictions for distal prime edits agreed poorly with the measured effects. AlphaGenome 1 captured enhancer and basal promoter activity better than promoter responsiveness or CTCF-dependent effects."
+  },
+  {
+   "t": 132.2,
+   "s": "A",
+   "text": "So longer context alone does not solve distal regulation. And the K562 result is a reminder that performance in a heavily studied cell line may not transfer."
+  },
+  {
+   "t": 144.03,
+   "s": "B",
+   "text": "The takeaway from both: these models are useful for prioritizing variants, but at exon edges and at distal elements they still need experimental data to back them up."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Non-coding variant effect prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/non-coding-variant-effect-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Closing the exon-edge gap: disease-specific variant interpretation for NF1 that flags missed splicing defects for RNA testing",
+     "authors": "Prabhumallikarjun Patil",
+     "source": "bioRxiv",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.64898/2026.12.08.772101",
+     "start": 15.5
+    },
+    {
+     "title": "Benchmarking DNA sequence models on molecular features underlying enhancer–promoter communication",
+     "authors": "Simon Pritchard et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.64898/2026.12.06.771727",
+     "start": 85.3
+    }
+   ]
+  }
+ ]
+}

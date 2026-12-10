@@ -1,0 +1,121 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "27d6823d-699c-34ea-a960-934e128f0210",
+  "6aadfc96-95ca-3765-afde-76f59016ba9e",
+  "b0d89281-5fce-346a-bb34-019d7354b5e2"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-10",
+ "title": "Integrated risk prediction · Thursday, December 10",
+ "seconds": 158.1,
+ "drive": "https://drive.google.com/open?id=18s9UbtHP84lBsN96sRfY5u6MTYDJjTfl",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Thursday, December 10."
+  },
+  {
+   "t": 6.99,
+   "s": "A",
+   "text": "Let's turn to integrated risk prediction, where we have one data paper and two pieces that are more about how to think."
+  },
+  {
+   "t": 14.08,
+   "s": "B",
+   "text": "The data paper is a Research Square preprint from the May lab, asking whether plasma proteins and metabolites predict new-onset epilepsy better than inherited risk."
+  },
+  {
+   "t": 25.55,
+   "s": "A",
+   "text": "They used UK Biobank, 49,461 participants with 400 incident cases, and compared proteomic and metabolomic risk scores with a polygenic score in a held-out test set."
+  },
+  {
+   "t": 39.23,
+   "s": "B",
+   "text": "The ordering is clear. A 32-protein score reached an area under the curve of 0.70, the metabolomic score 0.63, and the polygenic score only 0.52, barely above chance."
+  },
+  {
+   "t": 55.62,
+   "s": "A",
+   "text": "And the combined model, all layers plus demographics, gave 0.71, so almost everything is carried by the proteins."
+  },
+  {
+   "t": 64.01,
+   "s": "B",
+   "text": "Some caution, though. Four hundred cases is modest, there is no external replication, and it is not peer reviewed."
+  },
+  {
+   "t": 72.19,
+   "s": "A",
+   "text": "The second item is a short perspective in European Urology Focus from the Prokunina-Olsson lab, on bladder cancer. It argues that risk assessment could combine rare pathogenic variants, common polygenic susceptibility and established risk factors to target prevention and early detection."
+  },
+  {
+   "t": 91.17,
+   "s": "B",
+   "text": "They stress that prospective studies are still needed to show this improves outcomes with an acceptable balance of benefit and harm."
+  },
+  {
+   "t": 99.73,
+   "s": "A",
+   "text": "The third is a review in Seminars in Respiratory and Critical Care Medicine from the Zhang lab, on idiopathic pulmonary fibrosis, covering rare damaging variants, MUC5B and the polygenic background."
+  },
+  {
+   "t": 113.88,
+   "s": "B",
+   "text": "The argument is that rare and common variation should be considered together, because common background shapes telomere length and penetrance in rare-variant carriers."
+  },
+  {
+   "t": 124.62,
+   "s": "A",
+   "text": "There is also a warning. Susceptibility variants can relate differently, even oppositely, to progression and survival, so a risk score for getting the disease is not a prognosis score."
+  },
+  {
+   "t": 136.11,
+   "s": "B",
+   "text": "And both are opinion and review, not new data, so they frame questions that studies like the epilepsy one have to answer."
+  },
+  {
+   "t": 144.78,
+   "s": "A",
+   "text": "The takeaway: combining layers is the shared ambition, but which layer carries the signal depends on the disease, and the evidence that integration helps patients still has to come from prospective work."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Prospective multi-omic profiling identifies predictive and genetically supported molecular determinants of incident epilepsy",
+     "authors": "Emadeldin Hassanin et al.",
+     "source": "Research Square",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.21203/rs.3.rs-11858124/v1",
+     "start": 14.1
+    },
+    {
+     "title": "Germline Genetics in Bladder Cancer",
+     "authors": "Stella Koutros and Ludmila Prokunina-Olsson",
+     "source": "European urology focus",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.euf.2026.11.025",
+     "start": 72.2
+    },
+    {
+     "title": "From Monogenic to Polygenic: Integrating Rare and Common Genetic Risk in Idiopathic Pulmonary Fibrosis",
+     "authors": "David Zhang",
+     "source": "Seminars in respiratory and critical care medicine",
+     "date": "2026",
+     "url": "https://doi.org/10.1055/a-3017-7883",
+     "start": 99.7
+    }
+   ]
+  }
+ ]
+}

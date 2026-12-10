@@ -1,0 +1,107 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "006d3102-4eda-372e-830a-f8d5278568df",
+  "4678e184-4240-3ec4-b135-b4c576939b00"
+ ],
+ "topic": "Chronic Kidney Disease",
+ "slug": "chronic-kidney-disease",
+ "date": "2026-12-10",
+ "title": "Chronic Kidney Disease · Thursday, December 10",
+ "seconds": 147.6,
+ "drive": "https://drive.google.com/open?id=1-UO6003GGkchvuIxl1uo3G2weeANIlDR",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Chronic Kidney Disease, for Thursday, December 10."
+  },
+  {
+   "t": 6.67,
+   "s": "A",
+   "text": "Let's turn to Chronic Kidney Disease, with two papers today, both about rare monogenic kidney conditions."
+  },
+  {
+   "t": 13.63,
+   "s": "B",
+   "text": "The first is from the Wiesener lab, in FASEB Journal. It covers autosomal dominant tubulointerstitial kidney disease caused by MUC1, where a frameshift produces a neoprotein called MUC1-fs."
+  },
+  {
+   "t": 28.6,
+   "s": "A",
+   "text": "The authors built immortalised tubular cell lines from patients' urine, and used long-read sequencing to size both MUC1 repeat alleles and locate the mutated repeat."
+  },
+  {
+   "t": 40.42,
+   "s": "B",
+   "text": "In those cells the neoprotein was readily detected and much longer-lived than wild-type mucin 1, consistent with it accumulating in tubular cells."
+  },
+  {
+   "t": 51.38,
+   "s": "A",
+   "text": "They also tested BRD4780. It lowered MUC1-fs in every line, but also reduced wild-type mucin 1 and altered many other transcriptional pathways."
+  },
+  {
+   "t": 63.91,
+   "s": "B",
+   "text": "So the authors call its action rather unselective, a caution for anyone viewing it as a targeted therapy. We only had a summary, so no patient numbers or effect sizes."
+  },
+  {
+   "t": 75.52,
+   "s": "A",
+   "text": "The second is a case series from the Saadeh lab in Pediatric Nephrology: three children from two unrelated consanguineous Saudi families with atypical hemolytic uremic syndrome plus severe protein-losing enteropathy."
+  },
+  {
+   "t": 90.68,
+   "s": "B",
+   "text": "Exome sequencing found the same homozygous CD46 frameshift variant in all three. The enteropathy could occur without active thrombotic microangiopathy in the kidney."
+  },
+  {
+   "t": 102.8,
+   "s": "A",
+   "text": "Starting or intensifying eculizumab, a complement inhibitor, resolved the gut symptoms and normalised serum albumin in every case. That points to complement dysregulation driving the gut disease too."
+  },
+  {
+   "t": 116.08,
+   "s": "B",
+   "text": "The caveat: three children, two families, one variant, no controlled comparison. Clinically useful, but not yet a general rule for CD46 disease."
+  },
+  {
+   "t": 127.03,
+   "s": "A",
+   "text": "Both papers use patient-derived material to clarify mechanism in rare disease. One tests a drug, the other explains a drug response."
+  },
+  {
+   "t": 135.79,
+   "s": "B",
+   "text": "The takeaway: in monogenic kidney disease, knowing the exact variant and its protein consequence is what tells you whether a treatment is truly on target."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Chronic Kidney Disease",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/chronic-kidney-disease/papers.html",
+   "papers": [
+    {
+     "title": "Characterization of the Neoprotein MUC1-fs in Patient-Derived Cells With ADTKD-MUC1",
+     "authors": "Karl X Knaup et al.",
+     "source": "FASEB J",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.1096/fj.202604633r",
+     "start": 13.6
+    },
+    {
+     "title": "Homozygous CD46 variant with overlapping atypical hemolytic uremic syndrome and protein-losing enteropathy responsive to eculizumab",
+     "authors": "Omar F Mohammed et al.",
+     "source": "Pediatr Nephrol",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.1007/s00467-026-07640-9",
+     "start": 75.5
+    }
+   ]
+  }
+ ]
+}

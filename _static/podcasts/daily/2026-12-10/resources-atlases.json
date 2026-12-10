@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "1728e379-7847-37c8-b4d4-26214bf35958"
+ ],
+ "topic": "Resources: Atlases",
+ "slug": "resources-atlases",
+ "date": "2026-12-10",
+ "title": "Resources: Atlases · Thursday, December 10",
+ "seconds": 115.7,
+ "drive": "https://drive.google.com/open?id=1QmLL95imdeLyERWq78MLZ8nCxe9pdB0G",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: Atlases, for Thursday, December 10."
+  },
+  {
+   "t": 6.78,
+   "s": "A",
+   "text": "Let's turn to Resources: Atlases. One new paper today, a preprint on bioRxiv from the Huangfu lab, building a genome-scale cis-regulatory atlas of human endoderm development."
+  },
+  {
+   "t": 19.42,
+   "s": "B",
+   "text": "The question is familiar: which regulatory elements control which genes? Most experimental ground truth comes from K562, a leukemia cell line, so a developmental context is a real gap."
+  },
+  {
+   "t": 34.4,
+   "s": "A",
+   "text": "The authors studied definitive endoderm differentiation from stem cells, running a CRISPR interference Perturb-seq screen of more than ten thousand candidate elements, combined with single-cell multiomics."
+  },
+  {
+   "t": 47.72,
+   "s": "B",
+   "text": "They also mapped expression quantitative trait loci in a village of forty-four stem cell lines, so perturbation and natural variation sit side by side."
+  },
+  {
+   "t": 58.93,
+   "s": "A",
+   "text": "The screen yielded one thousand seven hundred seventy element-to-gene links. The current ENCODE CRISPR benchmark from K562 has four hundred seventy-one."
+  },
+  {
+   "t": 69.48,
+   "s": "B",
+   "text": "Then they trained a model on these data, called egNexus. It predicts over twenty thousand links, and reportedly outperforms scE2G and AlphaGenome, especially for distal interactions."
+  },
+  {
+   "t": 83.72,
+   "s": "A",
+   "text": "That matters for us, because long-range links are where assigning a noncoding variant to its target gene is hardest."
+  },
+  {
+   "t": 91.0,
+   "s": "B",
+   "text": "Some caution, though. It is a preprint, forty-four lines is small for eQTL mapping, and from the summary alone we cannot judge the benchmarking or transfer to other cell types."
+  },
+  {
+   "t": 103.72,
+   "s": "A",
+   "text": "The takeaway: a much larger perturbation-based set of enhancer-to-gene links in a developmental cell type, promising for variant interpretation, but awaiting peer review."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: Atlases",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-atlases/papers.html",
+   "papers": [
+    {
+     "title": "A genome-scale cis-regulatory atlas of human endoderm development",
+     "authors": "R. Luo et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.64898/2026.12.07.772082",
+     "start": 6.8
+    }
+   ]
+  }
+ ]
+}

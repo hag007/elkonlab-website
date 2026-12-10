@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "ca1dece3-8c63-3fb3-a7c8-c3b2cd69e1a8"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2026-12-10",
+ "title": "Methylation risk prediction · Thursday, December 10",
+ "seconds": 122.8,
+ "drive": "https://drive.google.com/open?id=1qhciYk8gmf-OYi-WrPvSHjzhSazURZAl",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Thursday, December 10."
+  },
+  {
+   "t": 7.07,
+   "s": "A",
+   "text": "Let's turn to methylation risk prediction, where we have one new paper today."
+  },
+  {
+   "t": 11.75,
+   "s": "B",
+   "text": "It's a medRxiv preprint from the Min lab, asking whether epigenetic clocks track subclinical cardiac damage, meaning stress on the heart before any diagnosed cardiovascular disease."
+  },
+  {
+   "t": 25.01,
+   "s": "A",
+   "text": "The data come from NHANES, the nineteen ninety-nine to two thousand two cycles. That's one thousand nine hundred fifty-four adults aged fifty and older, with no reported cardiovascular disease."
+  },
+  {
+   "t": 36.71,
+   "s": "B",
+   "text": "The authors looked at three methylation measures: GrimAge2 acceleration, PhenoAge acceleration, and the Dunedin pace of aging measure. They related those to blood biomarkers, namely NT-proBNP for cardiac stress, and cardiac troponins T and I for myocardial injury."
+  },
+  {
+   "t": 58.05,
+   "s": "A",
+   "text": "And the main result is on NT-proBNP. Each one standard deviation higher value of those measures went with roughly nine and a half to fourteen percent higher NT-proBNP, after adjusting for risk factors and kidney function."
+  },
+  {
+   "t": 73.1,
+   "s": "B",
+   "text": "The kidney adjustment matters, since NT-proBNP is cleared by the kidneys. The troponin associations, though, were weaker and less consistent, so the signal is stronger for cardiac stress than for injury."
+  },
+  {
+   "t": 87.12,
+   "s": "A",
+   "text": "A few cautions. The design is cross-sectional, so we can't say whether faster epigenetic aging precedes the biomarker rise or follows it."
+  },
+  {
+   "t": 96.33,
+   "s": "B",
+   "text": "And it leaves the prediction question open. Whether these clocks add anything beyond standard cardiovascular risk indicators was not tested, and this is a preprint, not yet peer reviewed."
+  },
+  {
+   "t": 109.24,
+   "s": "A",
+   "text": "So the takeaway: epigenetic aging measures line up with a marker of early cardiac stress in adults without heart disease, but whether they improve risk prediction still needs longitudinal data."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Epigenetic Aging and Biomarkers of Cardiac Stress and Myocardial Injury in US Adults Without Cardiovascular Disease",
+     "authors": "Kyoung-bok Min and Jin-young Min",
+     "source": "medRxiv",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.64898/2026.12.06.26369796",
+     "start": 11.8
+    }
+   ]
+  }
+ ]
+}

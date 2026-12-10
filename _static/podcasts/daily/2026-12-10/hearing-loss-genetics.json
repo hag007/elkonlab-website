@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "366feff4-e0e8-398d-9a6a-752c5d105219"
+ ],
+ "topic": "Hearing loss genetics",
+ "slug": "hearing-loss-genetics",
+ "date": "2026-12-10",
+ "title": "Hearing loss genetics · Thursday, December 10",
+ "seconds": 105.3,
+ "drive": "https://drive.google.com/open?id=1jsB97xve3pq4NEf4oC6UE-oiffX_FRud",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Hearing loss genetics, for Thursday, December 10."
+  },
+  {
+   "t": 6.58,
+   "s": "A",
+   "text": "Let's turn to Hearing loss genetics. One new paper today, a preprint on medRxiv from the AURAGEN Consortium, and it asks a clean question: is FMN1 really a deafness gene?"
+  },
+  {
+   "t": 18.19,
+   "s": "B",
+   "text": "The case for it was thin. FMN1 had been linked to recessive congenital hearing loss only statistically, plus a single family."
+  },
+  {
+   "t": 27.46,
+   "s": "A",
+   "text": "So the authors went looking for more. They report six unrelated families with homozygous loss-of-function variants in FMN1, all with the same picture: bilateral, moderate sensorineural hearing loss."
+  },
+  {
+   "t": 40.78,
+   "s": "B",
+   "text": "The variants are three splice-site changes, a frameshift seen in two families, and a nonsense variant."
+  },
+  {
+   "t": 48.0,
+   "s": "A",
+   "text": "And for the splice-site ones they did not just rely on prediction. Minigene assays showed all three cause frameshifts, so they are true loss-of-function alleles."
+  },
+  {
+   "t": 57.25,
+   "s": "B",
+   "text": "Then the mouse side. Two independent Fmn1 frameshift alleles both raised auditory thresholds, which makes an off-target explanation less likely."
+  },
+  {
+   "t": 68.58,
+   "s": "A",
+   "text": "Taken together, the authors conclude that biallelic FMN1 loss of function causes autosomal recessive nonsyndromic hearing loss."
+  },
+  {
+   "t": 77.98,
+   "s": "B",
+   "text": "A few cautions. It is a preprint, not yet peer reviewed, and six families is a small series. Minigene assays test splicing outside the native tissue, and the summary we have does not cover mechanism in the inner ear."
+  },
+  {
+   "t": 92.79,
+   "s": "A",
+   "text": "The takeaway: with six families and two mouse alleles pointing the same way, FMN1 looks like a solid candidate to add to recessive hearing loss gene panels, pending peer review."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Hearing loss genetics",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/hearing-loss-genetics/papers.html",
+   "papers": [
+    {
+     "title": "Biallelic loss-of-function variants in FMN1 cause recessive hearing loss in humans and mice",
+     "authors": "Barbara Vona et al.",
+     "source": "medRxiv",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.64898/2026.12.07.26369371",
+     "start": 6.6
+    }
+   ]
+  }
+ ]
+}

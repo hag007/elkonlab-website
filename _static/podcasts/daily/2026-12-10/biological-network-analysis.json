@@ -1,0 +1,111 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "56fb0609-dd54-3640-9f53-c5d06a2b309f",
+  "9d8ecc5b-5571-3687-b167-7575e2c17b2a",
+  "a2499bb3-dfbe-3ff2-b769-f03efe295412"
+ ],
+ "topic": "Biological network analysis",
+ "slug": "biological-network-analysis",
+ "date": "2026-12-10",
+ "title": "Biological network analysis · Thursday, December 10",
+ "seconds": 169.7,
+ "drive": "https://drive.google.com/open?id=186wdoPdXp68FSwDu6QfYK77XiMgDQ1bx",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Biological network analysis, for Thursday, December 10."
+  },
+  {
+   "t": 7.5,
+   "s": "A",
+   "text": "Let's turn to Biological network analysis. Three papers today, and all three use networks to shrink a long list of genes into something interpretable."
+  },
+  {
+   "t": 16.87,
+   "s": "B",
+   "text": "The first is a Research Square preprint from the Li lab. It asks how to infer what a whole food with many chemical constituents does in a disease. The case study is honeysuckle flower and hepatocellular carcinoma."
+  },
+  {
+   "t": 31.24,
+   "s": "A",
+   "text": "The authors run multiscale network diffusion from compound target sets and disease gene sets to nominate candidate genes. Some of those responded in Huh-7 cells treated with the extract."
+  },
+  {
+   "t": 43.41,
+   "s": "B",
+   "text": "The benchmark is the interesting part. Continuous network based functional scores ranked external transcriptomic responses better than overrepresentation analysis of direct targets. But it is a preprint, validated in one cell line, and only some candidates responded."
+  },
+  {
+   "t": 62.6,
+   "s": "A",
+   "text": "Second, a bioRxiv preprint from the Kyritsis lab on spinal cord injury. They ask whether the blood transcriptome carries separate information about severity and recovery, using white blood cell RNA sequencing from rats after graded cervical contusion."
+  },
+  {
+   "t": 79.44,
+   "s": "B",
+   "text": "Coexpression network analysis found two uncorrelated modules. A cytotoxic lymphocyte module distinguished severe injury at forty eight hours. A neuro-immune module, involving nerve growth factor and AP-1, predicted forelimb recovery at forty eight to seventy two hours."
+  },
+  {
+   "t": 99.5,
+   "s": "A",
+   "text": "So a single blood sample at forty eight hours informs on both severity and prognosis. But this is a rat model and a preprint, so translation to patients is still open."
+  },
+  {
+   "t": 110.2,
+   "s": "B",
+   "text": "The third is published in Mammalian Genome, from the Yılmaz lab. The authors harmonize dairy trait quantitative trait locus records from Animal QTLdb, then ask how stable network based candidate gene prioritization is in cattle."
+  },
+  {
+   "t": 127.25,
+   "s": "A",
+   "text": "Of about thirteen hundred cattle candidates on the interaction network, five hundred fifty six formed the largest connected component. A preset multi-metric centrality rule gave a forty two gene consensus set."
+  },
+  {
+   "t": 140.23,
+   "s": "B",
+   "text": "Those genes were selected in fifty to one hundred percent of thirty six alternative ranking rules, and rankings held up across four network scenarios. That is a stability check, not functional validation, and fifty percent is a modest floor."
+  },
+  {
+   "t": 156.96,
+   "s": "A",
+   "text": "The takeaway: network prioritization is most convincing when it is benchmarked against simpler alternatives and tested for robustness, and two of these three still await peer review."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Biological network analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/biological-network-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Multilevel foodomics framework for exploring potential pathways of Lonicerae Japonicae Flos intervention in hepatocellular carcinoma",
+     "authors": "Cuifang Chang et al.",
+     "source": "Research Square",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.21203/rs.3.rs-11757456/v1",
+     "start": 16.9
+    },
+    {
+     "title": "Distinct Blood Transcriptomic Modules Predict Injury Severity and Forelimb Recovery After Spinal Cord Injury",
+     "authors": "Jason Gumbel et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.64898/2026.12.04.771475",
+     "start": 62.6
+    },
+    {
+     "title": "Comparative dairy-trait QTL analysis in ruminants with stability-aware network prioritization in cattle",
+     "authors": "Mustafa Can Yılmaz",
+     "source": "Mammalian Genome",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.1007/s00335-026-10304-6",
+     "start": 110.2
+    }
+   ]
+  }
+ ]
+}

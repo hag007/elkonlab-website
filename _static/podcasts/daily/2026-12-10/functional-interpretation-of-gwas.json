@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "1aadb2af-0b31-3e5a-82fd-3a8cdf6636e1",
+  "e85b5859-7cbd-3adc-bddf-64b8261ed0d9"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-10",
+ "title": "Functional interpretation of GWAS · Thursday, December 10",
+ "seconds": 167.0,
+ "drive": "https://drive.google.com/open?id=1gM4mSdbFjlnhgdHLdjbRXdKvnvE-nR3q",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Thursday, December 10."
+  },
+  {
+   "t": 7.65,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS, with two papers that both push past the association signal toward the genes behind it."
+  },
+  {
+   "t": 16.58,
+   "s": "B",
+   "text": "The first is a medRxiv preprint from the Chiang lab on acute lymphoblastic leukemia. The question is whether Latino cohorts, with 3,813 cases, can reveal risk loci that earlier studies missed."
+  },
+  {
+   "t": 32.16,
+   "s": "A",
+   "text": "And the approach is interesting. Alongside a standard GWAS, the authors ran two ancestry-aware tests, Tractor and IUT, which take local ancestry into account in admixed genomes."
+  },
+  {
+   "t": 44.33,
+   "s": "B",
+   "text": "They then fine-mapped the loci and prioritized genes in two ways: colocalization with single-cell eQTLs, and an ensemble SNP-to-gene map. Two new loci replicated, at 3p24.2 and 14q23.3."
+  },
+  {
+   "t": 62.17,
+   "s": "A",
+   "text": "On the gene side, XBP1 and TOP2B came out as candidate risk genes, next to familiar ones like IKZF1 and ARID5B. Seeing the known genes recovered is reassuring, but these are still computational nominations, and it is a preprint, so not yet peer reviewed."
+  },
+  {
+   "t": 81.04,
+   "s": "B",
+   "text": "The second paper asks a related question from the other direction: does the context of your QTL map matter? It is from the CureGN Consortium, in the Journal of the American Society of Nephrology, on pediatric steroid-sensitive nephrotic syndrome."
+  },
+  {
+   "t": 98.82,
+   "s": "A",
+   "text": "Here the authors built blood eQTL and splicing QTL maps from 211 children with minimal change disease, so the patients themselves, and then ran colocalization and TWAS against the GWAS."
+  },
+  {
+   "t": 113.03,
+   "s": "B",
+   "text": "They nominated six genes outside the HLA region, with TNFSF15 the strongest, plus splice events at GSDMB, CALHM6 and M6PR. Notably, some of these signals were detectable only in patient blood."
+  },
+  {
+   "t": 129.68,
+   "s": "A",
+   "text": "That is the key point, though 211 individuals is a small QTL panel, so power is limited and the patient-specific signals deserve replication. It is also blood only, which is one tissue."
+  },
+  {
+   "t": 142.87,
+   "s": "B",
+   "text": "Both papers make the same argument, really. One matches the ancestry, the other matches the disease context, and each finds something that generic reference data would not show."
+  },
+  {
+   "t": 154.55,
+   "s": "A",
+   "text": "The takeaway: gene prioritization at GWAS loci gets better when the population and the cellular context of your functional data actually match the disease you are studying."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Ancestry-aware GWAS and functional annotation implicates novel Acute Lymphoblastic Leukemia risk genes",
+     "authors": "Jalen Langie et al.",
+     "source": "medRxiv",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.64898/2026.12.08.26369989",
+     "start": 16.6
+    },
+    {
+     "title": "Dissecting the Molecular Consequences of Pediatric Steroid-Sensitive Nephrotic Syndrome Genetic Risk Using Context-Matched Multiomics",
+     "authors": "M T McNulty et al.",
+     "source": "Journal of the American Society of Nephrology",
+     "date": "2026",
+     "url": "https://doi.org/10.1681/asn.0000001337",
+     "start": 81.0
+    }
+   ]
+  }
+ ]
+}

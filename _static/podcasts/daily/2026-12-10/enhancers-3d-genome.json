@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "7a5cb52a-5f79-37c4-bad9-cca4ed5cd925"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-10",
+ "title": "Enhancers & 3D genome · Thursday, December 10",
+ "seconds": 115.0,
+ "drive": "https://drive.google.com/open?id=1p9R1PJfdZK96hgi6Vzo_1uzGtg7Y5WMG",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Thursday, December 10."
+  },
+  {
+   "t": 7.31,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome. One paper today, a bioRxiv preprint from the Hansen lab on how genome folding changes during mouse germline development, and how much genes actually depend on their enhancers."
+  },
+  {
+   "t": 22.19,
+   "s": "B",
+   "text": "The scale is striking. The authors map fine-scale folding across four stages of germ-cell development, with more than ten billion Micro-C contacts per cell type, and then use machine-learning upscaling to sharpen the maps further."
+  },
+  {
+   "t": 38.3,
+   "s": "A",
+   "text": "And they find extensive rewiring. Loop strength and loop identity both change a lot across stages, and only six point four percent of embryonic stem cell microcompartment networks are conserved."
+  },
+  {
+   "t": 50.54,
+   "s": "B",
+   "text": "So the fine-scale architecture is largely rebuilt rather than inherited. The functional part is what I find most useful, though. They test ninety-eight regulatory element to gene pairs by deletion."
+  },
+  {
+   "t": 63.86,
+   "s": "A",
+   "text": "The deletion effects depend on two things: the relative contribution of the deleted element, and how responsive the target promoter is to enhancers in the first place. That second factor is what standard models tend to leave out."
+  },
+  {
+   "t": 77.65,
+   "s": "B",
+   "text": "Right, and adding promoter responsiveness improves the quantitative fit of an activity-by-contact model. That matters for anyone using those scores to link enhancers to target genes."
+  },
+  {
+   "t": 90.67,
+   "s": "A",
+   "text": "Some caution. It is a preprint, it is mouse germline, and ninety-eight pairs is a modest set for calibrating a general model. We also only have the summary, so the size of the improvement is unclear."
+  },
+  {
+   "t": 103.22,
+   "s": "B",
+   "text": "The takeaway: contact and enhancer activity are not the whole story, because how much a promoter listens to its enhancers shapes the effect of losing one."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "Fine-scale 3D genome rewiring and quantitative enhancer dependence in mouse germline development",
+     "authors": "Masahiro Nagano et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.64898/2026.12.04.771499",
+     "start": 7.3
+    }
+   ]
+  }
+ ]
+}

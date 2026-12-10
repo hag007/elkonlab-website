@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "08ecf68c-b3d5-346a-b49e-ad3bd3391454",
+  "ef19a2b7-1701-3fce-955f-1257b05b3654"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-10",
+ "title": "Bioinformatics tools & pipelines · Thursday, December 10",
+ "seconds": 142.3,
+ "drive": "https://drive.google.com/open?id=1kM_Cx5spZfOhjMVoM9Us5oWtD-4G27nf",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Thursday, December 10."
+  },
+  {
+   "t": 7.74,
+   "s": "A",
+   "text": "Let's turn to bioinformatics tools and pipelines, with two papers today that both try to make complex analyses easier to run and easier to trust."
+  },
+  {
+   "t": 17.43,
+   "s": "B",
+   "text": "The first is a bioRxiv preprint from the McNichol lab, called UniCon-IGS. Amplicon studies of marine plankton usually count prokaryotes and eukaryotes separately, and only as relative abundances."
+  },
+  {
+   "t": 32.48,
+   "s": "A",
+   "text": "So you never get one picture of the whole community, or how much of anything is really there. What do the authors do?"
+  },
+  {
+   "t": 39.23,
+   "s": "B",
+   "text": "They rebuilt an earlier bash workflow in Snakemake. It merges 16S and 18S reads into a single three-domain table, and it can use internal genomic standards to convert counts into absolute gene copies."
+  },
+  {
+   "t": 53.73,
+   "s": "A",
+   "text": "There is also a web interface for setup. On performance, it keeps more than 70 percent of 18S sequences, recovers mock communities, and gives absolute abundances that agree with flow cytometry."
+  },
+  {
+   "t": 65.96,
+   "s": "B",
+   "text": "The caution is that it is a preprint, and the summary we have does not say how many samples or environments were tested. So the breadth of the validation is unclear."
+  },
+  {
+   "t": 76.23,
+   "s": "A",
+   "text": "The second paper is from the Moore lab, published in Bioinformatics. EcoXAI targets researchers without programming skills who want to analyse large biomedical datasets, where plain chat tools can hallucinate."
+  },
+  {
+   "t": 90.62,
+   "s": "B",
+   "text": "Their answer is a containerized multi-agent system. It runs analyses as explicit pipeline stages and grounds its reasoning in a knowledge graph, so the steps are inspectable."
+  },
+  {
+   "t": 103.19,
+   "s": "A",
+   "text": "The use case is drug repurposing for Alzheimer's disease. Of 103 drug candidates, it flagged 79 whose predictive models beat a randomized baseline, including maraviroc, which the literature later supported."
+  },
+  {
+   "t": 117.43,
+   "s": "B",
+   "text": "I would be careful there. Seventy-nine of 103 is a large fraction, and a randomized baseline is a modest bar, so these are hypotheses, not validated drugs."
+  },
+  {
+   "t": 130.51,
+   "s": "A",
+   "text": "The takeaway is that both tools put reproducibility into explicit workflow structure, but in each case the validation so far is a starting point rather than the final word."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "UniCon-IGS: A Reproducible Snakemake Workflow for Universal (3-domain) Amplicon Analysis with Internal Genomic Standards",
+     "authors": "Nathan LR Williams et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.64898/2026.12.04.771461",
+     "start": 17.4
+    },
+    {
+     "title": "EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery",
+     "authors": "Nicholas Matsumoto et al.",
+     "source": "Bioinformatics",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/bioinformatics/btag926",
+     "start": 76.2
+    }
+   ]
+  }
+ ]
+}

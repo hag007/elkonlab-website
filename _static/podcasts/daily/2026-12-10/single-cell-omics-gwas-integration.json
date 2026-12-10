@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "4b7ca7ab-a710-35ca-be8b-b0c4bb8bb6e2"
+ ],
+ "topic": "Single-cell omics & GWAS integration",
+ "slug": "single-cell-omics-gwas-integration",
+ "date": "2026-12-10",
+ "title": "Single-cell omics & GWAS integration · Thursday, December 10",
+ "seconds": 128.5,
+ "drive": "https://drive.google.com/open?id=1dD7KS6Nn60i3d9A1sMHHJauPuhVGcT8Y",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Single-cell omics & GWAS integration, for Thursday, December 10."
+  },
+  {
+   "t": 8.08,
+   "s": "A",
+   "text": "Let's turn to single-cell omics and GWAS integration, with one new paper today, a medRxiv preprint from the Wuzhang lab on the cerebellum in psychiatric disorders."
+  },
+  {
+   "t": 19.05,
+   "s": "B",
+   "text": "The question is which genes, in which cerebellar cell types, have genetic support as targets. The cerebellum is not the usual first stop for psychiatric genetics, so that is an interesting choice of tissue."
+  },
+  {
+   "t": 33.36,
+   "s": "A",
+   "text": "The authors took single-cell expression quantitative trait loci from fourteen cerebellar cell types, plus bulk cerebellar eQTLs from GTEx. They combined those with FinnGen GWAS of anxiety, bipolar disorder, depression and schizophrenia."
+  },
+  {
+   "t": 50.15,
+   "s": "B",
+   "text": "And the integration is a stack of methods: Mendelian randomization, summary-based Mendelian randomization, and colocalization. Then they followed up with cross-tissue checks, a phenome-wide scan and compound screening."
+  },
+  {
+   "t": 64.75,
+   "s": "A",
+   "text": "The clearest signal is for depression. Higher predicted expression of ASTN2 in nine cell types was linked to lower depression risk, so that one looks broad rather than cell type specific."
+  },
+  {
+   "t": 76.43,
+   "s": "B",
+   "text": "For anxiety and bipolar disorder, a few cell type-specific genes emerged, for example KCNH7 in endothelial cells, and COLQ and ZNF778 in granule cells. For schizophrenia, nothing passed their screening."
+  },
+  {
+   "t": 94.17,
+   "s": "A",
+   "text": "Some caution is needed. This is a preprint, the outcome data come from FinnGen, so a single Finnish cohort, and the summary we have does not mention replication elsewhere."
+  },
+  {
+   "t": 105.12,
+   "s": "B",
+   "text": "Also, these are predicted expression effects from genetic instruments, so they nominate targets rather than demonstrate mechanism."
+  },
+  {
+   "t": 114.05,
+   "s": "A",
+   "text": "The takeaway: cell type-resolved eQTLs can sharpen target nomination in an understudied brain region, but these cerebellar candidates still need independent cohorts and experimental follow-up."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Single-cell omics & GWAS integration",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/single-cell-omics-gwas-integration/papers.html",
+   "papers": [
+    {
+     "title": "Cell Type-Stratified Genetic Mapping of Cerebellar Targets in Psychiatric Disorders",
+     "authors": "Zi-feng Wei et al.",
+     "source": "medRxiv",
+     "date": "2026-12-08",
+     "url": "https://doi.org/10.64898/2026.12.05.26369747",
+     "start": 8.1
+    }
+   ]
+  }
+ ]
+}

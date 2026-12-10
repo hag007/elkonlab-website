@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "0f2a9455-df25-37e7-bd78-e5f36f85ab38"
+ ],
+ "topic": "Polygenic risk prediction",
+ "slug": "polygenic-risk-prediction",
+ "date": "2026-12-10",
+ "title": "Polygenic risk prediction · Thursday, December 10",
+ "seconds": 94.8,
+ "drive": "https://drive.google.com/open?id=1ntosDs-daXLT1M6gojjLNr1IJ5EIHfxg",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Polygenic risk prediction, for Thursday, December 10."
+  },
+  {
+   "t": 7.01,
+   "s": "A",
+   "text": "Let's turn to polygenic risk prediction, with one new paper today."
+  },
+  {
+   "t": 11.39,
+   "s": "B",
+   "text": "It comes from the Rich lab, published in Genetic Epidemiology. The question: how do you build a usable polygenic score for a trait whose own genome-wide association study is too small?"
+  },
+  {
+   "t": 24.26,
+   "s": "A",
+   "text": "Their answer is to borrow from what already exists. A tool called SECRET computes thousands of publicly catalogued polygenic scores for every participant in a cohort."
+  },
+  {
+   "t": 34.77,
+   "s": "B",
+   "text": "Then it scans those scores for association with the target trait, and from that scan derives five different prediction models."
+  },
+  {
+   "t": 43.27,
+   "s": "A",
+   "text": "So scores built for other traits get recycled as predictors. What was it tested on?"
+  },
+  {
+   "t": 48.57,
+   "s": "B",
+   "text": "Type one diabetes and twelve laboratory traits. The reported result is that the approach kept prediction power where the trait-specific association study was underpowered."
+  },
+  {
+   "t": 60.01,
+   "s": "A",
+   "text": "A few cautions. We only have a summary, so we cannot quote effect sizes, cohort size or participant ancestry, and those matter for how far scores transfer."
+  },
+  {
+   "t": 70.54,
+   "s": "B",
+   "text": "And screening thousands of scores against one outcome is a selection step, so I would want to see the evaluation kept separate from the scan, and replication in an independent cohort."
+  },
+  {
+   "t": 83.03,
+   "s": "A",
+   "text": "The takeaway: when your own trait lacks a well-powered study, the existing catalogue of scores may itself be a useful source of predictors, provided the validation is honest."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Polygenic risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/polygenic-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Prediction of Polygenic Risks by Screening Thousands of Polygenic Scores",
+     "authors": "Wei-Min Chen et al.",
+     "source": "Genetic Epidemiology",
+     "date": "2026",
+     "url": "https://doi.org/10.1002/gepi.70071",
+     "start": 11.4
+    }
+   ]
+  }
+ ]
+}
