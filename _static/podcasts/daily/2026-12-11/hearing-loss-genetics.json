@@ -1,0 +1,107 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "251e512c-b4a6-324a-97d1-ba4b3e9b90cc",
+  "a84ccada-afce-322a-89fa-c9cc273486e2"
+ ],
+ "topic": "Hearing loss genetics",
+ "slug": "hearing-loss-genetics",
+ "date": "2026-12-11",
+ "title": "Hearing loss genetics · Friday, December 11",
+ "seconds": 142.1,
+ "drive": "https://drive.google.com/open?id=1GWXZejvZCp6jL-wwu9sbfVxD_syZ8CS-",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Hearing loss genetics, for Friday, December 11."
+  },
+  {
+   "t": 6.78,
+   "s": "A",
+   "text": "Let's turn to Hearing loss genetics, with two papers today, one structural and one a small association study."
+  },
+  {
+   "t": 13.87,
+   "s": "B",
+   "text": "The first is a bioRxiv preprint from the Moser lab. It asks how otoferlin, the inner hair cell protein mutated in DFNB9 deafness, senses calcium to trigger synaptic vesicle fusion."
+  },
+  {
+   "t": 27.87,
+   "s": "A",
+   "text": "The authors solved a cryo-EM structure of full-length human otoferlin, showing how it binds calcium and lipids and what OTOF missense mutations do to the structure."
+  },
+  {
+   "t": 38.91,
+   "s": "B",
+   "text": "Then, in mice, disabling one or two calcium-binding sites in the C2D domain lowered the calcium cooperativity of release from four point zero to three point five and three point zero."
+  },
+  {
+   "t": 53.13,
+   "s": "A",
+   "text": "That small-looking shift had consequences. Release probability dropped, and sound encoding by spiral ganglion neurons was impaired."
+  },
+  {
+   "t": 61.39,
+   "s": "B",
+   "text": "So it links a structural detail to auditory function, which helps interpret OTOF missense variants. The caveat: it is an unreviewed preprint, and the functional work is in mice."
+  },
+  {
+   "t": 73.41,
+   "s": "A",
+   "text": "The second paper, from the Boyacioglu lab in The Journal of Laryngology and Otology, is a candidate-gene study of chronic tinnitus."
+  },
+  {
+   "t": 82.08,
+   "s": "B",
+   "text": "The authors genotyped two GDNF-AS1 polymorphisms in seventy patients and seventy age-matched controls. The C allele of rs62360233 was more frequent in patients, with about one point seven fold higher odds per allele."
+  },
+  {
+   "t": 102.61,
+   "s": "A",
+   "text": "But the association did not survive multiple-testing correction. With seventy cases and a candidate-gene design, that is the kind of result that often fails to replicate."
+  },
+  {
+   "t": 113.14,
+   "s": "B",
+   "text": "The authors themselves call it a preliminary signal that needs larger cohorts."
+  },
+  {
+   "t": 118.7,
+   "s": "A",
+   "text": "The contrast is instructive. One starts from a well-established deafness gene and works down to mechanism, the other is still looking for a robust signal."
+  },
+  {
+   "t": 127.9,
+   "s": "B",
+   "text": "The takeaway: otoferlin's calcium sensing is getting a detailed structural and functional explanation, while the tinnitus association is a hypothesis to test in much larger samples."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Hearing loss genetics",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/hearing-loss-genetics/papers.html",
+   "papers": [
+    {
+     "title": "Molecular basis and functional implications of calcium cooperativity of synaptic vesicle fusion in sensory hair cells",
+     "authors": "N. Babai et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.07.771878",
+     "start": 13.9
+    },
+    {
+     "title": "Association of GDNF-AS1 rs62360233 polymorphism with chronic tinnitus: a case-control study",
+     "authors": "Sevgi Derin et al.",
+     "source": "The Journal of Laryngology and Otology",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.1017/s0022215126106641",
+     "start": 73.4
+    }
+   ]
+  }
+ ]
+}

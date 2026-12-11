@@ -1,0 +1,107 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "83ae3718-2f76-3cc7-85eb-afa9e0707a4f",
+  "be49bb69-8b48-3cd5-ae01-4840e4129f7b"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-11",
+ "title": "Enhancers & 3D genome · Friday, December 11",
+ "seconds": 153.6,
+ "drive": "https://drive.google.com/open?id=1R3bPh4w8SkNnDtcSQVtURkVX9D4BUu6D",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Friday, December 11."
+  },
+  {
+   "t": 7.46,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome, with two papers today."
+  },
+  {
+   "t": 11.86,
+   "s": "B",
+   "text": "The first is a bioRxiv preprint from the Wu lab. The question is how to measure chromatin state together with newly made RNA, not just the steady-state pool, in the same single cell."
+  },
+  {
+   "t": 24.44,
+   "s": "A",
+   "text": "Their trick is a mild chemical recoding of RNA labeled with four-thiouridine, done inside the cell, which works on standard droplet platforms. A multiome version adds chromatin accessibility from the same nucleus."
+  },
+  {
+   "t": 38.65,
+   "s": "B",
+   "text": "They apply it to neuronal stimulation, postnatal mouse brain and human cardiomyocyte differentiation. The main finding is that newly made RNA follows promoter and enhancer accessibility more closely than steady-state RNA does."
+  },
+  {
+   "t": 55.6,
+   "s": "A",
+   "text": "Which makes sense, since total RNA carries the history of older transcripts. The authors say this nominates enhancer-gene links that total RNA misses, and they use it to prioritize noncoding variants in congenital heart disease."
+  },
+  {
+   "t": 70.76,
+   "s": "B",
+   "text": "A caution: it is a preprint, and these links rest on correlation, so they are candidates rather than validated connections."
+  },
+  {
+   "t": 79.41,
+   "s": "A",
+   "text": "The second paper, from the Dou lab in Science Advances, asks whether HOXA9 has a structural role in the 3D genome of acute myeloid leukemia."
+  },
+  {
+   "t": 89.31,
+   "s": "B",
+   "text": "They use Hi-C after both genetic deletion and acute degradation of the protein. Losing HOXA9 erodes leukemia-associated domains and long-range loops, weakens enhancer-promoter connectivity, and collapses leukemic transcription programs."
+  },
+  {
+   "t": 106.94,
+   "s": "A",
+   "text": "Mechanistically, the authors report that HOXA9 works with CTCF and cohesin on loop extrusion and boundary strength. The network points to NHLRC2 as a target needed for leukemia in vivo."
+  },
+  {
+   "t": 120.24,
+   "s": "B",
+   "text": "The acute degradation is a strength, because it helps separate direct effects from secondary ones. Still, we only have the summary, so how broadly this holds across leukemia models is something to check."
+  },
+  {
+   "t": 133.01,
+   "s": "A",
+   "text": "The two connect nicely: one links enhancers to genes through timing, the other through physical contact."
+  },
+  {
+   "t": 139.69,
+   "s": "B",
+   "text": "The takeaway is that linking enhancers to their targets is getting sharper both in time, through newly made RNA, and in space, through the factors that hold the genome's architecture together."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "Scalable time-resolved single-cell multiomics simultaneously profiles chromatin state, newly synthesized and steady-state transcriptomes",
+     "authors": "William Gao et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.64898/2026.12.07.771871",
+     "start": 11.9
+    },
+    {
+     "title": "HOXA9 reinforces chromatin boundary insulation to maintain leukemia-associated genome architecture",
+     "authors": "XQ Wang et al.",
+     "source": "Science Advances",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.1126/sciadv.aeh2302",
+     "start": 79.4
+    }
+   ]
+  }
+ ]
+}

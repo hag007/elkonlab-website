@@ -1,0 +1,120 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "8ebf63c9-ce77-3d39-bdcb-1b9e78871d30",
+  "d223b595-d333-33de-84eb-1c7ec75f959d",
+  "d6b22ffc-14e3-3e44-a23f-3c6f027c726c",
+  "e0af2d95-f6bc-378e-8b86-703711f9820c"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-11",
+ "title": "Bioinformatics tools & pipelines · Friday, December 11",
+ "seconds": 168.8,
+ "drive": "https://drive.google.com/open?id=11GGVHsGHP4CR0alu_21rstlhWutpUucd",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Friday, December 11."
+  },
+  {
+   "t": 7.93,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines, where all four of today's papers are preprints about single-cell analysis."
+  },
+  {
+   "t": 16.05,
+   "s": "B",
+   "text": "The one I'd start with is UniPerturb, from the Pinello lab on bioRxiv, built within the IGVF Consortium. Single-cell CRISPR screens from different labs are hard to compare, because protocols, guide libraries, chemistries and analysis tools all differ."
+  },
+  {
+   "t": 34.14,
+   "s": "A",
+   "text": "So the authors built a modular Nextflow pipeline that goes from reads to perturbation effects, with standardized metadata and a shared data format."
+  },
+  {
+   "t": 43.67,
+   "s": "B",
+   "text": "And the test is a nice one. Four labs profiled the same CRISPR interference library in WTC11 cells with four different chemistries, and after uniform processing they saw consistent guide recovery, on-target repression in 72 to 84 percent of targets, and consistent transcriptome-wide responses."
+  },
+  {
+   "t": 66.78,
+   "s": "A",
+   "text": "The caveat is that this is one library in one cell line. Next is GRNBench, from the Tangherloni lab, also on bioRxiv, which tackles benchmarking of gene regulatory network inference from single-cell RNA sequencing."
+  },
+  {
+   "t": 82.23,
+   "s": "B",
+   "text": "Existing benchmarks differ in preprocessing, reference interactions and scoring. This open-source framework gives every method the same inputs, from raw counts onward, and scores them on held-out reference interactions."
+  },
+  {
+   "t": 97.01,
+   "s": "A",
+   "text": "Across 159 public datasets and 28 methods, a fixed preprocessing pipeline with simple mutual-information or co-expression methods did as well as or better than more complex ones."
+  },
+  {
+   "t": 110.22,
+   "s": "B",
+   "text": "That is sobering for anyone reaching for an elaborate method by default. Keep in mind, though, that the reference interactions are themselves incomplete."
+  },
+  {
+   "t": 119.72,
+   "s": "A",
+   "text": "Two shorter mentions. scMAVERICS, from the Reed lab on Research Square, is a containerized Snakemake pipeline that takes single-nucleus multiome data to an annotated object, then differential expression and motif-activity analysis, though the summary reports no benchmark numbers."
+  },
+  {
+   "t": 138.08,
+   "s": "B",
+   "text": "And SCAMPI, from the Otto lab on bioRxiv, is a web application built on Scanpy that lets students step through filtering, integration and differential expression without coding. More than 500 students have used it and reported better understanding than after the lecture alone, which is self-reported."
+  },
+  {
+   "t": 159.06,
+   "s": "A",
+   "text": "The shared takeaway is that standardizing the path from raw data to results often matters as much as the cleverness of the method at the end of it."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "scMAVERICS: A Snakemake framework for integrating and analyzing large single-nuclei multiome datasets",
+     "authors": "Adam Catching et al.",
+     "source": "Research Square",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.21203/rs.3.rs-12018687/v1",
+     "start": 119.7
+    },
+    {
+     "title": "GRNBench: from raw counts to held-out evaluation of gene regulatory network inference in single-cell RNA-seq",
+     "authors": "Gabriele Bambini et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.64898/2026.12.07.771939",
+     "start": 66.8
+    },
+    {
+     "title": "UniPerturb: a unified end-to-end pipeline for reproducible analysis of consortium-scale single-cell CRISPR screen datasets",
+     "authors": "Lucas Ferreira da Silva et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.64898/2026.12.08.772420",
+     "start": 16.1
+    },
+    {
+     "title": "SCAMPI: Single-cell Analysis Methods Presented Interactively enable abstraction for improved conceptual understanding of single-cell transcriptomics",
+     "authors": "Andrew McCluskey et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.64898/2026.12.06.771570",
+     "start": 138.1
+    }
+   ]
+  }
+ ]
+}

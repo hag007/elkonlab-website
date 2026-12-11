@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "8c35deea-bdbb-31cd-9154-c6bebce6bd78",
+  "a74e6d51-a266-3c6c-974e-9874fcc936a8"
+ ],
+ "topic": "Resources: GWASs",
+ "slug": "resources-gwass",
+ "date": "2026-12-11",
+ "title": "Resources: GWASs · Friday, December 11",
+ "seconds": 163.1,
+ "drive": "https://drive.google.com/open?id=1fp8Rwelzu96MLkdxANAB2mUlNag3JXgF",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: GWASs, for Friday, December 11."
+  },
+  {
+   "t": 7.1,
+   "s": "A",
+   "text": "Let's turn to Resources: GWASs. Two tool papers today, and both deal with the unglamorous problem of actually using public summary statistics."
+  },
+  {
+   "t": 16.58,
+   "s": "B",
+   "text": "The first is Harmonia, from the Laan lab, published in F1000Research. The starting point is familiar: public summary statistics come in incompatible formats, genome builds and variant identifier schemes, and that blocks downstream analysis."
+  },
+  {
+   "t": 34.51,
+   "s": "A",
+   "text": "They offer two routes. One is a light Python script for legacy hg19 files. The other is an eight-stage cluster pipeline, built on GWASLab, that lifts over to hg38, infers strand from 1000 Genomes, assigns rsIDs and writes quality-controlled output ready for COJO, LDSC and SMR."
+  },
+  {
+   "t": 56.36,
+   "s": "B",
+   "text": "And they ran it at scale. The authors harmonized 145 GWAS datasets across cardiometabolic, psychiatric, reproductive, cancer and autoimmune traits, and deposited the 120 freely distributable studies in Zenodo."
+  },
+  {
+   "t": 74.36,
+   "s": "A",
+   "text": "That deposit may be the most useful part for many groups. One caution: strand inference from a reference panel is worth spot-checking, and the summary does not say how ambiguous variants were handled."
+  },
+  {
+   "t": 86.72,
+   "s": "B",
+   "text": "The second paper picks up where harmonization ends. From the Rohde lab, in Computers in Biology and Medicine, it presents gact, an R package that builds a local database linking summary statistics to genes, pathways, protein complexes and drug-gene interactions."
+  },
+  {
+   "t": 105.41,
+   "s": "A",
+   "text": "On top of that it runs fine-mapping, Bayesian gene-set enrichment and pathway-partitioned polygenic scoring. Everything stays local, which matters when data sharing is restricted."
+  },
+  {
+   "t": 116.77,
+   "s": "B",
+   "text": "As a demonstration, the authors applied it to large GWASs of coronary artery disease and type 2 diabetes. They report 140 and 560 significant genes respectively, and separated shared cardiometabolic pathways from disease-specific ones."
+  },
+  {
+   "t": 136.21,
+   "s": "A",
+   "text": "I would read those gene counts as a showcase rather than new biology, since the summary gives no replication or benchmarking. Still, the papers fit together: one cleans the inputs, the other interprets them."
+  },
+  {
+   "t": 149.3,
+   "s": "B",
+   "text": "The takeaway is that standardized, locally runnable infrastructure for summary statistics is maturing, but its outputs still deserve the same scrutiny as the GWASs that feed them."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: GWASs",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-gwass/papers.html",
+   "papers": [
+    {
+     "title": "Harmonia: a suite for harmonizing GWAS summary statistics to standardized formats",
+     "authors": "Lennart P.L. Landsmeer et al.",
+     "source": "F1000Research",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.12688/f1000research.186163.1",
+     "start": 16.6
+    },
+    {
+     "title": "A versatile resource for GWAS summary-statistics and downstream genomic analysis of complex traits",
+     "authors": "Peter Sørensen and Palle Duun Rohde",
+     "source": "Computers in Biology and Medicine",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.1016/j.compbiomed.2026.112080",
+     "start": 86.7
+    }
+   ]
+  }
+ ]
+}

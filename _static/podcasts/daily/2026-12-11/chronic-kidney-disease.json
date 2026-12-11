@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "baada04f-2a15-30bb-a852-75d7c33b089e"
+ ],
+ "topic": "Chronic Kidney Disease",
+ "slug": "chronic-kidney-disease",
+ "date": "2026-12-11",
+ "title": "Chronic Kidney Disease · Friday, December 11",
+ "seconds": 115.8,
+ "drive": "https://drive.google.com/open?id=17NLoj8KYCJFxKwkRoglGMPiSIyKraAov",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Chronic Kidney Disease, for Friday, December 11."
+  },
+  {
+   "t": 6.75,
+   "s": "A",
+   "text": "Let's turn to Chronic Kidney Disease, with one new paper today, and it is a rare-disease gene discovery rather than a large association study."
+  },
+  {
+   "t": 16.02,
+   "s": "B",
+   "text": "It comes from the Alkuraya lab, published in the Journal of Medical Genetics. The question was what causes unexplained childhood chronic kidney disease with nephrocalcinosis in a multiplex consanguineous family."
+  },
+  {
+   "t": 31.13,
+   "s": "A",
+   "text": "The authors combined exome sequencing with autozygosity mapping. The phenotype mapped to a single locus, and within it they found a homozygous truncating variant in R B M forty-seven, an RNA-binding gene that had not previously been tied to any human disease."
+  },
+  {
+   "t": 48.8,
+   "s": "B",
+   "text": "Genetics from one family can only take you so far, so they added a functional test in the fly. Knocking out the fly orthologue, called Syp, caused early lethality, reduced nephrocyte filtration, and a badly disrupted slit diaphragm."
+  },
+  {
+   "t": 65.15,
+   "s": "A",
+   "text": "That is useful support, because nephrocytes are the fly's filtration cells, so the model shows the gene matters for filtration biology. It supports loss of R B M forty-seven as the cause."
+  },
+  {
+   "t": 77.11,
+   "s": "B",
+   "text": "The caution is the obvious one. This is a single family with a single variant, so the locus needs independent families before it is a settled disease gene. And fly lethality and filtration defects do not directly model nephrocalcinosis."
+  },
+  {
+   "t": 93.74,
+   "s": "A",
+   "text": "Still, for anyone interpreting pediatric kidney exomes, it is a new candidate to look at in unsolved cases."
+  },
+  {
+   "t": 101.23,
+   "s": "B",
+   "text": "The takeaway: R B M forty-seven is a plausible new recessive locus for childhood nephrocalcinosis and kidney disease, backed by fly data, but awaiting replication in more families."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Chronic Kidney Disease",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/chronic-kidney-disease/papers.html",
+   "papers": [
+    {
+     "title": "Novel paediatric nephrocalcinosis locus defined by RBM47",
+     "authors": "H E Shamseldin et al.",
+     "source": "Journal of Medical Genetics",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.1136/jmg-2026-111665",
+     "start": 16.0
+    }
+   ]
+  }
+ ]
+}
