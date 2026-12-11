@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "111a71ec-ce7f-3d92-bae7-4a016136a30c",
+  "5b19b4f0-79c6-3380-927c-f0002b2ebc72"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-11",
+ "title": "Functional interpretation of GWAS · Friday, December 11",
+ "seconds": 154.8,
+ "drive": "https://drive.google.com/open?id=1amTopbpD4YiHqjE3jZF5w--8hW8sJhxA",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Friday, December 11."
+  },
+  {
+   "t": 7.78,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS, with two preprints today, both on bioRxiv."
+  },
+  {
+   "t": 14.27,
+   "s": "B",
+   "text": "The first is from the Sherwood lab, and it asks an uncomfortable question: when you use several functional assays to pinpoint causal variants, do they agree? They looked at eighteen cholesterol GWAS loci whose genes affect LDL cholesterol uptake in the liver."
+  },
+  {
+   "t": 32.5,
+   "s": "A",
+   "text": "In hepatocyte-like cells, they tested common variants by base editing and CRISPR interference with an LDL uptake readout, by a chromatin accessibility assay called varACCESS, and by a massively parallel reporter assay."
+  },
+  {
+   "t": 47.53,
+   "s": "B",
+   "text": "Each assay recovered known cholesterol biology. But the variants they nominated barely overlapped, and computational annotations did not predict the base-editing hits."
+  },
+  {
+   "t": 59.25,
+   "s": "A",
+   "text": "So the authors combine the evidence into a ranked shortlist. One example is a variant in intron one of LDLR that strengthens a predicted HNF4A binding site and raises LDL cholesterol uptake."
+  },
+  {
+   "t": 73.25,
+   "s": "B",
+   "text": "The caution is that this is eighteen loci in one cell model. Still, it is a useful warning against trusting any single assay as ground truth."
+  },
+  {
+   "t": 82.33,
+   "s": "A",
+   "text": "The second paper, from the Hannenhalli lab, goes the computational route. It looks for the regulatory mechanisms behind non-coding breast cancer risk variants in women of African ancestry, an underrepresented group."
+  },
+  {
+   "t": 96.05,
+   "s": "B",
+   "text": "Their attention-based deep learning model, SPARK-BC, predicted ten thousand two hundred fifty variants that alter enhancer activity, then mapped them to genes, cell types and programs."
+  },
+  {
+   "t": 109.23,
+   "s": "A",
+   "text": "Eight hundred twenty-seven variants specific to estrogen receptor positive disease were tied to oncogenic and differentiation programs that predict progression of precancerous lesions. AP-1 factors came up repeatedly as the disrupted regulators."
+  },
+  {
+   "t": 125.62,
+   "s": "B",
+   "text": "And the links were cell-type specific: mature luminal malignant cells, and a myofibroblast-like cancer-associated fibroblast state. But these are model predictions, and the summary describes no experimental validation, so the first paper's lesson applies here."
+  },
+  {
+   "t": 143.87,
+   "s": "A",
+   "text": "The takeaway: predictions and assays each capture part of variant function, so confidence should come from converging lines of evidence rather than any one of them."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Multi-evidence Framework for Variant-to-Function Mapping at Lipid Trait GWAS Loci",
+     "authors": "Q. V. Phan et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.07.772039",
+     "start": 14.3
+    },
+    {
+     "title": "Inherited regulatory variation links enhancer dysfunction to cellular states in ER+ breast cancer",
+     "authors": "S. Li et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.08.772278",
+     "start": 82.3
+    }
+   ]
+  }
+ ]
+}

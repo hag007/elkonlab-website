@@ -1,0 +1,107 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2df4e85c-4be6-32d7-b5c6-ddae68338c39",
+  "ce752508-6fac-34c1-95d2-e8560d317430"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2026-12-11",
+ "title": "Methylation risk prediction · Friday, December 11",
+ "seconds": 155.6,
+ "drive": "https://drive.google.com/open?id=1_y10yGznEKQyiq3qNqBLcNjLFsxC_xQO",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Friday, December 11."
+  },
+  {
+   "t": 7.2,
+   "s": "A",
+   "text": "Let's turn to Methylation risk prediction, with two papers today that both use epigenetic clocks as the outcome rather than as a predictor."
+  },
+  {
+   "t": 16.08,
+   "s": "B",
+   "text": "The first is from the Cuevas lab, published in PLoS One. The question is whether the link between how many children someone has and their epigenetic aging depends on partnership status."
+  },
+  {
+   "t": 28.42,
+   "s": "A",
+   "text": "They used 1,306 adults from the MIDUS study, a national sample of US adults, and looked at three measures: GrimAge2, PhenoAge and DunedinPACE."
+  },
+  {
+   "t": 39.8,
+   "s": "B",
+   "text": "And the pattern splits by group. Among divorced, separated or widowed adults, more children went with slower aging, clearest for DunedinPACE. Among never-married adults, more children went with faster aging, mainly on GrimAge2."
+  },
+  {
+   "t": 55.98,
+   "s": "A",
+   "text": "And among married adults, no association at all. So the average effect of parenthood could easily look like nothing while hiding opposite directions in subgroups."
+  },
+  {
+   "t": 65.53,
+   "s": "B",
+   "text": "One caution is that splitting about thirteen hundred people by partnership status leaves modest subgroups, and the signal shows up on different clocks in different groups. I would want to see that replicated before reading much into it."
+  },
+  {
+   "t": 80.0,
+   "s": "A",
+   "text": "The second paper is from the Katz lab, in the Journal of the Academy of Nutrition and Dietetics. It asks whether ultra-processed food intake tracks with epigenetic age."
+  },
+  {
+   "t": 90.2,
+   "s": "B",
+   "text": "The data are 1,769 older US adults from the Health and Retirement Study. The authors looked at total intake and nine food categories against five clocks: Horvath, Garagnani, PhenoAge, GrimAge2 and DunedinPACE."
+  },
+  {
+   "t": 108.5,
+   "s": "A",
+   "text": "Total intake was linked to higher GrimAge2 and DunedinPACE. Within categories, processed animal products and beverages showed the most consistent associations."
+  },
+  {
+   "t": 118.94,
+   "s": "B",
+   "text": "It is cross-sectional, so it cannot say that diet drives the clock, and the authors themselves call it preliminary. With five clocks and nine categories there are also a lot of comparisons in play."
+  },
+  {
+   "t": 132.0,
+   "s": "A",
+   "text": "What connects the two is that GrimAge2 and DunedinPACE carry the signal in both, which fits their design around mortality risk and pace of aging rather than chronological age."
+  },
+  {
+   "t": 143.68,
+   "s": "B",
+   "text": "The takeaway: these clocks pick up social and dietary exposures in US cohorts, but both results are observational associations that need replication."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Partnership status moderates the association between parenthood and epigenetic aging in a national sample of US adults",
+     "authors": "Mariana Rodrigues et al.",
+     "source": "PLoS One",
+     "date": "2026",
+     "url": "https://doi.org/10.1371/journal.pone.0362588",
+     "start": 16.1
+    },
+    {
+     "title": "Ultra-Processed Food Consumption Associated with Accelerated Epigenetic Age: A Cross-Sectional Analysis of the Health and Retirement Study",
+     "authors": "Marrium Mansoor et al.",
+     "source": "Journal of the Academy of Nutrition and Dietetics",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.jand.2026.156955",
+     "start": 80.0
+    }
+   ]
+  }
+ ]
+}

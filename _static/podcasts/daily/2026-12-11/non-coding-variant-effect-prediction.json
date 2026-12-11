@@ -1,0 +1,111 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "23d76b2b-43ee-35da-8a1e-a7f9f9f10c99",
+  "478c045e-8e17-32c1-a68b-c4975e07067b",
+  "ca915bec-6227-30ef-99f9-bb15d876c1a3"
+ ],
+ "topic": "Non-coding variant effect prediction",
+ "slug": "non-coding-variant-effect-prediction",
+ "date": "2026-12-11",
+ "title": "Non-coding variant effect prediction · Friday, December 11",
+ "seconds": 170.8,
+ "drive": "https://drive.google.com/open?id=1Qg04i-bcLtuhqXttwSZRz0A072MJIXAa",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Non-coding variant effect prediction, for Friday, December 11."
+  },
+  {
+   "t": 7.65,
+   "s": "A",
+   "text": "Let's turn to non-coding variant effect prediction, with three preprints that all probe what sequence models actually capture."
+  },
+  {
+   "t": 15.4,
+   "s": "B",
+   "text": "First, a bioRxiv preprint from the Lappalainen lab asks whether AlphaGenome variant predictions reflect gene-level dosage constraint. The authors scored observed variants within twenty kilobases of the transcription start site, for 315 ClinGen haploinsufficient genes and 333 background genes."
+  },
+  {
+   "t": 38.43,
+   "s": "A",
+   "text": "They combined those scores with allele frequencies into a predicted cis-regulatory variance per gene. Haploinsufficient genes came out lower, with a median ratio of 0.66."
+  },
+  {
+   "t": 50.11,
+   "s": "B",
+   "text": "The caveat is validation. The metric agreed only modestly with GTEx eQTL-derived variance and constraint scores at the gene level, and not with fine-mapped eQTL effect sizes at individual variants. So it is an aggregate signal, not a per-variant one."
+  },
+  {
+   "t": 69.15,
+   "s": "A",
+   "text": "That fits the second paper, an arXiv preprint from the Rahman lab on genomic language models. It asks which predictive capabilities actually improve when you adapt a model to a task."
+  },
+  {
+   "t": 80.23,
+   "s": "B",
+   "text": "The authors find an asymmetry. Adaptation adds real predictive value, but the benefit is concentrated in regulatory effects shared across cellular contexts. Context-specific effects remain substantially harder."
+  },
+  {
+   "t": 95.15,
+   "s": "A",
+   "text": "That held when each cell type was adapted separately, and it replicated in two further backbones, GENERATOR-v2 and HyenaDNA."
+  },
+  {
+   "t": 103.56,
+   "s": "B",
+   "text": "Third, a bioRxiv preprint from the Kundaje lab asks why different reporter assays give different readouts for the same sequence. They trained an interpretable convolutional network, ReporterNet, separately on episomal MPRA, lentiviral MPRA, STARR-seq and ATAC-STARR-seq data from K562 cells."
+  },
+  {
+   "t": 127.51,
+   "s": "A",
+   "text": "The models agreed across assays better than the measurements did, yet they learned distinct motif preferences. And for fine-mapped red blood cell trait variants, ChromBPNet accessibility models showed stronger enrichment than MPRA models, which beat STARR-seq models."
+  },
+  {
+   "t": 144.9,
+   "s": "B",
+   "text": "Initializing from ChromBPNet weights also improved prediction on small reporter libraries. Keep in mind this is one cell line, and all three papers are preprints."
+  },
+  {
+   "t": 156.47,
+   "s": "A",
+   "text": "The takeaway: these models carry real regulatory signal in aggregate and for shared effects, but individual-variant and context-specific predictions still need to be checked against the assay and the cell type."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Non-coding variant effect prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/non-coding-variant-effect-prediction/papers.html",
+   "papers": [
+    {
+     "title": "AlphaGenome-Predicted Cis-Regulatory Variance Is Lower in Haploinsufficient Genes",
+     "authors": "M. Marandi et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.08.772254",
+     "start": 15.4
+    },
+    {
+     "title": "Task Adaptation Preferentially Improves Shared Regulatory-Effect Prediction in Genomic Language Models",
+     "authors": "Nirjhor Datta et al.",
+     "source": "arXiv",
+     "date": "2026",
+     "url": null,
+     "start": 69.2
+    },
+    {
+     "title": "ReporterNet reveals sequence features underlying reporter assay differences and regulatory variant effects",
+     "authors": "Z. Chen and A. Kundaje",
+     "source": "bioRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.09.772770",
+     "start": 103.6
+    }
+   ]
+  }
+ ]
+}

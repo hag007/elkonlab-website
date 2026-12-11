@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "5dd7631a-bf8a-325c-8292-86a2bdd2b6b8",
+  "f7b1e593-3486-3dff-be5f-97220ea4a2d0"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-11",
+ "title": "Integrated risk prediction · Friday, December 11",
+ "seconds": 147.6,
+ "drive": "https://drive.google.com/open?id=13n6Maa9QID2z7oD5Dz75WIEj9WX2HckK",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Friday, December 11."
+  },
+  {
+   "t": 7.14,
+   "s": "A",
+   "text": "Let's turn to integrated risk prediction, where we have two papers on using polygenic scores to decide who gets cancer screening."
+  },
+  {
+   "t": 15.43,
+   "s": "B",
+   "text": "The first is from the Costa lab, in JCO Global Oncology. It's an implementation study called the BRIGHT project, asking whether breast cancer screening for women under fifty can be tailored to individual risk."
+  },
+  {
+   "t": 30.03,
+   "s": "A",
+   "text": "The authors enrolled 768 Portuguese women aged 35 to 49. Each got a polygenic score of 2,803 variants, combined with clinical risk factors and family history."
+  },
+  {
+   "t": 43.88,
+   "s": "B",
+   "text": "The mean ten-year absolute risk was 1.38 percent, and earlier screening was recommended for 48 percent of the women. The authors conclude the approach is feasible and well accepted."
+  },
+  {
+   "t": 56.73,
+   "s": "A",
+   "text": "The caution is that this is feasibility, not benefit. No outcome data are reported, so we don't know whether earlier screening actually catches more cancers or mainly adds imaging."
+  },
+  {
+   "t": 67.71,
+   "s": "B",
+   "text": "The second paper moves to lung cancer. It's from the Xu lab, in The Journal of Thoracic and Cardiovascular Surgery, and asks whether a polygenic score adds to smoking history when deciding who should be screened."
+  },
+  {
+   "t": 82.31,
+   "s": "A",
+   "text": "They used 20,314 participants from a single-centre biorepository, including 324 lung cancers. People were grouped by smoking history and screening eligibility, then by low, average or high polygenic score."
+  },
+  {
+   "t": 98.46,
+   "s": "B",
+   "text": "Lung cancer prevalence rose with the polygenic score within every smoking group. Screening-eligible people with a high score had a 39-fold higher risk than never smokers."
+  },
+  {
+   "t": 111.0,
+   "s": "A",
+   "text": "Some caveats. It's one centre, the case count is modest across nine cells, and this is prevalence in a biorepository, not prospective screening outcomes."
+  },
+  {
+   "t": 121.27,
+   "s": "B",
+   "text": "Taken together, the papers sit at different stages of the same path. One shows genetic risk stratifies within existing clinical categories, the other shows a combined model can be delivered to real patients."
+  },
+  {
+   "t": 135.35,
+   "s": "A",
+   "text": "The takeaway is that polygenic scores layered on clinical risk factors look deliverable and informative for screening decisions, but neither study yet shows that they improve outcomes."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Personalized Breast Cancer Screening in Portuguese Women Age 35-49 Using Polygenic Risk Score: The BRIGHT Project",
+     "authors": "G Nogueira-Costa et al.",
+     "source": "JCO Global Oncology",
+     "date": "2026",
+     "url": "https://doi.org/10.1200/go-26-00309",
+     "start": 15.4
+    },
+    {
+     "title": "Polygenic Risk Score May Lead to Improved Patient Identification and Risk Stratification in Lung Cancer Screening",
+     "authors": "S B Krantz et al.",
+     "source": "The Journal of Thoracic and Cardiovascular Surgery",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.jtcvs.2026.11.009",
+     "start": 67.7
+    }
+   ]
+  }
+ ]
+}

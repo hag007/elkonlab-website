@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "875dc5cd-30e6-39c7-8b07-003cdb4d13cc"
+ ],
+ "topic": "Polygenic risk prediction",
+ "slug": "polygenic-risk-prediction",
+ "date": "2026-12-11",
+ "title": "Polygenic risk prediction · Friday, December 11",
+ "seconds": 119.4,
+ "drive": "https://drive.google.com/open?id=1xRdqpgKbQfQPjdgOstx0lASR8vZBeOVS",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Polygenic risk prediction, for Friday, December 11."
+  },
+  {
+   "t": 7.12,
+   "s": "A",
+   "text": "Let's turn to polygenic risk prediction, where we have one paper today, on how well lipid scores travel across populations."
+  },
+  {
+   "t": 15.09,
+   "s": "B",
+   "text": "This comes from the Biobank lab, published in the Journal of the American Heart Association. The question is how well multi-ancestry lipid polygenic scores generalize, both across populations and across clinical contexts."
+  },
+  {
+   "t": 30.97,
+   "s": "A",
+   "text": "And the scale is large. The authors evaluated the scores in 592,829 participants from PAGE and eleven other studies, covering nine population groups."
+  },
+  {
+   "t": 43.75,
+   "s": "B",
+   "text": "They did not stop at ancestry, either. They stratified by population, age, sex, type 2 diabetes status and lipid-lowering medication, then added incident atherosclerotic cardiovascular disease and phenome-wide analyses."
+  },
+  {
+   "t": 61.11,
+   "s": "A",
+   "text": "The main result is that performance of the LDL cholesterol score varied substantially between populations. It was also better in women, in younger people, and in those without diabetes or lipid-lowering drugs."
+  },
+  {
+   "t": 74.56,
+   "s": "B",
+   "text": "The medication effect makes intuitive sense, since treatment changes the measured lipid level the score is trying to predict. Still, it means accuracy depends on who is being scored, even with a multi-ancestry score."
+  },
+  {
+   "t": 88.45,
+   "s": "A",
+   "text": "On the other hand, the scores remained strongly associated with hyperlipidemia and with several non-lipid diseases, so the signal is clearly there."
+  },
+  {
+   "t": 97.85,
+   "s": "B",
+   "text": "One caution from our side: we only have a summary to go on here, without effect sizes, so we cannot say how large these differences are."
+  },
+  {
+   "t": 107.48,
+   "s": "A",
+   "text": "The takeaway: a multi-ancestry lipid score is not one-size-fits-all, and its performance should be checked in the specific population and clinical setting where it will be used."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Polygenic risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/polygenic-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Lipid Polygenic Risk Score Performance Across Populations: From Demographics to Clinical Implications",
+     "authors": "Yanwei Cai et al.",
+     "source": "Journal of the American Heart Association",
+     "date": "2026",
+     "url": "https://doi.org/10.1161/jaha.126.050719",
+     "start": 15.1
+    }
+   ]
+  }
+ ]
+}

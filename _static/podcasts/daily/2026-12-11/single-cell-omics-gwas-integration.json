@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "0e52a0f1-8727-341a-a8cb-9ad086ad8bb6",
+  "c82c713d-320a-3be6-9cd2-c29f1846dcc1"
+ ],
+ "topic": "Single-cell omics & GWAS integration",
+ "slug": "single-cell-omics-gwas-integration",
+ "date": "2026-12-11",
+ "title": "Single-cell omics & GWAS integration · Friday, December 11",
+ "seconds": 165.5,
+ "drive": "https://drive.google.com/open?id=1Efvg94IN__e-Knr1thdKllT36SbZmoED",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Single-cell omics & GWAS integration, for Friday, December 11."
+  },
+  {
+   "t": 8.23,
+   "s": "A",
+   "text": "Let's turn to single-cell omics and GWAS integration, with two papers on connecting noncoding risk variants to the genes they regulate."
+  },
+  {
+   "t": 17.18,
+   "s": "B",
+   "text": "The first is Calibre, a bioRxiv preprint from the Li lab. The question is how to link regulatory elements to their target genes from single-cell multiome data while keeping the false discovery rate honest."
+  },
+  {
+   "t": 31.59,
+   "s": "A",
+   "text": "And the approach is generalized linear models plus a synthetic-null calibration step. It covers three kinds of links: cell-type-specific ones, differential links between conditions, and links that change along a trajectory."
+  },
+  {
+   "t": 45.14,
+   "s": "B",
+   "text": "The authors tested it on eleven multiome datasets, about 335,000 cells across 37 cell-type populations. Compared with competing methods, its links were more enriched for promoter capture Hi-C contacts, fine-mapped eQTLs and fine-mapped GWAS variants."
+  },
+  {
+   "t": 66.21,
+   "s": "A",
+   "text": "They also used it to nominate target genes for noncoding disease variants in relevant cell types. Keep in mind it is a preprint, and enrichment against orthogonal data is supportive rather than direct validation of any single link."
+  },
+  {
+   "t": 81.4,
+   "s": "B",
+   "text": "The second paper, from the Greally lab in Cell Genomics, asks how well measured molecular QTLs and deep-learning variant-effect predictions explain immune GWAS loci in CD4 positive T cells."
+  },
+  {
+   "t": 96.88,
+   "s": "A",
+   "text": "They combined single-cell eQTLs with bulk chromatin accessibility QTLs, and compared those to predictions from a model trained on matched accessibility data."
+  },
+  {
+   "t": 107.83,
+   "s": "B",
+   "text": "The measured QTLs, mostly the chromatin ones, pointed to candidate mechanisms at 39.1 percent of immune GWAS loci. The predictive model reached 14.3 percent, and it recovered only a small share of the empirically detected QTLs."
+  },
+  {
+   "t": 126.66,
+   "s": "A",
+   "text": "So in this setting, measurement still beats prediction by a wide margin. The caveats are that this is one cell type, and that even the better approach leaves most loci without a candidate mechanism."
+  },
+  {
+   "t": 138.44,
+   "s": "B",
+   "text": "The two papers fit together nicely. One sharpens the statistics for element-to-gene links from multiome data, the other shows that empirical chromatin data carries much of the signal at GWAS loci."
+  },
+  {
+   "t": 152.83,
+   "s": "A",
+   "text": "The takeaway: for interpreting noncoding risk variants, well-calibrated empirical regulatory maps in the right cell type remain more informative than sequence-based prediction alone."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Single-cell omics & GWAS integration",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/single-cell-omics-gwas-integration/papers.html",
+   "papers": [
+    {
+     "title": "Calibre: calibrated inference of context-dependent cis-regulatory element-gene links from single-cell multiome data",
+     "authors": "Chenxin Jiang et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-09",
+     "url": "https://doi.org/10.64898/2026.12.07.772095",
+     "start": 17.2
+    },
+    {
+     "title": "Integrating multi-omic QTLs and predictive models reveals regulatory architectures at immune-related GWAS loci in CD4+ T lymphocytes",
+     "authors": "Marliette R Matos et al.",
+     "source": "Cell Genomics",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.xgen.2026.101430",
+     "start": 81.4
+    }
+   ]
+  }
+ ]
+}
