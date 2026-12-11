@@ -1,6 +1,6 @@
 # References
 
-874 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+875 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -487,7 +487,8 @@
 27. H Yang, L Chen, A Li, et al.. OMIGAT: Multi-Feature Enhanced Collaborative Attention and Graph Convolution Model for Cancer Driver Gene Identification. *Interdisciplinary sciences, computational life sciences*. 2026. doi: [10.1007/s12539-026-00887-8](https://doi.org/10.1007/s12539-026-00887-8) PMID: [43062793](https://pubmed.ncbi.nlm.nih.gov/43062793/)
 28. Mustafa Can Yılmaz. Comparative dairy-trait QTL analysis in ruminants with stability-aware network prioritization in cattle. *Mammalian Genome*. 2026. doi: [10.1007/s00335-026-10304-6](https://doi.org/10.1007/s00335-026-10304-6) PMID: [43155297](https://pubmed.ncbi.nlm.nih.gov/43155297/)
 29. Carme Zambrana, Sam F L Windels, Noël Malod-Dognin, et al.. Pan-viral disease mechanisms unveil the sweet spot for therapeutic intervention. *Journal of the Royal Society, Interface*. 2026. doi: [10.1098/rsif.2025.1275](https://doi.org/10.1098/rsif.2025.1275) PMID: [43154583](https://pubmed.ncbi.nlm.nih.gov/43154583/)
-30. H Zhang, Y Xia, Z Mo, et al.. Seed exposure and normalization sensitivity in network-propagation drug ranking by gene-set averaging: An adrenocortical carcinoma audit with breast-cancer and melanoma comparisons. *PLoS One*. 2026. doi: [10.1371/journal.pone.0358301](https://doi.org/10.1371/journal.pone.0358301) PMID: [43138175](https://pubmed.ncbi.nlm.nih.gov/43138175/)
+30. N. Zarate, P. E. Anderson, J. M. Davidson. Ensemble graph attention networks for interpretable biomarker discovery in cancer transcriptomics. *bioRxiv*. 2026. doi: [10.64898/2026.12.08.772298](https://doi.org/10.64898/2026.12.08.772298)
+31. H Zhang, Y Xia, Z Mo, et al.. Seed exposure and normalization sensitivity in network-propagation drug ranking by gene-set averaging: An adrenocortical carcinoma audit with breast-cancer and melanoma comparisons. *PLoS One*. 2026. doi: [10.1371/journal.pone.0358301](https://doi.org/10.1371/journal.pone.0358301) PMID: [43138175](https://pubmed.ncbi.nlm.nih.gov/43138175/)
 
 ## Enhancers & 3D genome
 
