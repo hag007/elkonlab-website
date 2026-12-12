@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "c8a86510-b69f-38e6-b0a8-582a7755eada"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2026-12-12",
+ "title": "Methylation risk prediction · Saturday, December 12",
+ "seconds": 118.4,
+ "drive": "https://drive.google.com/open?id=1-2TI0McFX5NF0oBFvRawCYocJFpbTaUR",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Saturday, December 12."
+  },
+  {
+   "t": 7.12,
+   "s": "A",
+   "text": "Let's turn to Methylation risk prediction, with one new paper today, a bioRxiv preprint from the Fellay lab called EpiHydra."
+  },
+  {
+   "t": 15.58,
+   "s": "B",
+   "text": "The starting problem is familiar to anyone who runs several epigenetic clocks side by side. They can disagree for purely technical reasons, such as CpGs missing from the array or the processed data, rather than anything biological."
+  },
+  {
+   "t": 32.61,
+   "s": "A",
+   "text": "So the authors take MethylGPT, a methylation foundation model, and adapt it with low-rank adaptation. Then they add a small output head per clock, so one shared model produces several clock estimates at once."
+  },
+  {
+   "t": 45.99,
+   "s": "B",
+   "text": "And it reproduces the Horvath, Hannum and PhenoAge clocks closely, with correlations of at least zero point nine four. The more interesting result is robustness: as CpG missingness grows, it loses accuracy more slowly than the original linear clocks and the principal-component versions."
+  },
+  {
+   "t": 66.42,
+   "s": "A",
+   "text": "They also test it on a real biological signal. In the Swiss HIV Cohort Study, it recovered the known drop in epigenetic age acceleration after successful treatment, and the signal was stronger for its Horvath estimate than for the original Horvath clock."
+  },
+  {
+   "t": 83.17,
+   "s": "B",
+   "text": "A few cautions. This is a preprint, so not yet peer reviewed, and we only have a summary here, without sample sizes or ancestry details. Also, the model is trained to imitate existing clocks, so it inherits whatever those clocks do and do not capture."
+  },
+  {
+   "t": 101.08,
+   "s": "A",
+   "text": "And the validation we know of is a single cohort, so replication elsewhere would be good to see."
+  },
+  {
+   "t": 107.0,
+   "s": "B",
+   "text": "The takeaway: adapting a foundation model may make established epigenetic clocks more tolerant of missing data, but it needs independent confirmation."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "EpiHydra : Robust Multi-Clock Epigenetic Age Estimation via Foundation Model Adaptation",
+     "authors": "B. Ryan et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.08.771391",
+     "start": 7.1
+    }
+   ]
+  }
+ ]
+}

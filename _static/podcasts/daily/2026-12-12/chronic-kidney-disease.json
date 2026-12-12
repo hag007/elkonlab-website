@@ -1,0 +1,120 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "1d8e124d-4f8b-3bc4-ac67-91b16cfa1844",
+  "a91623a9-8ce0-336c-8987-2a281d73e9e8",
+  "e85e9972-8833-310f-873d-062e3996254d",
+  "f6b8a61e-5e69-35e2-9ce9-0fa2f638cc51"
+ ],
+ "topic": "Chronic Kidney Disease",
+ "slug": "chronic-kidney-disease",
+ "date": "2026-12-12",
+ "title": "Chronic Kidney Disease · Saturday, December 12",
+ "seconds": 184.2,
+ "drive": "https://drive.google.com/open?id=10Riv5hxRTkTjeAD1K7amUoEeEmNNVgng",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Chronic Kidney Disease, for Saturday, December 12."
+  },
+  {
+   "t": 6.71,
+   "s": "A",
+   "text": "Let's turn to Chronic Kidney Disease, where three of today's four papers are about cystic kidneys."
+  },
+  {
+   "t": 12.46,
+   "s": "B",
+   "text": "The one I'd start with is a bioRxiv preprint from the Pei lab, testing the two-hit model of cyst formation in autosomal dominant polycystic kidney disease. They used pigs engineered to carry one loss-of-function Pkd1 allele, which do develop the disease."
+  },
+  {
+   "t": 31.03,
+   "s": "A",
+   "text": "And the approach was single-cell DNA sequencing of Pkd1 and Pkd2, in cells from cysts and from non-cystic tissue. They found no clonal cysts and no somatic driver mutations, only a handful of low-frequency likely pathogenic variants, and those appeared in both tissue types."
+  },
+  {
+   "t": 50.36,
+   "s": "B",
+   "text": "The authors read that as mosaicism, and as evidence against a second somatic hit driving early cysts. The caution is that this is three young animals, in a preprint, and it speaks to early disease only."
+  },
+  {
+   "t": 63.88,
+   "s": "A",
+   "text": "Staying with the same disease, the Alibrandi lab in Kidney360 asks whether common variants in the three adducin genes modify severity beyond the PKD1 or PKD2 genotype. It's a retrospective candidate-gene study of 178 genotyped patients."
+  },
+  {
+   "t": 82.93,
+   "s": "B",
+   "text": "For one ADD3 variant, carriers of the wild-type A A genotype had lower eGFR, larger kidneys and earlier kidney failure, while ADD1 and ADD2 showed nothing. But among 76 tolvaptan-treated patients, it was the G-allele carriers who lost eGFR faster."
+  },
+  {
+   "t": 102.8,
+   "s": "A",
+   "text": "So the direction flips with treatment, which is presumably the paradox in the title. With a candidate-gene design and subgroups this small, the authors themselves say it needs replication in larger cohorts."
+  },
+  {
+   "t": 115.29,
+   "s": "B",
+   "text": "Third, from the Zhao lab in the Journal of Diabetes Investigation, two GCKR variants genotyped in 1,427 Han Chinese adults with type 2 diabetes. The T alleles were associated with more diabetic kidney disease and a higher urinary albumin-to-creatinine ratio, but not with eGFR or with retinopathy."
+  },
+  {
+   "t": 141.65,
+   "s": "A",
+   "text": "That hints at a kidney-specific effect among the microvascular complications, though it's cross-sectional, in one ancestry, and awaits prospective confirmation."
+  },
+  {
+   "t": 151.71,
+   "s": "B",
+   "text": "Finally, a Research Square preprint from the AlHadari lab reports a rare heterozygous BICC1 splice-region variant of uncertain significance, which tracks with mild cystic kidney disease in a man and his mother, and is absent in an unaffected brother."
+  },
+  {
+   "t": 169.06,
+   "s": "A",
+   "text": "The takeaway: today's kidney papers offer interesting leads on what shapes cystic and diabetic kidney disease beyond the primary mutation, but every one rests on small or single-cohort data and needs replication."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Chronic Kidney Disease",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/chronic-kidney-disease/papers.html",
+   "papers": [
+    {
+     "title": "Familial Cystic Kidney Disease Due to a Novel BICC1 Variant: Expanding Clinical Recognition",
+     "authors": "Hany Michael Tobia et al.",
+     "source": "Research Square",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.21203/rs.3.rs-11573214/v1",
+     "start": 151.7
+    },
+    {
+     "title": "Differential association of GCKR variants with microvascular complications in Chinese patients with type 2 diabetes",
+     "authors": "Xiaojing Wang et al.",
+     "source": "Journal of diabetes investigation",
+     "date": "2026",
+     "url": "https://doi.org/10.1111/jdi.70504",
+     "start": 115.3
+    },
+    {
+     "title": "The Cytoskeletal Paradox of Autosomal Dominant Polycystic Kidney Disease: γ-Adducin Variants Modify Disease Progression and Tolvaptan Response: A Retrospective Cohort Study",
+     "authors": "Liliana Italia De Rosa et al.",
+     "source": "Kidney360",
+     "date": "2026",
+     "url": "https://doi.org/10.34067/kid.0000001428",
+     "start": 63.9
+    },
+    {
+     "title": "Somatic variants in a pig model of early autosomal dominant polycystic kidney disease",
+     "authors": "Alan Yu et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.07.772099",
+     "start": 12.5
+    }
+   ]
+  }
+ ]
+}

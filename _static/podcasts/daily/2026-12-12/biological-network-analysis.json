@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "af6f876d-819f-3bf4-9a05-134dfe2e2ffc"
+ ],
+ "topic": "Biological network analysis",
+ "slug": "biological-network-analysis",
+ "date": "2026-12-12",
+ "title": "Biological network analysis · Saturday, December 12",
+ "seconds": 105.5,
+ "drive": "https://drive.google.com/open?id=1BwQNdBlse-t7SSzeyGuJ5Owty7REeXHp",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Biological network analysis, for Saturday, December 12."
+  },
+  {
+   "t": 7.59,
+   "s": "A",
+   "text": "Let's turn to Biological network analysis, where we have one new paper today."
+  },
+  {
+   "t": 12.68,
+   "s": "B",
+   "text": "It comes from the Davidson lab, a preprint on bioRxiv. The question is whether grounding biomarker discovery in biological networks makes gene signatures more reproducible, a long-standing weakness of expression signatures in cancer."
+  },
+  {
+   "t": 29.5,
+   "s": "A",
+   "text": "Each patient's transcriptome becomes a graph, with edges from protein interaction, pathway and co-expression networks. On top of that the authors train an ensemble of graph attention models."
+  },
+  {
+   "t": 41.15,
+   "s": "B",
+   "text": "And the ensemble is the filter. A gene is kept only if a majority of the models agree on it, so the signature does not depend on the quirks of one model."
+  },
+  {
+   "t": 51.66,
+   "s": "A",
+   "text": "In breast cancer subtyping they get 106 high-confidence biomarkers. The interesting part is where those genes sit. All of them were at terminal network positions linked to known oncogenic regulators, rather than being hubs."
+  },
+  {
+   "t": 66.13,
+   "s": "B",
+   "text": "So the markers look like readouts downstream of the regulators. A 105-gene linear classifier derived from them kept strong performance, which suggests the genes carry the signal without the full graph model."
+  },
+  {
+   "t": 80.64,
+   "s": "A",
+   "text": "A few cautions. This is a preprint, the summary describes one cancer type, and it does not mention validation in independent cohorts. Reproducibility is the claim, so that needs testing."
+  },
+  {
+   "t": 92.19,
+   "s": "B",
+   "text": "The takeaway: requiring agreement across network-based models may give more stable signatures, and the informative genes may sit at the edges of the network rather than at its hubs."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Biological network analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/biological-network-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Ensemble graph attention networks for interpretable biomarker discovery in cancer transcriptomics",
+     "authors": "N. Zarate et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.08.772298",
+     "start": 12.7
+    }
+   ]
+  }
+ ]
+}

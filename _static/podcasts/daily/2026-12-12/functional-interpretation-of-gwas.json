@@ -1,0 +1,121 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "187df66e-754a-3735-869d-0663bc46bd35",
+  "9ee8cb2e-a370-3421-9af4-5d80115be48e",
+  "cbf31400-71fe-3286-bc91-73ae561e895b"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-12",
+ "title": "Functional interpretation of GWAS · Saturday, December 12",
+ "seconds": 180.0,
+ "drive": "https://drive.google.com/open?id=1OpUPEpnP1RD-enUAoq0rmHRMzatrNMJI",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Saturday, December 12."
+  },
+  {
+   "t": 7.71,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS, with three papers that each try to move from association signals to biology."
+  },
+  {
+   "t": 16.1,
+   "s": "B",
+   "text": "First, a medRxiv preprint from the Huckins lab on chronic pain. It asks whether pain is better studied genetically as a latent dimension of the UK Biobank pain questionnaire, rather than item by item."
+  },
+  {
+   "t": 30.43,
+   "s": "A",
+   "text": "The authors ran GWAS on 58 questionnaire items in about 170,000 participants, and on 14 dimensions from a factor analysis. They interpreted the first dimension with stratified LD score regression, S-PrediXcan and enrichment tests."
+  },
+  {
+   "t": 47.5,
+   "s": "B",
+   "text": "That first dimension explained almost 20 percent of questionnaire variance and was significantly heritable. It gave more than 400 gene-tissue associations, with heritability concentrated in conserved regions under negative selection."
+  },
+  {
+   "t": 63.72,
+   "s": "A",
+   "text": "The caveats: it is a preprint, a single biobank, and a latent dimension is harder to interpret clinically."
+  },
+  {
+   "t": 70.75,
+   "s": "B",
+   "text": "Next, a bioRxiv preprint from the Wood lab asks which regulatory mechanisms in excitatory neurons connect genetic risk to Parkinson's and Alzheimer's disease."
+  },
+  {
+   "t": 82.92,
+   "s": "A",
+   "text": "They built an enhancer-based gene regulatory network from single-nucleus multiome data, then overlaid GWAS and disease differential expression data."
+  },
+  {
+   "t": 92.95,
+   "s": "B",
+   "text": "That prioritised CSK, RUFY1 and IDUA for Parkinson's, and ZBTB16, DYNC1L1, PTK2B, SP1 and VEGFA for Alzheimer's. SP1 emerged as a regulatory hub shared by both diseases, with convergence on protein homeostasis and endosomal trafficking."
+  },
+  {
+   "t": 116.41,
+   "s": "A",
+   "text": "These are network-based prioritisations in one cell type, so they are candidates rather than validated mechanisms."
+  },
+  {
+   "t": 123.67,
+   "s": "B",
+   "text": "The third paper, from the Yin lab in Molecular Genetics and Genomics, asks which immune cell types and genes mediate genetic risk for physical, psychological and social frailty."
+  },
+  {
+   "t": 136.2,
+   "s": "A",
+   "text": "The authors combined single-cell expression QTLs from 14 immune cell types with frailty GWAS, using Mendelian randomization and Bayesian colocalization. Colocalization supported 165 genes, and 14 cross-domain candidates were prioritised, including CRHR1, TUFM, CISD1 and PM20D1."
+  },
+  {
+   "t": 160.45,
+   "s": "B",
+   "text": "The caution is that replication was only partial, so the gene list is provisional."
+  },
+  {
+   "t": 166.11,
+   "s": "A",
+   "text": "The takeaway: across pain, neurodegeneration and frailty, cell-type and tissue-resolved annotation is producing concrete gene candidates, but all three sets still need independent replication."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Characterizing the genetics of complex chronic pain profiles: dimension-reduction genome wide association in the UK Biobank Experience of Pain questionnaire",
+     "authors": "K. J. A. Johnston et al.",
+     "source": "medRxiv",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.64898/2026.12.09.26370056",
+     "start": 16.1
+    },
+    {
+     "title": "Single-cell regulatory networks reveal convergent transcriptional mechanisms in Parkinson's and Alzheimer's disease",
+     "authors": "N. A. Shar et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.64898/2026.12.10.772530",
+     "start": 70.8
+    },
+    {
+     "title": "Mapping the immune-genetic architecture of frailty-related traits across physical, psychological, and social frailty: a single-cell Mendelian randomization and colocalization analysis",
+     "authors": "X. Huang et al.",
+     "source": "Molecular Genetics and Genomics",
+     "date": "2026",
+     "url": "https://doi.org/10.1007/s00438-026-02558-1",
+     "start": 123.7
+    }
+   ]
+  }
+ ]
+}

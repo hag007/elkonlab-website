@@ -1,0 +1,121 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "16bfd8e4-a035-3331-bf12-fd749f0952ce",
+  "52cc2001-e2fb-3c8e-a9c3-a4710db491cd",
+  "5464d79b-bd88-3f50-9dfb-f6c57221813d"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-12",
+ "title": "Enhancers & 3D genome · Saturday, December 12",
+ "seconds": 182.9,
+ "drive": "https://drive.google.com/open?id=1GloxCK_sGrvdh310YpQs73SD-d47r_-W",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Saturday, December 12."
+  },
+  {
+   "t": 7.39,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome, with three new preprints, all on bioRxiv."
+  },
+  {
+   "t": 13.37,
+   "s": "B",
+   "text": "The first is from the Human Pangenome Reference Consortium. They ask what we miss when chromatin is measured against a single linear reference."
+  },
+  {
+   "t": 22.55,
+   "s": "A",
+   "text": "They profiled accessibility and protein occupancy with Fiber-seq on 78 human haplotypes, each mapped within the donor's own diploid assembly, and then compared them through a pangenome graph."
+  },
+  {
+   "t": 35.32,
+   "s": "B",
+   "text": "And the answer is that we miss quite a lot. Nine percent of accessible regulatory elements lie in sequence that is absent from GRCh38, and structural variation is the leading genetic cause of haplotype-selective accessibility."
+  },
+  {
+   "t": 52.52,
+   "s": "A",
+   "text": "The authors resolved driver variants at 3,233 elements and tested 5,204 alleles experimentally. Most acted independently of the surrounding haplotype, with a concentration in MHC class two, where variants reshape CTCF-bound elements."
+  },
+  {
+   "t": 71.65,
+   "s": "B",
+   "text": "A caution is that 78 haplotypes is still a small sample of human diversity, and this is not yet peer reviewed. The second preprint, from the Xie lab, moves from sequence to dynamics."
+  },
+  {
+   "t": 84.97,
+   "s": "A",
+   "text": "They ask how a distal enhancer sustains transcriptional bursts that last minutes. They used multiplexed live-cell super-resolution imaging of the endogenous Klf4 locus."
+  },
+  {
+   "t": 96.33,
+   "s": "B",
+   "text": "The enhancer and promoter stay about 300 nanometers apart and meet only for seconds, which is too brief to explain the bursts. Instead, hubs containing BRD4, about 470 nanometers across with a half-life of about 7.5 minutes, assemble between the two before a burst and then stay near the promoter."
+  },
+  {
+   "t": 119.44,
+   "s": "A",
+   "text": "So the authors propose a hub-relay model rather than sustained direct contact. Keep in mind this is one locus, so how general it is remains open."
+  },
+  {
+   "t": 128.73,
+   "s": "B",
+   "text": "The third, from the Wang lab, looks at how the androgen receptor shapes higher-order chromatin during muscle formation, using castrated pigs and primary porcine myoblasts."
+  },
+  {
+   "t": 141.15,
+   "s": "A",
+   "text": "Ligand-bound receptor binds mainly distal sites, activates enhancers and directly sets up long-range interactions that drive myogenic genes. Without androgen it does not bind chromatin at all."
+  },
+  {
+   "t": 154.77,
+   "s": "B",
+   "text": "An engineered receptor lacking the ligand-binding domain still binds chromatin and partly rescues the myogenic defects of androgen depletion. It is a pig model, so translation to human muscle is untested."
+  },
+  {
+   "t": 169.95,
+   "s": "A",
+   "text": "The takeaway: enhancer function depends on sequence we may not have in the reference, on transient hubs rather than stable loops, and on factors that build long-range contacts on demand."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "Genetic drivers of chromatin variation across the human pangenome",
+     "authors": "A. Minkina et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.09.772700",
+     "start": 13.4
+    },
+    {
+     "title": "Dynamic Transcriptional Hubs Relay Distal Enhancer Activity to Gene Bursting in Live Cells",
+     "authors": "A. Jana et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.09.772735",
+     "start": 71.7
+    },
+    {
+     "title": "Androgen receptor-mediated chromatin interactions regulate myogenesis",
+     "authors": "B. Hou et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.08.772302",
+     "start": 128.7
+    }
+   ]
+  }
+ ]
+}

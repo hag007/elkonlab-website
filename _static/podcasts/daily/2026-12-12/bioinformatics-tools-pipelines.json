@@ -1,0 +1,139 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "1284db41-da6f-3c01-8a65-0402f7a5f9fa",
+  "20a12ee7-f684-3c41-a872-f0c0f95ceeb7",
+  "28753c7a-5255-3d69-ad61-cce1caaea994",
+  "4b832b48-de4c-33b8-841e-3b852b26dd6b",
+  "74076306-8757-3384-9afb-7bf41200daa0"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-12",
+ "title": "Bioinformatics tools & pipelines · Saturday, December 12",
+ "seconds": 163.9,
+ "drive": "https://drive.google.com/open?id=1iwEulYL100W9QNZ6NN1MCWk8-SFBnmR_",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Saturday, December 12."
+  },
+  {
+   "t": 7.82,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines, where we have five new papers, two of them preprints."
+  },
+  {
+   "t": 14.51,
+   "s": "B",
+   "text": "I'd start with PerturbNMF, a bioRxiv preprint from the Engreitz lab. Perturb-seq studies lack a consistent, scalable way to infer gene programs, find their regulators and annotate them."
+  },
+  {
+   "t": 28.38,
+   "s": "A",
+   "text": "The workflow runs GPU-accelerated consensus NMF, then tests which perturbed genes regulate each program. Annotation uses enrichment tests plus agentic AI tools."
+  },
+  {
+   "t": 40.17,
+   "s": "B",
+   "text": "The authors report it reproduced the findings of a coronary artery disease dataset in days instead of months, and pointed to NFIB as a candidate regulator of extracellular matrix genes in endothelial cells."
+  },
+  {
+   "t": 55.96,
+   "s": "A",
+   "text": "Two cautions. It is a preprint, and NFIB is a candidate, not a validated regulator. I would also want to see how the AI-based annotations are checked."
+  },
+  {
+   "t": 65.4,
+   "s": "B",
+   "text": "Next, MirMachine 2 from the Fromm lab, in Cell Genomics. Automated microRNA annotation has not kept pace with the number of sequenced genomes."
+  },
+  {
+   "t": 76.39,
+   "s": "A",
+   "text": "Run across thousands of animal genomes, the pipeline shows that many apparent losses of conserved microRNAs are artefacts of the method, especially in poorly represented lineages."
+  },
+  {
+   "t": 88.73,
+   "s": "B",
+   "text": "That matters for comparative genomics, because an absence in an annotation is easily read as a real evolutionary loss."
+  },
+  {
+   "t": 97.64,
+   "s": "A",
+   "text": "A related quality-control theme comes from the Huber lab on bioRxiv. SegTraQ is a Python package that scores spatial transcriptomics segmentation by cell morphology, transcript coverage, expression purity and vertical cell overlap."
+  },
+  {
+   "t": 113.22,
+   "s": "B",
+   "text": "It was validated on simulated errors and a real tissue fold, then used to flag low-quality CosMx samples and to compare segmentation methods on Xenium and Visium HD data. Again, a preprint."
+  },
+  {
+   "t": 128.25,
+   "s": "A",
+   "text": "Briefly, the Jin lab has a STAR Protocols workflow for consolidating hundreds of GWAS on GRCh38, ending in a phenotype-stratified Circos plot."
+  },
+  {
+   "t": 139.5,
+   "s": "B",
+   "text": "And StrainVis, from the Enav lab in mSystems, is a web platform that combines mutation-based and synteny-based strain tracking in microbiome data without programming, though no benchmark numbers are given."
+  },
+  {
+   "t": 154.33,
+   "s": "A",
+   "text": "The takeaway is that several of today's tools are less about new analyses and more about checking whether the ones we already run can be trusted."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "Protocol for systematic summarization and visualization of extensive GWAS results across diverse phenotypes",
+     "authors": "L Li et al.",
+     "source": "STAR Protocols",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.xpro.2026.105037",
+     "start": 128.2
+    },
+    {
+     "title": "SegTraQ: A toolbox to assess segmentation and transcript assignment quality in spatial transcriptomics data",
+     "authors": "D. Lazic et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.08.772380",
+     "start": 97.6
+    },
+    {
+     "title": "MirMachine 2: A scalable, evolutionarily informed pipeline for microRNA annotation and comparative genomics across thousands of animal genomes",
+     "authors": "VM Paynter et al.",
+     "source": "Cell Genomics",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.xgen.2026.101456",
+     "start": 65.4
+    },
+    {
+     "title": "StrainVis: interactive visual strain-level analysis of microbiome data",
+     "authors": "I Paz et al.",
+     "source": "mSystems",
+     "date": "2026",
+     "url": "https://doi.org/10.1128/msystems.01371-26",
+     "start": 139.5
+    },
+    {
+     "title": "PerturbNMF: Scalable inference, analysis, and annotation of gene programs from Perturb-seq experiments",
+     "authors": "Y. A. Mo et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.09.772704",
+     "start": 14.5
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "c115aa66-0a51-3bad-b0a3-5d0c70752a75"
+ ],
+ "topic": "Single-cell omics & GWAS integration",
+ "slug": "single-cell-omics-gwas-integration",
+ "date": "2026-12-12",
+ "title": "Single-cell omics & GWAS integration · Saturday, December 12",
+ "seconds": 120.4,
+ "drive": "https://drive.google.com/open?id=1meggKHZ_yovNwps-YyRAyYm0qIC0LSm2",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Single-cell omics & GWAS integration, for Saturday, December 12."
+  },
+  {
+   "t": 8.18,
+   "s": "A",
+   "text": "Let's turn to single-cell omics and GWAS integration. One paper today, a medRxiv preprint from the Xu lab, asking whether we can test heritability enrichment for a single regulatory element, or just a handful of SNPs."
+  },
+  {
+   "t": 22.76,
+   "s": "B",
+   "text": "Which is exactly where the standard tools struggle. Stratified LD score regression and variance-component methods break down when the annotation is that small."
+  },
+  {
+   "t": 33.39,
+   "s": "A",
+   "text": "Their method is called THETA. It starts from per-SNP heritability estimates produced by genome-wide Bayesian fine-mapping, for example SBayesRC. Then it uses machine learning to build a feature-matched null from SNPs that are confidently null."
+  },
+  {
+   "t": 48.68,
+   "s": "B",
+   "text": "And from there it combines SNP-level p-values over whatever SNP set you care about. So the unit of testing can be one single-cell ATAC peak rather than a whole cell-type annotation."
+  },
+  {
+   "t": 60.65,
+   "s": "A",
+   "text": "The showcase is multiple sclerosis. Across seventy-six epigenomic datasets, the authors report seven hundred twenty-eight cell-type-specific peaks with significant enrichment. The IL2RA locus, for instance, resolves to elements in CD4 and regulatory T-cell subsets."
+  },
+  {
+   "t": 79.56,
+   "s": "B",
+   "text": "They also flag an immature oligodendrocyte gene program that stratified LD score regression and MAGMA missed. That is interesting, because it points beyond the immune compartment."
+  },
+  {
+   "t": 91.97,
+   "s": "A",
+   "text": "Some caution, though. This is a preprint, and we only have the summary to go on. The results also inherit whatever the upstream fine-mapping gets right or wrong, and the null depends on which SNPs are called confidently null."
+  },
+  {
+   "t": 105.2,
+   "s": "B",
+   "text": "So we would want to see calibration and replication in other traits. The takeaway: enrichment testing may be moving from whole cell types down to individual regulatory elements, but it needs independent validation."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Single-cell omics & GWAS integration",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/single-cell-omics-gwas-integration/papers.html",
+   "papers": [
+    {
+     "title": "Heritability enrichment testing for individual regulatory elements and small SNP sets",
+     "authors": "Kipper Fletez-Brant et al.",
+     "source": "medRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.08.26370002",
+     "start": 8.2
+    }
+   ]
+  }
+ ]
+}

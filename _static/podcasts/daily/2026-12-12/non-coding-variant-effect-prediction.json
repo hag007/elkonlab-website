@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "35a3ff5b-0f22-388d-9fbb-bbdcf899bd3c",
+  "b2e4b86c-b6f5-3d63-9e6a-39bfc9da9a5c"
+ ],
+ "topic": "Non-coding variant effect prediction",
+ "slug": "non-coding-variant-effect-prediction",
+ "date": "2026-12-12",
+ "title": "Non-coding variant effect prediction · Saturday, December 12",
+ "seconds": 166.6,
+ "drive": "https://drive.google.com/open?id=1jKci5LiEaLS7XewrafSTJ-J7ADpfk1je",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Non-coding variant effect prediction, for Saturday, December 12."
+  },
+  {
+   "t": 7.56,
+   "s": "A",
+   "text": "Let's turn to non-coding variant effect prediction, with two preprints today."
+  },
+  {
+   "t": 12.28,
+   "s": "B",
+   "text": "The first, from the Yurukcu lab on Preprints dot org, asks how well sequence-to-expression models predict expression differences between individuals, especially for genes not seen in training. The authors build a benchmark from GEUVADIS and 1000 Genomes that splits genes by chromosome, audits paralogs, and keeps only genes with a verified cis-heritability ceiling."
+  },
+  {
+   "t": 38.13,
+   "s": "A",
+   "text": "And the results are sobering. Per-gene linear models reach a median Spearman of about 0.2 on held-out individuals, while zero-shot Enformer sits around 0.05, often with the wrong sign."
+  },
+  {
+   "t": 51.58,
+   "s": "B",
+   "text": "The authors also tried a new gene-agnostic variant-effect model, built on motif disruption or Enformer mutagenesis features, and it showed no transfer to held-out genes. They estimate about 40 to 80 labelled individuals per gene are needed to reach 0.2."
+  },
+  {
+   "t": 71.34,
+   "s": "A",
+   "text": "Two cautions. European-trained models lost most of their accuracy in African individuals, and the Enformer arm was run at reduced numerical precision, so the authors say those numbers are not calibrated."
+  },
+  {
+   "t": 84.74,
+   "s": "B",
+   "text": "The second preprint, from the Wen lab on bioRxiv, moves to RNA. RNAProfile-Q asks whether one sequence model can learn from many post-transcriptional assays at once."
+  },
+  {
+   "t": 97.4,
+   "s": "A",
+   "text": "The design is a shared sequence encoder, with decoders conditioned on a composable query describing each experiment's biological and assay factors. It predicts protein binding, structure, modification, polyadenylation, splicing and translation at nucleotide resolution."
+  },
+  {
+   "t": 115.7,
+   "s": "B",
+   "text": "The authors report it beats specialist models for polyadenylation and m6A, and matches SpliceAI on splice sites. Without any variant-level training, it ranks splice-disrupting variants in six genes with a mean AUROC of 0.837, and it can predict protein binding in protein and cell combinations it never saw."
+  },
+  {
+   "t": 139.79,
+   "s": "A",
+   "text": "Six genes is a narrow variant test, though, and it is a preprint. Set beside the first paper, it is a useful contrast: ranking large-effect splice variants is not the same as predicting expression differences between people."
+  },
+  {
+   "t": 153.64,
+   "s": "B",
+   "text": "The takeaway: sequence models keep getting broader, but careful, leakage-audited benchmarks show that personal expression prediction across unseen genes remains unsolved."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Non-coding variant effect prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/non-coding-variant-effect-prediction/papers.html",
+   "papers": [
+    {
+     "title": "A Leakage-Audited Benchmark for Cross-Individual Gene Expression Prediction and a Dissection of the Held-Out-Gene Transfer Gap",
+     "authors": "Krishiv Potluri and Mesut Yurukcu",
+     "source": "Preprints.org",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.20944/preprints202612.1274.v1",
+     "start": 12.3
+    },
+    {
+     "title": "RNAProfile-Q: an RNA foundation model for post-transcriptional regulation",
+     "authors": "Ke Ding et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.64898/2026.12.09.772736",
+     "start": 84.7
+    }
+   ]
+  }
+ ]
+}

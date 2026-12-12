@@ -1,0 +1,121 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "497789f4-daff-3e1f-a699-919ce796cc76",
+  "647920e5-b823-35b8-a0bb-66978d99cbd1",
+  "bae3b301-e472-30c0-9f09-1b2e1e565673"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-12",
+ "title": "Integrated risk prediction · Saturday, December 12",
+ "seconds": 169.0,
+ "drive": "https://drive.google.com/open?id=1qwX9AedBpRXsDpS-M_Uu4kO2KwIXVk6f",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Saturday, December 12."
+  },
+  {
+   "t": 7.1,
+   "s": "A",
+   "text": "Let's turn to Integrated risk prediction, with three papers that each ask what genetics adds once you combine it with other information."
+  },
+  {
+   "t": 15.54,
+   "s": "B",
+   "text": "The first is from the Beretta lab, in Cancer Genetics. The authors tested whether six SNPs from genome-wide association studies help stratify liver cancer risk in 748 patients with cirrhosis under surveillance."
+  },
+  {
+   "t": 31.59,
+   "s": "A",
+   "text": "And the single SNPs performed poorly. Their associations were specific to the cause of cirrhosis, to sex, or to ethnicity."
+  },
+  {
+   "t": 39.06,
+   "s": "B",
+   "text": "The positive result is narrow. In women with cirrhosis related to metabolic liver disease, a three-SNP score, combined with serum TGF beta one, predicted liver cancer within two years well."
+  },
+  {
+   "t": 52.98,
+   "s": "A",
+   "text": "That is a subgroup of 748, so the numbers must be small. I would want replication."
+  },
+  {
+   "t": 58.92,
+   "s": "B",
+   "text": "Context dependence is also the theme of the second paper, from the Bellavia lab in the American Journal of Epidemiology. The authors asked in which clinical settings a coronary artery disease polygenic score matters most for incident heart attack."
+  },
+  {
+   "t": 76.31,
+   "s": "A",
+   "text": "They used 323,267 European-ancestry UK Biobank participants. Gradient boosted trees screened for interactions between the score and risk factors, and the candidates were then tested in Cox models."
+  },
+  {
+   "t": 92.26,
+   "s": "B",
+   "text": "The score interacted with age, with kidney function, and with systolic blood pressure. Its relative effect was stronger in younger people, and in those with better kidney function or lower blood pressure."
+  },
+  {
+   "t": 105.39,
+   "s": "A",
+   "text": "Note that these are relative effects, and screening and testing happened in one cohort."
+  },
+  {
+   "t": 110.6,
+   "s": "B",
+   "text": "The third paper, from the Zhang lab in Metabolism, Clinical and Experimental, asks whether sleep-related metabolites improve type 2 diabetes prediction. In about 170,000 UK Biobank participants, the authors derived an eight-metabolite signature."
+  },
+  {
+   "t": 129.83,
+   "s": "A",
+   "text": "Adding it to clinical factors raised the C-index from 0.779 to 0.826, and adding a polygenic score brought it to 0.839. In a separate batch of about 135,000 participants, the full model reached a ten-year AUC of 0.866."
+  },
+  {
+   "t": 149.87,
+   "s": "B",
+   "text": "So here the metabolites added more than the genetics did, though that second batch is still UK Biobank, not an external cohort."
+  },
+  {
+   "t": 158.99,
+   "s": "A",
+   "text": "The takeaway: across all three, a genetic score earns its place only in combination, and how much it adds depends on who the patient is."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Genetic prediction of hepatocellular carcinoma in a prospective cohort of patients with cirrhosis",
+     "authors": "SY Kwan et al.",
+     "source": "Cancer genetics",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.cancergen.2026.12.002",
+     "start": 15.5
+    },
+    {
+     "title": "Machine Learning-Based Discovery of Clinical Heterogeneity in Polygenic Risk for Coronary Artery Disease",
+     "authors": "YP Lai et al.",
+     "source": "American journal of epidemiology",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/aje/kwag321",
+     "start": 58.9
+    },
+    {
+     "title": "A sleep-associated metabolomic signature improves type 2 diabetes risk prediction and is associated with cardio-renal-metabolic progression",
+     "authors": "J Ke et al.",
+     "source": "Metabolism: clinical and experimental",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.metabol.2026.156865",
+     "start": 110.6
+    }
+   ]
+  }
+ ]
+}

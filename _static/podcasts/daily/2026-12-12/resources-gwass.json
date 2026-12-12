@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2aad34a4-52f0-394f-9f83-9b63c78a1c2a"
+ ],
+ "topic": "Resources: GWASs",
+ "slug": "resources-gwass",
+ "date": "2026-12-12",
+ "title": "Resources: GWASs · Saturday, December 12",
+ "seconds": 114.8,
+ "drive": "https://drive.google.com/open?id=1z6XFc_FQyfbdQ2cuEzRY1SeLvgpFwOiJ",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: GWASs, for Saturday, December 12."
+  },
+  {
+   "t": 7.01,
+   "s": "A",
+   "text": "Let's turn to Resources: GWASs. One new paper today, a medRxiv preprint from the Tukiainen lab, and it tackles a blind spot: the X chromosome."
+  },
+  {
+   "t": 16.98,
+   "s": "B",
+   "text": "Right, common X-chromosome variants are usually left out of GWASs, so their role in autoimmune disease is poorly mapped. That is a notable gap, given how female-biased many of these diseases are."
+  },
+  {
+   "t": 31.16,
+   "s": "A",
+   "text": "The authors ran X chromosome-wide association studies for thirteen autoimmune diseases, meta-analyzing FinnGen and UK Biobank, about nine hundred and twenty thousand people in total. They report twelve X-chromosome loci across seven of the diseases."
+  },
+  {
+   "t": 48.74,
+   "s": "B",
+   "text": "And they went a step further with a multivariate analysis of nine genetically correlated diseases, which added more loci, including four new ones for coeliac disease. Borrowing strength across related traits seems to pay off here."
+  },
+  {
+   "t": 64.43,
+   "s": "A",
+   "text": "The part I find most interesting is the biology. Ten of the loci lie in or near genes reported to escape X inactivation, for example P R K X for autoimmune hypothyroidism."
+  },
+  {
+   "t": 77.58,
+   "s": "B",
+   "text": "So the suggestion is that escape from X inactivation may contribute to female-biased autoimmunity. But I would keep the word potential in there: being near an escape gene is not evidence that escape is the mechanism."
+  },
+  {
+   "t": 92.22,
+   "s": "A",
+   "text": "Agreed. It is also a preprint, and both cohorts are predominantly European ancestry biobanks, so replication elsewhere will matter."
+  },
+  {
+   "t": 101.41,
+   "s": "B",
+   "text": "The takeaway: including the X chromosome in GWASs yields real autoimmune loci and a testable hypothesis about X inactivation escape, pending peer review."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: GWASs",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-gwass/papers.html",
+   "papers": [
+    {
+     "title": "X chromosome-wide association studies of autoimmune diseases highlight immune pathways and a potential role for X inactivation escape",
+     "authors": "Y. Fu et al.",
+     "source": "medRxiv",
+     "date": "2026-12-10",
+     "url": "https://doi.org/10.64898/2026.12.09.26370040",
+     "start": 7.0
+    }
+   ]
+  }
+ ]
+}
