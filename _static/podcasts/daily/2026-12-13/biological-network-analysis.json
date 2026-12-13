@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "8cd1bb21-9ac5-31b0-b8bb-05fdf5f80a02"
+ ],
+ "topic": "Biological network analysis",
+ "slug": "biological-network-analysis",
+ "date": "2026-12-13",
+ "title": "Biological network analysis · Sunday, December 13",
+ "seconds": 108.8,
+ "drive": "https://drive.google.com/open?id=1TaKeaMlKuGIs97L059Q-uH1VyLxGlJ4w",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Biological network analysis, for Sunday, December 13."
+  },
+  {
+   "t": 7.61,
+   "s": "A",
+   "text": "Let's turn to Biological network analysis, where we have one paper today, and it is about chickens."
+  },
+  {
+   "t": 13.83,
+   "s": "B",
+   "text": "It comes from the Javadmanesh lab, published in British Poultry Science. The question is how candidate genes from association and QTL studies of three egg production traits, egg number, egg weight and eggshell thickness, relate to one another functionally."
+  },
+  {
+   "t": 31.16,
+   "s": "A",
+   "text": "The authors map one thousand two hundred sixteen associated SNPs to candidate genes, then build a protein-protein interaction network for each trait. The part I like is the robustness check: they rebuild each network without the text-mining edges."
+  },
+  {
+   "t": 46.51,
+   "s": "B",
+   "text": "And that check changes the picture. Eggshell thickness genes converge on ion-transport complexes, and egg number genes on transcription, cytokine-receptor and COPI modules."
+  },
+  {
+   "t": 58.89,
+   "s": "A",
+   "text": "But the egg weight network loses significance once text-mining edges are removed. And most of the hubs that depended on text mining turn out to be neighbouring genes that are simply co-reported in the literature."
+  },
+  {
+   "t": 71.67,
+   "s": "B",
+   "text": "Which makes sense. Genes under the same association peak get mentioned together in the same papers, so text mining can turn physical proximity into an apparent functional link."
+  },
+  {
+   "t": 83.86,
+   "s": "A",
+   "text": "One caution: we only have the summary here, not the abstract, so we cannot speak to the statistics or to how SNPs were assigned to genes. The modules are also hypotheses from candidate genes, not validated mechanisms."
+  },
+  {
+   "t": 98.08,
+   "s": "B",
+   "text": "The takeaway is that when you build interaction networks from association candidates, rerun them without text-mining evidence before you trust the hubs."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Biological network analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/biological-network-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Integrated network analysis of QTL-derived candidate genes reveals trait-specific functional modules underlying egg production traits in chickens",
+     "authors": "F Ghadamgahi et al.",
+     "source": "British Poultry Science",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1080/00071668.2026.2763532",
+     "start": 13.8
+    }
+   ]
+  }
+ ]
+}

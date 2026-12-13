@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "1bdf99e1-59c1-32ae-b543-39f6754d743d",
+  "29242c1b-9233-38a6-aae6-894e5d2aba20"
+ ],
+ "topic": "Rare variant analysis",
+ "slug": "rare-variant-analysis",
+ "date": "2026-12-13",
+ "title": "Rare variant analysis · Sunday, December 13",
+ "seconds": 145.0,
+ "drive": "https://drive.google.com/open?id=1XlAKm3voN6EVYkIe5mvu61DCMWBG1ueX",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Rare variant analysis, for Sunday, December 13."
+  },
+  {
+   "t": 6.86,
+   "s": "A",
+   "text": "Let's turn to Rare variant analysis. Two medRxiv preprints today, and the first, from the Karczewski lab, asks what actually determines how well missense variant effect predictors perform."
+  },
+  {
+   "t": 18.79,
+   "s": "B",
+   "text": "They benchmark eighteen predictors on eight human genetic datasets, splitting performance into a between-gene and a within-gene component, so you can see whether a tool is ranking genes or ranking variants inside a gene."
+  },
+  {
+   "t": 34.08,
+   "s": "A",
+   "text": "And the rankings are not stable. They depend on the selective regime each dataset captures, and clinically established predictors do not always generalize beyond ClinVar."
+  },
+  {
+   "t": 44.75,
+   "s": "B",
+   "text": "They also add a label-free benchmark based on missense depletion in held-out gnomAD exomes, all packaged as a framework called GeneticsGym."
+  },
+  {
+   "t": 55.39,
+   "s": "A",
+   "text": "On top of that they train an ensemble called CHIVES, using only population depletion, and it comes out best on eight of nine benchmarks. The caution is that the benchmarks come from the same group that built the winning model, so independent evaluation will matter."
+  },
+  {
+   "t": 71.12,
+   "s": "B",
+   "text": "The second paper, from the Flores lab, looks at Erdheim-Chester disease, a rare histiocytic neoplasm known for somatic MAPK pathway mutations. The authors ask whether there are germline susceptibility genes too."
+  },
+  {
+   "t": 85.97,
+   "s": "A",
+   "text": "They run a case-only gene-based burden test of rare missense variants in exomes of two hundred seventy-four patients. TCF7L2 and SPRY4 reach exome-wide significance, with five more genes suggestive."
+  },
+  {
+   "t": 100.81,
+   "s": "B",
+   "text": "SPRY4 is the most robust candidate, and it is a negative regulator of MAPK signalling, which fits the somatic picture. But the cohort is small, a case-only design leans on external reference frequencies, and no replication cohort is mentioned, so I would treat these as candidates."
+  },
+  {
+   "t": 121.04,
+   "s": "A",
+   "text": "The two papers do connect. A missense burden test is only as good as the way you choose which variants to count, and that is exactly what the first paper tries to put on firmer ground."
+  },
+  {
+   "t": 131.91,
+   "s": "B",
+   "text": "So the takeaway: how we score missense variants shapes what rare variant tests can find, and both the scoring and the gene discoveries here still need independent confirmation."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Rare variant analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/rare-variant-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Human genetic data evaluate, interpret and improve disease-relevant missense variant prediction",
+     "authors": "J. Guez et al.",
+     "source": "medRxiv",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.64898/2026.12.09.26370062",
+     "start": 6.9
+    },
+    {
+     "title": "A scan of exonic rare germline risk variants in Erdheim-Chester disease",
+     "authors": "D. Baquero-Perez et al.",
+     "source": "medRxiv",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.64898/2026.12.10.26369481",
+     "start": 71.1
+    }
+   ]
+  }
+ ]
+}

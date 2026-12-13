@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "f72304c5-7135-3999-8abf-eb77c7369227"
+ ],
+ "topic": "Polygenic risk prediction",
+ "slug": "polygenic-risk-prediction",
+ "date": "2026-12-13",
+ "title": "Polygenic risk prediction · Sunday, December 13",
+ "seconds": 113.2,
+ "drive": "https://drive.google.com/open?id=1PABEMvrzYruTJn6FG82h78JnvZ_hJ6sz",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Polygenic risk prediction, for Sunday, December 13."
+  },
+  {
+   "t": 7.12,
+   "s": "A",
+   "text": "Let's turn to polygenic risk prediction, where today we have one paper that is less about predicting better and more about predicting in pieces."
+  },
+  {
+   "t": 15.92,
+   "s": "B",
+   "text": "This is from the O'Reilly lab, published in PLoS Genetics. The question is whether type 2 diabetes and coronary artery disease can be split into shared biological axes, instead of treating each as one lump of genetic risk."
+  },
+  {
+   "t": 32.61,
+   "s": "A",
+   "text": "The authors took 885 risk variants and looked at their effects across 68 cardiometabolic traits. They clustered them with Bayesian non-negative matrix factorization, which lets a variant load on more than one cluster."
+  },
+  {
+   "t": 47.34,
+   "s": "B",
+   "text": "That gave ten clusters, and from each one they built a cluster-partitioned polygenic score. In UK Biobank, those ten scores showed distinct patterns for each disease, for the co-occurrence of the two, and across the wider phenome."
+  },
+  {
+   "t": 63.2,
+   "s": "A",
+   "text": "What I like is the checking. The patterns held up in African, East Asian and South Asian ancestry groups, and they largely replicated in All of Us, so this is not just a UK Biobank artifact."
+  },
+  {
+   "t": 75.71,
+   "s": "B",
+   "text": "Largely is the word to keep in mind, though, since not everything carried over. And there is an important caveat on utility: the standard genome-wide scores still predicted each disease better than the partitioned ones."
+  },
+  {
+   "t": 90.18,
+   "s": "A",
+   "text": "So nobody should read this as a new clinical predictor. The value is interpretation, asking which biological route is driving a person's risk, or why two diseases travel together."
+  },
+  {
+   "t": 101.67,
+   "s": "B",
+   "text": "The takeaway: partitioned scores trade some predictive power for biological meaning, and here that meaning appears to hold across ancestries and cohorts."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Polygenic risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/polygenic-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Genetic partitioning of cardiometabolic disease",
+     "authors": "Lathan Liou et al.",
+     "source": "PLoS Genetics",
+     "date": "2026",
+     "url": "https://doi.org/10.1371/journal.pgen.1012387",
+     "start": 15.9
+    }
+   ]
+  }
+ ]
+}

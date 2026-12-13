@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "39406cf6-9903-3e86-91f4-b70767d20461",
+  "9f400a33-822f-38c1-b9df-1627a92780f8"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-13",
+ "title": "Bioinformatics tools & pipelines · Sunday, December 13",
+ "seconds": 150.2,
+ "drive": "https://drive.google.com/open?id=1CnCFsqGemyEJ5mV-H36yzdFx7fyYFZHg",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Sunday, December 13."
+  },
+  {
+   "t": 7.93,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines. Two new software papers today, both about making routine analyses easier to run and compare."
+  },
+  {
+   "t": 17.11,
+   "s": "B",
+   "text": "The first is TEleVIZion, from the Chenal lab, published in Wellcome Open Research. Repeat annotations are hard to turn into an overall picture of a genome's repetitive content, especially when you compare chromosomes, assemblies or species."
+  },
+  {
+   "t": 34.96,
+   "s": "A",
+   "text": "The approach is an open-source workflow that runs from a single command. It takes annotations from different repeat-detection tools and converts them into consistent genome-wide summaries, plus chromosome-scale landscapes of repeat occurrence and occupancy."
+  },
+  {
+   "t": 50.69,
+   "s": "B",
+   "text": "Two things to keep in mind. It does not discover or classify repeats itself, so the output is only as good as the annotation you feed it. And there are no benchmark numbers, so this is a tool announcement rather than an evaluation."
+  },
+  {
+   "t": 66.18,
+   "s": "A",
+   "text": "The second paper is pyMut, from the Lobo lab, a preprint on bioRxiv. Python users lack a maintained equivalent of the R package Maftools for somatic mutation analysis, and existing tools usually handle only one file format."
+  },
+  {
+   "t": 81.98,
+   "s": "B",
+   "text": "So pyMut is a modular Python toolkit that reads both VCF and MAF files into one data model. It offers tumor mutational burden estimation, mutational signature decomposition, protein-domain enrichment, annotation, actionability lookup and plots."
+  },
+  {
+   "t": 101.61,
+   "s": "A",
+   "text": "For validation they used TCGA leukemia and pancreatic cancer cohorts. The mutational burden estimates matched Maftools exactly, and the toolkit recovered the known driver genes and hotspots."
+  },
+  {
+   "t": 114.42,
+   "s": "B",
+   "text": "That is reassuring, but it is two cohorts against one reference tool, and it has not been peer reviewed. Agreement on burden does not tell us how the signature or enrichment modules behave."
+  },
+  {
+   "t": 127.38,
+   "s": "A",
+   "text": "What connects the two is the same design idea: harmonize inputs from different upstream tools into one consistent representation, then summarize and plot."
+  },
+  {
+   "t": 137.78,
+   "s": "B",
+   "text": "The takeaway: both tools lower the barrier to standard analyses, but each inherits the quality of its upstream inputs, and independent benchmarking is still to come."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "TEleVIZion: genome-wide visualisation of transposable elements and repetitive DNA",
+     "authors": "Clothilde Chenal",
+     "source": "Wellcome Open Research",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.12688/wellcomeopenres.28289.1",
+     "start": 17.1
+    },
+    {
+     "title": "pyMut: a Python toolkit for integrated somatic mutation analysis of VCF and MAF data in cancer genomics",
+     "authors": "Alba Lopez de Uralde Grande et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.64898/2026.12.10.772889",
+     "start": 66.2
+    }
+   ]
+  }
+ ]
+}

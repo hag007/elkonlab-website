@@ -1,0 +1,107 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "4a71ffa1-6642-3cd3-9126-4fcadbcf7624",
+  "8f3214bb-3ddc-363c-a896-7320a45cd25d"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-13",
+ "title": "Integrated risk prediction · Sunday, December 13",
+ "seconds": 132.1,
+ "drive": "https://drive.google.com/open?id=10pmE3EAFaKf63Sh0Jz-H8rIh3KEb3kV4",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Sunday, December 13."
+  },
+  {
+   "t": 7.12,
+   "s": "A",
+   "text": "Let's turn to integrated risk prediction, with two papers that ask how much genetics adds to what clinicians already know."
+  },
+  {
+   "t": 14.7,
+   "s": "B",
+   "text": "The first is a medRxiv preprint from the Kong lab on celiac disease. It asks whether H L A D Q risk tiers or a polygenic score could refine screening of patients' unaffected relatives."
+  },
+  {
+   "t": 28.71,
+   "s": "A",
+   "text": "In All of Us, 3,171 unaffected participants reported a family history. Their polygenic score was higher than in people without one, and higher still with two or more affected relatives."
+  },
+  {
+   "t": 42.03,
+   "s": "B",
+   "text": "And the score tracked the H L A D Q tiers. Among first-degree relatives, 7.3 percent fell in the high-risk tier and 24.3 percent in the no-risk tier."
+  },
+  {
+   "t": 53.96,
+   "s": "A",
+   "text": "If about a quarter of first-degree relatives carry no genetic risk, genetics could help decide who needs screening."
+  },
+  {
+   "t": 61.16,
+   "s": "B",
+   "text": "But it is a preprint, and it shows how risk is distributed, not who goes on to develop disease."
+  },
+  {
+   "t": 67.87,
+   "s": "A",
+   "text": "The second paper, from the Hayes lab in the European Heart Journal, asks which patients with spontaneous coronary artery dissection are most likely to have a recurrence."
+  },
+  {
+   "t": 78.24,
+   "s": "B",
+   "text": "In 1,042 Mayo Clinic patients, the authors built a point-based clinical score, then added the PHACTR1 risk locus and a polygenic score in genotyped subsets."
+  },
+  {
+   "t": 90.99,
+   "s": "A",
+   "text": "The clinical score alone reached a C-statistic of 0.61. Adding PHACTR1 gave 0.62, and the polygenic score gave 0.65, so genetics was a modest enhancer."
+  },
+  {
+   "t": 104.35,
+   "s": "B",
+   "text": "Discrimination is limited, and it is a single center. One finding stands out: recurrence risk peaked in the first year but persisted for decades."
+  },
+  {
+   "t": 114.13,
+   "s": "A",
+   "text": "Together they show two sides: in celiac disease genetics may sort relatives into tiers, while in dissection it adds only a little."
+  },
+  {
+   "t": 122.59,
+   "s": "B",
+   "text": "The takeaway: the value of adding genetic data to a risk model depends on the disease, and has to be measured, not assumed."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Evaluating genetic risk in individuals with a positive family history of celiac disease",
+     "authors": "J Govrin et al.",
+     "source": "medRxiv",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.64898/2026.12.10.26370136",
+     "start": 14.7
+    },
+    {
+     "title": "Spontaneous coronary artery dissection: a novel risk score",
+     "authors": "M S Tweet et al.",
+     "source": "European Heart Journal",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/eurheartj/ehag914",
+     "start": 67.9
+    }
+   ]
+  }
+ ]
+}

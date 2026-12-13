@@ -1,0 +1,107 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "1421c62d-ed98-35e3-9e23-aab9ef54919c",
+  "1904c318-4465-3a3a-abdd-95ef509754fe"
+ ],
+ "topic": "Single-cell omics & GWAS integration",
+ "slug": "single-cell-omics-gwas-integration",
+ "date": "2026-12-13",
+ "title": "Single-cell omics & GWAS integration · Sunday, December 13",
+ "seconds": 140.9,
+ "drive": "https://drive.google.com/open?id=1JI0d_oqrCsQwSkIvcEiUkEhyWTbyw0F-",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Single-cell omics & GWAS integration, for Sunday, December 13."
+  },
+  {
+   "t": 8.18,
+   "s": "A",
+   "text": "Let's turn to single-cell omics and GWAS integration, where we have two papers that each try to pin genetic risk to a specific cell type."
+  },
+  {
+   "t": 16.91,
+   "s": "B",
+   "text": "The first is a bioRxiv preprint from the Reed lab on Parkinson's disease and Lewy body dementia. It asks what regulatory context GWAS risk genes have in the substantia nigra."
+  },
+  {
+   "t": 30.13,
+   "s": "A",
+   "text": "They profiled RNA and chromatin accessibility in the same nuclei, about 588 thousand of them, from 178 donors across both diseases and controls."
+  },
+  {
+   "t": 42.32,
+   "s": "B",
+   "text": "The data support cis-regulatory networks at SNCA and LRRK2 that are restricted to particular cell types, plus thousands of dysregulated genes, some at genetic risk loci."
+  },
+  {
+   "t": 56.32,
+   "s": "A",
+   "text": "In astrocytes, motif and expression correlations point to AP-1 transcription factors as drivers. That is correlational, and it is a preprint, so I would treat it as a hypothesis."
+  },
+  {
+   "t": 68.21,
+   "s": "B",
+   "text": "The second paper, from the Hafler lab in Science Immunology, asks how host genetics links Epstein-Barr virus to multiple sclerosis, and in which cells the two meet."
+  },
+  {
+   "t": 79.89,
+   "s": "A",
+   "text": "They start with a cross-ancestry GWAS of EBV DNA positivity in about 617 thousand people. It finds 38 loci, and the candidate genes overlap strongly with MS risk genes."
+  },
+  {
+   "t": 93.23,
+   "s": "B",
+   "text": "Then, in single cells from 37 donors, they identified 1,046 EBV-positive B cells, most of them latent."
+  },
+  {
+   "t": 103.05,
+   "s": "A",
+   "text": "And polygenic expression signatures for both EBV positivity and MS were enriched in EBV-positive memory B cells. So the shared genetic risk lands in that infected cell state."
+  },
+  {
+   "t": 115.59,
+   "s": "B",
+   "text": "The caution is scale. About a thousand infected cells is a thin base compared with the GWAS, so replication will matter."
+  },
+  {
+   "t": 124.23,
+   "s": "A",
+   "text": "Both papers move from a list of risk loci to a particular cell type or state."
+  },
+  {
+   "t": 129.38,
+   "s": "B",
+   "text": "The takeaway is that single-cell data is increasingly telling us not just which genes carry risk, but which cells, and in what state, that risk acts in."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Single-cell omics & GWAS integration",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/single-cell-omics-gwas-integration/papers.html",
+   "papers": [
+    {
+     "title": "Paired single nucleus multiome analysis identifies disrupted cis-regulatory networks in the substantia nigra of donors with Parkinsons Disease and Lewy Body Dementia",
+     "authors": "Adam Catching et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.64898/2026.12.08.772279",
+     "start": 16.9
+    },
+    {
+     "title": "Genetic determinants of Epstein-Barr virus persistence and multiple sclerosis converge in infected memory B cells",
+     "authors": "Y Yasumizu et al.",
+     "source": "Science Immunology",
+     "date": "2026",
+     "url": "https://doi.org/10.1126/sciimmunol.aei0178",
+     "start": 68.2
+    }
+   ]
+  }
+ ]
+}

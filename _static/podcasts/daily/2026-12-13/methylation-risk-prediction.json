@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "5838e2a0-cfad-3d8f-a031-0518d851534b"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2026-12-13",
+ "title": "Methylation risk prediction · Sunday, December 13",
+ "seconds": 101.2,
+ "drive": "https://drive.google.com/open?id=1i_iYWJ0-G-l9RxunL2w68XfBrF-m4w5M",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Sunday, December 13."
+  },
+  {
+   "t": 7.18,
+   "s": "A",
+   "text": "Let's turn to methylation risk prediction, with one paper today that is really a caution about the tools underneath it."
+  },
+  {
+   "t": 14.4,
+   "s": "B",
+   "text": "This is a bioRxiv preprint from the Malyutina lab, asking whether epigenetic clocks behave consistently across populations and preprocessing choices."
+  },
+  {
+   "t": 25.22,
+   "s": "A",
+   "text": "The authors benchmarked 61 clocks in whole blood from 545 participants, Caucasian and Yakutian, across three regions of Russia. They checked CpG availability, sensitivity to filtering, and age prediction error and bias."
+  },
+  {
+   "t": 41.23,
+   "s": "B",
+   "text": "And preprocessing matters more than you might hope. Eighteen measures shifted noticeably depending on filtering alone, before any biology enters the picture."
+  },
+  {
+   "t": 52.12,
+   "s": "A",
+   "text": "Second, several clocks showed strong systematic bias despite a high correlation with age, so a good correlation does not mean the clock is calibrated in your cohort."
+  },
+  {
+   "t": 62.58,
+   "s": "B",
+   "text": "And group differences were heterogeneous across clocks, so whether one group looks epigenetically older depends on which clock you picked."
+  },
+  {
+   "t": 71.38,
+   "s": "A",
+   "text": "Some caveats. It is a preprint, the sample is modest, and we only have the summary, so we cannot say which clocks held up."
+  },
+  {
+   "t": 79.03,
+   "s": "B",
+   "text": "Region and ethnicity may also be hard to separate here, so I would read it as a benchmarking warning, not a statement about the populations."
+  },
+  {
+   "t": 88.64,
+   "s": "A",
+   "text": "The takeaway: before comparing epigenetic age across populations, validate the clock and the filtering pipeline in your own data, because correlation with age alone is not enough."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Analysis of Epigenetic Clock Performance in Populations with Different Ethnicity",
+     "authors": "Alena Kalyakulina et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-12",
+     "url": "https://doi.org/10.64898/2026.12.07.771844",
+     "start": 14.4
+    }
+   ]
+  }
+ ]
+}

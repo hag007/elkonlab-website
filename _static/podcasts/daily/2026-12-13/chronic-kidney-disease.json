@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "f76d32f2-9e4a-3438-b58a-e637998a3b77"
+ ],
+ "topic": "Chronic Kidney Disease",
+ "slug": "chronic-kidney-disease",
+ "date": "2026-12-13",
+ "title": "Chronic Kidney Disease · Sunday, December 13",
+ "seconds": 122.0,
+ "drive": "https://drive.google.com/open?id=1G6RNUdicp-X7lEHt_-sJcqTkYQtvWV2G",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Chronic Kidney Disease, for Sunday, December 13."
+  },
+  {
+   "t": 6.78,
+   "s": "A",
+   "text": "Let's turn to Chronic Kidney Disease, with one new paper on the genetics of idiopathic nephrotic syndrome."
+  },
+  {
+   "t": 13.62,
+   "s": "B",
+   "text": "This one is from the Columbia Genomics Consortium, published in Nature Communications. The question is what exome sequencing can reveal beyond the usual focus on steroid-resistant European patients, and whether polygenic scores can flag complications."
+  },
+  {
+   "t": 31.29,
+   "s": "A",
+   "text": "The scale is notable for this disease: two thousand and four cases against about fifty-four thousand controls. Using tiered clinical testing, the authors report a thirteen percent diagnostic rate for genes linked to focal segmental glomerulosclerosis."
+  },
+  {
+   "t": 47.89,
+   "s": "B",
+   "text": "And most of those diagnoses were in the type four collagen genes, COL4A3 through COL4A5, especially in adults. The Mendelian burden was also higher outside African ancestry."
+  },
+  {
+   "t": 62.37,
+   "s": "A",
+   "text": "African ancestry is where APOL1 comes in. About five percent of cases carried high-risk APOL1 genotypes, which tracked with steroid resistance, and with kidney failure even in steroid-sensitive cases."
+  },
+  {
+   "t": 75.75,
+   "s": "B",
+   "text": "That last part matters clinically, because steroid-sensitive patients are usually considered lower risk. Then the polygenic side: scores showed promise for predicting venous thromboembolism and coronary artery disease, two known complications."
+  },
+  {
+   "t": 92.68,
+   "s": "A",
+   "text": "I would stress the word promise there. We only have the summary to go on, so we cannot say how strong that prediction is or whether it was replicated."
+  },
+  {
+   "t": 101.33,
+   "s": "B",
+   "text": "Overall, about twenty-eight percent of cases had a potentially meaningful genetic finding, though potentially meaningful is broader than a confirmed diagnosis."
+  },
+  {
+   "t": 112.02,
+   "s": "A",
+   "text": "The takeaway: in nephrotic syndrome, sequencing may inform far more patients than the steroid-resistant group alone, across ancestries."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Chronic Kidney Disease",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/chronic-kidney-disease/papers.html",
+   "papers": [
+    {
+     "title": "Genetic determinants of idiopathic nephrotic syndrome and its complications across diverse ancestries and therapy response",
+     "authors": "Juntao Ke et al.",
+     "source": "Nature Communications",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.1038/s41467-026-79684-2",
+     "start": 13.6
+    }
+   ]
+  }
+ ]
+}

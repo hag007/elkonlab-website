@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "6b6988bc-cc90-3f44-b7f4-77009bc7df85"
+ ],
+ "topic": "Resources: Atlases",
+ "slug": "resources-atlases",
+ "date": "2026-12-13",
+ "title": "Resources: Atlases · Sunday, December 13",
+ "seconds": 113.7,
+ "drive": "https://drive.google.com/open?id=1a0o7HJPTTLX3x3yU0HSqlShl89TZnBnb",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: Atlases, for Sunday, December 13."
+  },
+  {
+   "t": 6.88,
+   "s": "A",
+   "text": "Let's turn to Resources: Atlases. One paper today, a bioRxiv preprint from the Powell lab, asking a simple question: how ancestrally diverse are the donors behind the major human single-cell atlases?"
+  },
+  {
+   "t": 20.67,
+   "s": "B",
+   "text": "And that is hard to answer from metadata alone, so the authors built a tool called scAncestry. It infers genetic ancestry and admixture directly from the single-cell reads."
+  },
+  {
+   "t": 32.77,
+   "s": "A",
+   "text": "They applied it at scale: over 57 million cells from 15,185 samples, spanning the Human Cell Atlas, CELLxGENE, HTAN and HuBMAP."
+  },
+  {
+   "t": 44.52,
+   "s": "B",
+   "text": "The headline is that about 77 percent of donors are of European-like ancestry. That bias has actually grown over time, and it is near-total in eye, kidney and pancreas."
+  },
+  {
+   "t": 56.92,
+   "s": "A",
+   "text": "Which matters for us, because these atlases are the reference we use to interpret genetic findings. And the authors show ancestry is not a minor covariate: in peripheral blood mononuclear cells it affects more genes than age or sex, in a highly cell-type-specific way."
+  },
+  {
+   "t": 74.29,
+   "s": "B",
+   "text": "There is also a point about single-cell foundation models: they fail to recover ancestry. So models trained on these atlases do not seem to capture that axis of variation."
+  },
+  {
+   "t": 86.4,
+   "s": "A",
+   "text": "Some caution, though. This is a preprint, and we only have the summary to go on, so we cannot say how well the ancestry calls were validated, or how the expression effects were separated from technical and study differences."
+  },
+  {
+   "t": 100.04,
+   "s": "B",
+   "text": "Fair. The takeaway: the single-cell references we lean on are mostly European-like, and ancestry shapes expression enough that this gap deserves attention when interpreting results."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: Atlases",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-atlases/papers.html",
+   "papers": [
+    {
+     "title": "Genetic Ancestry Annotation of Single Cell Atlases Identifies Underrepresented Populations",
+     "authors": "Drew Neavin et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.64898/2026.12.08.772156",
+     "start": 6.9
+    }
+   ]
+  }
+ ]
+}

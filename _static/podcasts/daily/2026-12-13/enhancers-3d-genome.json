@@ -1,0 +1,134 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2face9dd-7e0c-325b-a872-471ad537fe10",
+  "3e3cc125-5fc7-3b32-8a1f-c32efb13580d",
+  "56e5ea11-e5ed-342b-b9b6-99cc037d57bc",
+  "98166259-73ef-38a5-81ee-f0458fd8e441",
+  "de83511b-ab05-3caa-ae1a-30ed8a1b6d72"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-13",
+ "title": "Enhancers & 3D genome · Sunday, December 13",
+ "seconds": 179.8,
+ "drive": "https://drive.google.com/open?id=1ikgEjLqwJYTdaoSh8bflLpZTrhngRFmK",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Sunday, December 13."
+  },
+  {
+   "t": 7.44,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome, where today's five papers are all bioRxiv preprints, so none is peer reviewed yet."
+  },
+  {
+   "t": 16.17,
+   "s": "B",
+   "text": "I'd start with the Steensel lab. They asked how an enhancer's position determines which gene it activates, by moving two enhancers to more than a thousand positions in the mouse Nanog locus."
+  },
+  {
+   "t": 29.17,
+   "s": "A",
+   "text": "The Nanog promoter is activated over tens of kilobases, asymmetrically. The authors say this is largely explained by 3D contact frequency, set by distance, CTCF sites and cohesin, rather than focal contacts."
+  },
+  {
+   "t": 44.24,
+   "s": "B",
+   "text": "Promoters also differ strongly in responsiveness, and an inserted enhancer can erase H3K27me3 heterochromatin over large distances. But this is two enhancers in one locus, so generality is open."
+  },
+  {
+   "t": 60.81,
+   "s": "A",
+   "text": "Cohesin comes up again from the Viny lab. Profiling hematopoietic differentiation, they define enhancer coherence, a coordinated state of accessibility, histone acetylation and DNA methylation."
+  },
+  {
+   "t": 74.64,
+   "s": "B",
+   "text": "Losing the cohesin subunit STAG2 disrupts that coherence even though chromosome organization changes little. One module ties to IL-1 inflammatory signaling that is weakened in STAG2-mutant AML, and restoring STAG2 re-establishes coherence."
+  },
+  {
+   "t": 93.89,
+   "s": "A",
+   "text": "So in one paper cohesin shapes contact frequency, and in the other it matters with little architectural change. Not contradictory, but worth reading side by side."
+  },
+  {
+   "t": 104.1,
+   "s": "B",
+   "text": "Third, the Sherwood lab presents varACCESS, a pooled genome-integrated assay that records chromatin accessibility of designed sequences as cytosine deamination, tested on about 7,500 sequences in HepG2 cells."
+  },
+  {
+   "t": 122.05,
+   "s": "A",
+   "text": "The readout follows endogenous ATAC-seq accessibility and matches the reported direction for 86 percent of liver chromatin accessibility QTLs. It is one cell line so far, but a direct route to testing variant effects at scale."
+  },
+  {
+   "t": 137.37,
+   "s": "B",
+   "text": "Briefly, the Zang lab re-analysed public CUT&Tag and ChIP-seq data and finds that required sequencing depth depends strongly on the target, with broad histone marks still gaining from deeper sequencing."
+  },
+  {
+   "t": 152.85,
+   "s": "A",
+   "text": "And the veo lab reports that therapy resistant Group 3 medulloblastoma rewires enhancer interactions while CTCF-associated domains are largely preserved, pointing to CDK7 as a vulnerability."
+  },
+  {
+   "t": 167.36,
+   "s": "B",
+   "text": "The takeaway is that across these preprints, enhancer function shifts with contact frequency and chromatin state even when large-scale domain structure barely moves."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "Enhancer network remodeling sustains developmental transcriptional programs and reveals a CDK7 vulnerability in therapy resistant medulloblastoma",
+     "authors": "Kiara Smart et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-12",
+     "url": "https://doi.org/10.64898/2026.12.10.772937",
+     "start": 152.8
+    },
+    {
+     "title": "STAG2-cohesin maintains enhancer coherence",
+     "authors": "Yi Chen et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-12",
+     "url": "https://doi.org/10.64898/2026.12.10.772900",
+     "start": 60.8
+    },
+    {
+     "title": "Data-driven guidelines for high-quality CUT&Tag experiments",
+     "authors": "Mengxue Tian et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-12",
+     "url": "https://doi.org/10.64898/2026.12.10.773148",
+     "start": 137.4
+    },
+    {
+     "title": "Systematic enhancer relocation reveals the impact of genomic context on regulatory activity",
+     "authors": "Martijn Verkuilen et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.64898/2026.12.10.772896",
+     "start": 16.2
+    },
+    {
+     "title": "Pooled measurement of genetic variant effects on chromatin accessibility through deaminase recording with varACCESS",
+     "authors": "Justin Delano et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-11",
+     "url": "https://doi.org/10.64898/2026.12.07.772032",
+     "start": 104.1
+    }
+   ]
+  }
+ ]
+}
