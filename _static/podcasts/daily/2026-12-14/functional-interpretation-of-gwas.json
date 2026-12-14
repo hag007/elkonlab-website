@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "483df47c-58a9-31b8-b939-e0f355c8c3b5"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-14",
+ "title": "Functional interpretation of GWAS · Monday, December 14",
+ "seconds": 125.3,
+ "drive": "https://drive.google.com/open?id=1BjdMrHdOTa22OwEx4CwjAlzz9aihTUdh",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Monday, December 14."
+  },
+  {
+   "t": 7.69,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS. One paper today, a medRxiv preprint from the Alzheimer's Disease Functional Genomics Consortium, or FunGen-AD."
+  },
+  {
+   "t": 18.64,
+   "s": "B",
+   "text": "The question is the classic one: for each Alzheimer's GWAS locus, which variants, genes and cell types are actually doing the work?"
+  },
+  {
+   "t": 28.23,
+   "s": "A",
+   "text": "Their answer is scale plus joint modeling. They fine-mapped and jointly colocalized molecular QTLs from 77 datasets across eight modalities, calling each localized regulatory effect an xQTL."
+  },
+  {
+   "t": 42.25,
+   "s": "B",
+   "text": "Then they combine those with fine-mapping of the Alzheimer's GWAS itself. One useful methodological result: fine-mapped xQTL annotations carried far stronger heritability enrichment than marginal ones, up to 51-fold with the joint models."
+  },
+  {
+   "t": 60.29,
+   "s": "A",
+   "text": "So simply overlapping GWAS hits with any significant QTL dilutes the signal; localizing the effect first sharpens it."
+  },
+  {
+   "t": 68.68,
+   "s": "B",
+   "text": "On the locus side, the joint analysis gave 226 candidate loci, 95 beyond what GWAS alone identifies, and 187 prioritized genes. One example is a TMEM106B signal tied to CTSB and lysosomal programs in excitatory neurons."
+  },
+  {
+   "t": 91.8,
+   "s": "A",
+   "text": "Some caution: this is a preprint, and the 95 additional loci are candidates supported by molecular evidence, not genome-wide significant associations, so they need replication."
+  },
+  {
+   "t": 104.52,
+   "s": "B",
+   "text": "We also only have the summary, so ancestry composition and cell type validation are things to check in the full text."
+  },
+  {
+   "t": 112.66,
+   "s": "A",
+   "text": "The takeaway: fine-mapping molecular QTLs before integrating them with GWAS appears to pay off, both for heritability enrichment and for nominating genes and cell types."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Broad and deep dissection of Alzheimer's disease loci through integrative xQTL modeling",
+     "authors": "The Alzheimer's Disease Functional Genomics (FunGen-AD) Consortium et al.",
+     "source": "medRxiv",
+     "date": "2026-12-13",
+     "url": "https://doi.org/10.64898/2026.12.10.26370174",
+     "start": 28.2
+    }
+   ]
+  }
+ ]
+}
