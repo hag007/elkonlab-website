@@ -1,6 +1,6 @@
 # References
 
-921 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+923 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -121,16 +121,18 @@
 42. Alexander Rakowski, Christoph Lippert. Multiple instance fine-mapping: Predicting causal regulatory variants with a deep sequence model. *PLoS genetics*. 2026. doi: [10.1371/journal.pgen.1012208](https://doi.org/10.1371/journal.pgen.1012208) PMID: [42371957](https://pubmed.ncbi.nlm.nih.gov/42371957/)
 43. Joel Rozowsky, Amy Metrick, Jacqueline Wang, et al.. HapAdapter: A Transfer Learning Protocol for DNA Foundation Models Adapted to Diploid Personal Epigenomes. *bioRxiv*. 2026. doi: [10.64898/2026.11.25.769310](https://doi.org/10.64898/2026.11.25.769310)
 44. Alexander Sasse, Bernard Ng, Anna E. Spiro, et al.. Benchmarking of deep neural networks for predicting personal gene expression from DNA sequence highlights shortcomings. *Nat Genet*. 2023. doi: [10.1038/s41588-023-01524-6](https://doi.org/10.1038/s41588-023-01524-6) PMID: [38036778](https://pubmed.ncbi.nlm.nih.gov/38036778/)
-45. Divyanshi Srivastava, Anya Korsakova, Qingbo Wang, et al.. Borzoi-informed fine mapping improves causal variant prioritization in complex trait GWAS. *bioRxiv*. 2025. doi: [10.1101/2025.07.09.663936](https://doi.org/10.1101/2025.07.09.663936)
-46. Michael Sweeney, Hyun Min Kang. Practical utility of sequence-to-omics models for improving the reproducibility of genetic fine-mapping. *bioRxiv*. 2026. doi: [10.64898/2026.02.04.703796](https://doi.org/10.64898/2026.02.04.703796) PMID: [41676556](https://pubmed.ncbi.nlm.nih.gov/41676556/)
-47. Caleb The-Tjoean, Hamid Alinejad-Rokny, Irina Voineagu. Benchmarking sequence-to-function models and mapping enhancer–gene interactions with E2GScore. *bioRxiv*. 2026. doi: [10.64898/2026.11.24.769033](https://doi.org/10.64898/2026.11.24.769033)
-48. Zhuoran Xu, Chenxi He, Yuan Zhang, et al.. Haplotype-resolved expression provides a cis-specific benchmark for sequence-to-function models. *bioRxiv*. 2026. doi: [10.64898/2026.11.27.769793](https://doi.org/10.64898/2026.11.27.769793)
-49. Xu Yan, Masahiro Nagano, Benson Weng, et al.. High-resolution prediction and in silico mutagenesis of 3D genome structure in unseen cell types. *bioRxiv*. 2026. doi: [10.64898/2026.12.04.771483](https://doi.org/10.64898/2026.12.04.771483)
-50. Moustafa Zein, Aboul Ella Hassanien. SpliceVarMech: A causal generative framework for mechanistic interpretation of non-canonical splicing variants. *bioRxiv*. 2026. doi: [10.64898/2026.11.19.767866](https://doi.org/10.64898/2026.11.19.767866)
-51. Yan Zeng, Qinfeng Liu, Guisheng Liao, et al.. EditFinder: A Sequence-Based Model for A-to-I RNA Editing Identification and Characterization of Genetic Variant Effects. *bioRxiv*. 2026. doi: [10.64898/2026.11.23.768754](https://doi.org/10.64898/2026.11.23.768754)
-52. Tony Zeng, Yang I Li. Predicting RNA splicing from DNA sequence using Pangolin. *Genome Biol*. 2022. doi: [10.1186/s13059-022-02664-4](https://doi.org/10.1186/s13059-022-02664-4)
-53. Yu Zhang, Da Lin, Ying Chen, et al.. Limited cross-model agreement in predicted RNA effects of complete non-reference human insertions. *Research Square*. 2026. doi: [10.21203/rs.3.rs-11548505/v1](https://doi.org/10.21203/rs.3.rs-11548505/v1)
-54. Jian Zhou, Olga G Troyanskaya. Predicting effects of noncoding variants with deep learning–based sequence model. *Nat Methods*. 2015. doi: [10.1038/nmeth.3547](https://doi.org/10.1038/nmeth.3547) PMID: [26301843](https://pubmed.ncbi.nlm.nih.gov/26301843/)
+45. Malte Spielmann, Varun Sreenivasan, Ekin Aksu. Systematic promoter perturbation reveals limitations of AlphaGenome gene expression predictions. *Research Square*. 2026. doi: [10.21203/rs.3.rs-11719218/v1](https://doi.org/10.21203/rs.3.rs-11719218/v1)
+46. Divyanshi Srivastava, Anya Korsakova, Qingbo Wang, et al.. Borzoi-informed fine mapping improves causal variant prioritization in complex trait GWAS. *bioRxiv*. 2025. doi: [10.1101/2025.07.09.663936](https://doi.org/10.1101/2025.07.09.663936)
+47. Michael Sweeney, Hyun Min Kang. Practical utility of sequence-to-omics models for improving the reproducibility of genetic fine-mapping. *bioRxiv*. 2026. doi: [10.64898/2026.02.04.703796](https://doi.org/10.64898/2026.02.04.703796) PMID: [41676556](https://pubmed.ncbi.nlm.nih.gov/41676556/)
+48. Caleb The-Tjoean, Hamid Alinejad-Rokny, Irina Voineagu. Benchmarking sequence-to-function models and mapping enhancer–gene interactions with E2GScore. *bioRxiv*. 2026. doi: [10.64898/2026.11.24.769033](https://doi.org/10.64898/2026.11.24.769033)
+49. L. Wei, C. Zhai, X. Su, et al.. Phased population learning maps context-dependent regulatory effects. *bioRxiv*. 2026. doi: [10.64898/2026.12.14.773761](https://doi.org/10.64898/2026.12.14.773761)
+50. Zhuoran Xu, Chenxi He, Yuan Zhang, et al.. Haplotype-resolved expression provides a cis-specific benchmark for sequence-to-function models. *bioRxiv*. 2026. doi: [10.64898/2026.11.27.769793](https://doi.org/10.64898/2026.11.27.769793)
+51. Xu Yan, Masahiro Nagano, Benson Weng, et al.. High-resolution prediction and in silico mutagenesis of 3D genome structure in unseen cell types. *bioRxiv*. 2026. doi: [10.64898/2026.12.04.771483](https://doi.org/10.64898/2026.12.04.771483)
+52. Moustafa Zein, Aboul Ella Hassanien. SpliceVarMech: A causal generative framework for mechanistic interpretation of non-canonical splicing variants. *bioRxiv*. 2026. doi: [10.64898/2026.11.19.767866](https://doi.org/10.64898/2026.11.19.767866)
+53. Yan Zeng, Qinfeng Liu, Guisheng Liao, et al.. EditFinder: A Sequence-Based Model for A-to-I RNA Editing Identification and Characterization of Genetic Variant Effects. *bioRxiv*. 2026. doi: [10.64898/2026.11.23.768754](https://doi.org/10.64898/2026.11.23.768754)
+54. Tony Zeng, Yang I Li. Predicting RNA splicing from DNA sequence using Pangolin. *Genome Biol*. 2022. doi: [10.1186/s13059-022-02664-4](https://doi.org/10.1186/s13059-022-02664-4)
+55. Yu Zhang, Da Lin, Ying Chen, et al.. Limited cross-model agreement in predicted RNA effects of complete non-reference human insertions. *Research Square*. 2026. doi: [10.21203/rs.3.rs-11548505/v1](https://doi.org/10.21203/rs.3.rs-11548505/v1)
+56. Jian Zhou, Olga G Troyanskaya. Predicting effects of noncoding variants with deep learning–based sequence model. *Nat Methods*. 2015. doi: [10.1038/nmeth.3547](https://doi.org/10.1038/nmeth.3547) PMID: [26301843](https://pubmed.ncbi.nlm.nih.gov/26301843/)
 
 ## Fine mapping
 
