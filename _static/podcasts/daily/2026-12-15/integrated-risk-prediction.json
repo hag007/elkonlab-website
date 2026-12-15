@@ -1,0 +1,107 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "4c09f28a-9000-3ba4-9437-4f65cdaf716e",
+  "f8db41e0-a052-32a7-8f67-445dd8db83a2"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-15",
+ "title": "Integrated risk prediction · Tuesday, December 15",
+ "seconds": 139.9,
+ "drive": "https://drive.google.com/open?id=1R0JfhqBMRcuDx17Auid6Ngkf957Xy1cm",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Tuesday, December 15."
+  },
+  {
+   "t": 7.16,
+   "s": "A",
+   "text": "Let's turn to integrated risk prediction, with two papers on what you gain by layering molecular data on top of clinical factors."
+  },
+  {
+   "t": 15.34,
+   "s": "B",
+   "text": "The first is a medRxiv preprint from the Price lab, asking how much information about future disease the plasma proteome holds."
+  },
+  {
+   "t": 24.5,
+   "s": "A",
+   "text": "The authors analyzed baseline proteomics in about thirty-one thousand UK Biobank participants, across one hundred twenty-five incident diseases. Proteomic variation explained about twenty-two percent of disease liability beyond clinical covariates, more than common variants explain."
+  },
+  {
+   "t": 42.71,
+   "s": "B",
+   "text": "And that signal is spread over hundreds of proteins. Adding full-proteome scores to clinical predictors raised the mean liability-scale r squared from twenty-four percent to thirty-seven percent."
+  },
+  {
+   "t": 56.07,
+   "s": "A",
+   "text": "Unlike polygenic scores, the proteomic scores held up across ancestries, and the signal persisted for at least ten years."
+  },
+  {
+   "t": 63.93,
+   "s": "B",
+   "text": "The caution is that this is a preprint in a single cohort, so it needs peer review and replication."
+  },
+  {
+   "t": 70.44,
+   "s": "A",
+   "text": "The second paper, from the Rose lab in JNCI Cancer Spectrum, asks whether polygenic scores improve prediction of clinically significant prostate cancer at first biopsy."
+  },
+  {
+   "t": 82.46,
+   "s": "B",
+   "text": "The data are about twenty-five thousand men of diverse ancestry in the Million Veteran Program. The authors add two scores, one for prostate cancer risk and one for inherited benign elevation of PSA."
+  },
+  {
+   "t": 97.0,
+   "s": "A",
+   "text": "Both were independently associated with the outcome, raising the area under the curve from zero point six four three to zero point seven four."
+  },
+  {
+   "t": 106.03,
+   "s": "B",
+   "text": "At a PSA of four nanograms per milliliter, the predicted probability ranged from about nine percent to fifty-five percent across risk score groups, so the same PSA can mean very different things."
+  },
+  {
+   "t": 120.08,
+   "s": "A",
+   "text": "That is still moderate discrimination, from one health system, so it needs validation before guiding biopsy decisions."
+  },
+  {
+   "t": 127.98,
+   "s": "B",
+   "text": "Taken together, both papers show that clinical predictors leave real information on the table, whether in inherited variants or in circulating proteins."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "The architecture of plasma proteomic information about future disease",
+     "authors": "Gaspard Kerner et al.",
+     "source": "medRxiv",
+     "date": "2026-12-13",
+     "url": "https://doi.org/10.64898/2026.12.10.26370161",
+     "start": 15.3
+    },
+    {
+     "title": "Incorporating polygenic scores and PSA testing for enhanced prostate cancer risk stratification",
+     "authors": "Daniel Sabater Minarim et al.",
+     "source": "JNCI Cancer Spectrum",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/jncics/pkag141",
+     "start": 70.4
+    }
+   ]
+  }
+ ]
+}

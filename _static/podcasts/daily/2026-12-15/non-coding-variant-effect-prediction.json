@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "7537940d-32bf-3d9d-bd46-14f73bf1318c",
+  "b6b0d177-b88c-39d8-a1de-613d3b4d64d7"
+ ],
+ "topic": "Non-coding variant effect prediction",
+ "slug": "non-coding-variant-effect-prediction",
+ "date": "2026-12-15",
+ "title": "Non-coding variant effect prediction · Tuesday, December 15",
+ "seconds": 151.6,
+ "drive": "https://drive.google.com/open?id=1lN5TqoD4Rp-uvGDu_H6iAPmpazvOl6xp",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Non-coding variant effect prediction, for Tuesday, December 15."
+  },
+  {
+   "t": 7.65,
+   "s": "A",
+   "text": "Let's turn to non-coding variant effect prediction, with two preprints that pull in rather different directions."
+  },
+  {
+   "t": 14.21,
+   "s": "B",
+   "text": "The first comes from the Hu lab, on bioRxiv. The question is whether a regulatory variant should get one average effect, or an effect that depends on the haplotype it sits on."
+  },
+  {
+   "t": 26.1,
+   "s": "A",
+   "text": "Their model, ZooGenome, learns in two stages. First it picks up evolutionary sequence context from one thousand and eleven species, and then it learns dependencies among phased genotypes within a single species."
+  },
+  {
+   "t": 39.89,
+   "s": "B",
+   "text": "The authors report that sequence context, population pretraining and cohort adaptation each added information. The gain was mostly for genes with low cis-heritability or weak marginal associations, which is where standard approaches struggle."
+  },
+  {
+   "t": 57.28,
+   "s": "A",
+   "text": "And in chicken and cattle, in silico allele substitutions gave effects that varied by local haplotype, mostly agreeing in direction with phased allele-specific expression. Mostly is the word to note, and this is a preprint, so we would want to see how it holds up beyond those two species."
+  },
+  {
+   "t": 74.96,
+   "s": "B",
+   "text": "The second paper is a stress test. It is from the Aksu lab, on Research Square, also a preprint, and it asks whether AlphaGenome predicts the loss of expression you expect when a promoter is destroyed."
+  },
+  {
+   "t": 88.68,
+   "s": "A",
+   "text": "They disrupted promoters in silico by shuffling, random substitution or N-masking, for two thousand one hundred and eleven promoter-gene pairs across twenty tissues. Predicted CAGE signal collapsed, about a thousand-fold with N-masking."
+  },
+  {
+   "t": 104.05,
+   "s": "B",
+   "text": "But predicted RNA-seq signal was much less affected, and the loss was often not carried to downstream exons, especially in long genes. So the model sees the promoter die, yet keeps the transcript alive."
+  },
+  {
+   "t": 118.65,
+   "s": "A",
+   "text": "The authors conclude that the separate output tracks do not form a coherent model of transcription. Their advice is to benchmark predictions against biology before using them to classify non-coding variants."
+  },
+  {
+   "t": 131.55,
+   "s": "B",
+   "text": "That caution applies to the first paper too, since haplotype-aware effects are also in silico substitutions that need experimental grounding."
+  },
+  {
+   "t": 141.28,
+   "s": "A",
+   "text": "The takeaway: sequence models are getting richer in context, but a prediction is only as useful as the biological sanity checks it has passed."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Non-coding variant effect prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/non-coding-variant-effect-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Phased population learning maps context-dependent regulatory effects",
+     "authors": "L. Wei et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-14",
+     "url": "https://doi.org/10.64898/2026.12.14.773761",
+     "start": 14.2
+    },
+    {
+     "title": "Systematic promoter perturbation reveals limitations of AlphaGenome gene expression predictions",
+     "authors": "Malte Spielmann et al.",
+     "source": "Research Square",
+     "date": "2026-12-14",
+     "url": "https://doi.org/10.21203/rs.3.rs-11719218/v1",
+     "start": 75.0
+    }
+   ]
+  }
+ ]
+}

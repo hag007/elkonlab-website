@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "602cb90e-becc-319e-8775-7bb9c6ddd975"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-15",
+ "title": "Functional interpretation of GWAS · Tuesday, December 15",
+ "seconds": 118.9,
+ "drive": "https://drive.google.com/open?id=15vvEmVYnZ19FJo243TXDMC8NKItzG1NK",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Tuesday, December 15."
+  },
+  {
+   "t": 7.78,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS, with one new paper on plasma proteins and coronary artery disease."
+  },
+  {
+   "t": 15.85,
+   "s": "B",
+   "text": "This one is from the Lyu lab, published in Molecular Genetics and Genomics. The question is whether proteome-wide association studies for coronary artery disease miss signals because they usually rely on cis protein Q T Ls and assume a linear relationship between protein level and risk."
+  },
+  {
+   "t": 36.41,
+   "s": "A",
+   "text": "So the authors relaxed both assumptions. They built plasma protein prediction models in UK Biobank that add trans protein Q T Ls, and then ran both linear and non-linear association analyses, followed by Cox models and Mendelian randomization."
+  },
+  {
+   "t": 53.59,
+   "s": "B",
+   "text": "Adding the trans signals raised the number of well-predicted proteins about one point three fold. The analysis found sixty linear and fifteen non-linear protein associations, which were narrowed down to eleven supported proteins."
+  },
+  {
+   "t": 69.6,
+   "s": "A",
+   "text": "And one of those is L P A, where the authors report a J-shaped causal relationship. That shape is exactly what a purely linear model would not describe."
+  },
+  {
+   "t": 78.91,
+   "s": "B",
+   "text": "A few cautions. Trans protein Q T Ls are more prone to pleiotropy than cis ones, so those instruments deserve extra scrutiny, and the models come from UK Biobank, so it is fair to ask how well they transfer to other cohorts and ancestries."
+  },
+  {
+   "t": 97.26,
+   "s": "A",
+   "text": "We also only had a summary to go on here, so details like replication are worth checking in the paper itself."
+  },
+  {
+   "t": 103.86,
+   "s": "B",
+   "text": "The takeaway: widening protein prediction beyond cis effects and allowing non-linear relationships can surface candidates that standard analyses would miss, but those candidates need careful follow-up."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Integrative linear and non-linear proteome-wide association analyses prioritize candidate plasma proteins for coronary artery disease",
+     "authors": "Xingyu Chen et al.",
+     "source": "Molecular Genetics and Genomics",
+     "date": "2026",
+     "url": "https://doi.org/10.1007/s00438-026-02571-4",
+     "start": 15.8
+    }
+   ]
+  }
+ ]
+}

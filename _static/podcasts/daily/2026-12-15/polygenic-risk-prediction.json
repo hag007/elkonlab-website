@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "42418c54-7ce1-3ce7-95ad-83ffe8d572de"
+ ],
+ "topic": "Polygenic risk prediction",
+ "slug": "polygenic-risk-prediction",
+ "date": "2026-12-15",
+ "title": "Polygenic risk prediction · Tuesday, December 15",
+ "seconds": 108.1,
+ "drive": "https://drive.google.com/open?id=1-my1oHiv5sugjK4Ugx-vRZSe_rxXFcwi",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Polygenic risk prediction, for Tuesday, December 15."
+  },
+  {
+   "t": 7.18,
+   "s": "A",
+   "text": "Let's turn to polygenic risk prediction, where we have one new paper today."
+  },
+  {
+   "t": 11.86,
+   "s": "B",
+   "text": "It's a preprint on medRxiv from the Renteria lab. The question is whether a polygenic score for chronic widespread pain captures more than case status, meaning how severe the pain is and where in the body it shows up."
+  },
+  {
+   "t": 26.5,
+   "s": "A",
+   "text": "The authors built the score with SBayesRC, using a genome-wide association study of about eight hundred fifty-one thousand people. They then tested it in twelve thousand one hundred thirty-three participants of the Australian Genetics of Depression Study."
+  },
+  {
+   "t": 42.45,
+   "s": "B",
+   "text": "And they used latent class analysis to group cases by how their pain is distributed across body sites. So the subtypes come from the data rather than from a fixed clinical definition."
+  },
+  {
+   "t": 54.62,
+   "s": "A",
+   "text": "As a classifier, the score is modest. The area under the curve for separating cases from non-cases was zero point six one."
+  },
+  {
+   "t": 62.6,
+   "s": "B",
+   "text": "But it tracked pain intensity, and more strongly in women. It was also highest in a small subgroup with widespread, high-intensity pain, which made up eight point nine percent of cases."
+  },
+  {
+   "t": 74.62,
+   "s": "A",
+   "text": "A few cautions. This is a preprint, so not yet peer reviewed. And the target cohort was recruited around depression, so the patterns may not carry over to the general population."
+  },
+  {
+   "t": 84.98,
+   "s": "B",
+   "text": "The sex difference and the subgroup result also come from a single cohort, and that subgroup is small. Replication in an independent sample would help a lot."
+  },
+  {
+   "t": 95.1,
+   "s": "A",
+   "text": "The takeaway: a pain polygenic score that discriminates cases only modestly can still carry signal about severity and subtype, but that needs confirming outside a depression cohort."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Polygenic risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/polygenic-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Polygenic Risk Scores for Chronic Widespread Pain Predict Pain Severity and Clinical Subtypes in a Population-Based Depression Cohort",
+     "authors": "B. Uckac et al.",
+     "source": "medRxiv",
+     "date": "2026-12-13",
+     "url": "https://doi.org/10.64898/2026.12.09.26370024",
+     "start": 11.9
+    }
+   ]
+  }
+ ]
+}
