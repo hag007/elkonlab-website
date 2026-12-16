@@ -1,6 +1,6 @@
 # References
 
-950 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+951 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -687,10 +687,11 @@
 38. Tomokatsu Udagawa, Patrick J. Atkinson, Beatrice Milon, et al.. Lineage-tracing and translatomic analysis of damage-inducible mitotic cochlear progenitors identifies candidate genes regulating regeneration. *PLoS Biol*. 2021. doi: [10.1371/journal.pbio.3001445](https://doi.org/10.1371/journal.pbio.3001445) PMID: [34758021](https://pubmed.ncbi.nlm.nih.gov/34758021/)
 39. Barbara Vona, Chun-Yu Tung, Delphine Dupin-Deguine, et al.. Biallelic loss-of-function variants in FMN1 cause recessive hearing loss in humans and mice. *medRxiv*. 2026. doi: [10.64898/2026.12.07.26369371](https://doi.org/10.64898/2026.12.07.26369371)
 40. Helena R.R. Wells, Maxim B. Freidin, Fatin N. Zainul Abidin, et al.. GWAS Identifies 44 Independent Associated Genomic Loci for Self-Reported Adult Hearing Difficulty in UK Biobank. *The American Journal of Human Genetics*. 2019. doi: [10.1016/j.ajhg.2019.09.008](https://doi.org/10.1016/j.ajhg.2019.09.008) PMID: [31564434](https://pubmed.ncbi.nlm.nih.gov/31564434/)
-41. Shujian Yu, Hong Yu, Wangshu Wang, et al.. Prioritization of Candidate Genes and Predicted Compounds for Presbycusis by Mendelian Randomization With Multidimensional Bioinformatics Analysis. *Human Mutation*. 2026. doi: [10.1155/humu/6211958](https://doi.org/10.1155/humu/6211958) PMID: [43080946](https://pubmed.ncbi.nlm.nih.gov/43080946/)
-42. Yuan Zhang, Detong Shi, Fanliang Kong, et al.. Spatial multi-omics of the neonatal cochlea reveals epigenomic gradients patterning cochlear tonotopy in mice. *Protein & Cell*. 2026. doi: [10.1093/procel/pwag089](https://doi.org/10.1093/procel/pwag089) PMID: [43187052](https://pubmed.ncbi.nlm.nih.gov/43187052/)
-43. Qiujing Zhang, Lingling Zeng, Rong Wang, et al.. POU4F3 variants are prevalent in Chinese patients with autosomal dominant non-syndromic hearing loss and concurrent tinnitus. *J Transl Med*. 2026. doi: [10.1186/s12967-026-08915-3](https://doi.org/10.1186/s12967-026-08915-3) PMID: [43099541](https://pubmed.ncbi.nlm.nih.gov/43099541/)
-44. Hong-Bo Zhao, X Lu. Mechanisms and gene therapy of GJB2 related deafness. *Communications Medicine*. 2026. doi: [10.1038/s43856-026-01996-7](https://doi.org/10.1038/s43856-026-01996-7) PMID: [43073445](https://pubmed.ncbi.nlm.nih.gov/43073445/)
+41. Adam Y Xiao, Achilles Kanaris, Arun Chakravorty, et al.. Whole-genome Sequencing of Archival Human Temporal Bones: Identification and Characterization of DFNA17. *Otology & Neurotology*. 2026. doi: [10.1097/mao.0000000000005129](https://doi.org/10.1097/mao.0000000000005129) PMID: [43191859](https://pubmed.ncbi.nlm.nih.gov/43191859/)
+42. Shujian Yu, Hong Yu, Wangshu Wang, et al.. Prioritization of Candidate Genes and Predicted Compounds for Presbycusis by Mendelian Randomization With Multidimensional Bioinformatics Analysis. *Human Mutation*. 2026. doi: [10.1155/humu/6211958](https://doi.org/10.1155/humu/6211958) PMID: [43080946](https://pubmed.ncbi.nlm.nih.gov/43080946/)
+43. Yuan Zhang, Detong Shi, Fanliang Kong, et al.. Spatial multi-omics of the neonatal cochlea reveals epigenomic gradients patterning cochlear tonotopy in mice. *Protein & Cell*. 2026. doi: [10.1093/procel/pwag089](https://doi.org/10.1093/procel/pwag089) PMID: [43187052](https://pubmed.ncbi.nlm.nih.gov/43187052/)
+44. Qiujing Zhang, Lingling Zeng, Rong Wang, et al.. POU4F3 variants are prevalent in Chinese patients with autosomal dominant non-syndromic hearing loss and concurrent tinnitus. *J Transl Med*. 2026. doi: [10.1186/s12967-026-08915-3](https://doi.org/10.1186/s12967-026-08915-3) PMID: [43099541](https://pubmed.ncbi.nlm.nih.gov/43099541/)
+45. Hong-Bo Zhao, X Lu. Mechanisms and gene therapy of GJB2 related deafness. *Communications Medicine*. 2026. doi: [10.1038/s43856-026-01996-7](https://doi.org/10.1038/s43856-026-01996-7) PMID: [43073445](https://pubmed.ncbi.nlm.nih.gov/43073445/)
 
 ## Resources: Biobanks
 
