@@ -1,6 +1,6 @@
 # References
 
-954 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+955 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -770,13 +770,14 @@
 15. Marios Miliotis, Stavros Giannoukakos, Ioannis Kavakiotis, et al.. DIANA-miTED v2: an expanded microRNA tissue expression database with an integrated healthy-tissue reference atlas. *Nucleic Acids Research*. 2026. doi: [10.1093/nar/gkag1181](https://doi.org/10.1093/nar/gkag1181) PMID: [43053333](https://pubmed.ncbi.nlm.nih.gov/43053333/)
 16. Drew Neavin, Ellaine Chou, Hao Lawrence Huang, et al.. Genetic Ancestry Annotation of Single Cell Atlases Identifies Underrepresented Populations. *bioRxiv*. 2026. doi: [10.64898/2026.12.08.772156](https://doi.org/10.64898/2026.12.08.772156)
 17. Aviv Regev, Sarah A Teichmann, Eric S Lander, et al.. The Human Cell Atlas. *eLife*. 2017. doi: [10.7554/elife.27041](https://doi.org/10.7554/elife.27041) PMID: [29206104](https://pubmed.ncbi.nlm.nih.gov/29206104/)
-18. Roman Thielemann, Sara Elizabeth Stinson, Yun Huang, et al.. Obesity- and age-dependent genetic regulation of the plasma proteome in children and adolescents. *Cell Genomics*. 2026. doi: [10.1016/j.xgen.2026.101457](https://doi.org/10.1016/j.xgen.2026.101457) PMID: [43172222](https://pubmed.ncbi.nlm.nih.gov/43172222/)
-19. Mathias Uhlén, Linn Fagerberg, Björn M. Hallström, et al.. Tissue-based map of the human proteome. *Science*. 2015. doi: [10.1126/science.1260419](https://doi.org/10.1126/science.1260419) PMID: [25613900](https://pubmed.ncbi.nlm.nih.gov/25613900/)
-20. Roser Vilarrasa-Blasi, Seungjoon Kim, Jakov Korzhenevich, et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis. *Nature genetics*. 2026. doi: [10.1038/s41588-026-02836-z](https://doi.org/10.1038/s41588-026-02836-z) PMID: [43126902](https://pubmed.ncbi.nlm.nih.gov/43126902/)
-21. Urmo Võsa, Annique Claringbould, Harm-Jan Westra, et al.. Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression. *Nat Genet*. 2021. doi: [10.1038/s41588-021-00913-z](https://doi.org/10.1038/s41588-021-00913-z) PMID: [34475573](https://pubmed.ncbi.nlm.nih.gov/34475573/)
-22. Jingbo Yang, Ronnie Li, Zhaohui Qin. BRIDGE: inter-tissue imputation with contrastive learning improves recovery of donor-specific gene expression. *bioRxiv*. 2026. doi: [10.64898/2026.11.24.768988](https://doi.org/10.64898/2026.11.24.768988)
-23. Seyhan Yazar, Jose Alquicira-Hernandez, Kristof Wing, et al.. Single-cell eQTL mapping identifies cell type–specific genetic control of autoimmune disease. *Science*. 2022. doi: [10.1126/science.abf3041](https://doi.org/10.1126/science.abf3041) PMID: [35389779](https://pubmed.ncbi.nlm.nih.gov/35389779/)
-24. Y Zhang, X Li, S Huang, et al.. Optic nerve single-nucleus transcriptomics identifies a human-enriched astrocyte subtype associated with glaucoma genetic risk. *Cell Reports*. 2026. doi: [10.1016/j.celrep.2026.118364](https://doi.org/10.1016/j.celrep.2026.118364) PMID: [43106499](https://pubmed.ncbi.nlm.nih.gov/43106499/)
+18. Benjamin C Reiner, Richard C Crist, Tito Borner, et al.. Single nuclei transcriptomic atlas of the human dorsal vagal complex. *Molecular Metabolism*. 2026. doi: [10.1016/j.molmet.2026.102497](https://doi.org/10.1016/j.molmet.2026.102497) PMID: [43192852](https://pubmed.ncbi.nlm.nih.gov/43192852/)
+19. Roman Thielemann, Sara Elizabeth Stinson, Yun Huang, et al.. Obesity- and age-dependent genetic regulation of the plasma proteome in children and adolescents. *Cell Genomics*. 2026. doi: [10.1016/j.xgen.2026.101457](https://doi.org/10.1016/j.xgen.2026.101457) PMID: [43172222](https://pubmed.ncbi.nlm.nih.gov/43172222/)
+20. Mathias Uhlén, Linn Fagerberg, Björn M. Hallström, et al.. Tissue-based map of the human proteome. *Science*. 2015. doi: [10.1126/science.1260419](https://doi.org/10.1126/science.1260419) PMID: [25613900](https://pubmed.ncbi.nlm.nih.gov/25613900/)
+21. Roser Vilarrasa-Blasi, Seungjoon Kim, Jakov Korzhenevich, et al.. Multi-omics analysis of human bone marrow across fetal and adult stages informs strategies for in vitro B lymphopoiesis. *Nature genetics*. 2026. doi: [10.1038/s41588-026-02836-z](https://doi.org/10.1038/s41588-026-02836-z) PMID: [43126902](https://pubmed.ncbi.nlm.nih.gov/43126902/)
+22. Urmo Võsa, Annique Claringbould, Harm-Jan Westra, et al.. Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression. *Nat Genet*. 2021. doi: [10.1038/s41588-021-00913-z](https://doi.org/10.1038/s41588-021-00913-z) PMID: [34475573](https://pubmed.ncbi.nlm.nih.gov/34475573/)
+23. Jingbo Yang, Ronnie Li, Zhaohui Qin. BRIDGE: inter-tissue imputation with contrastive learning improves recovery of donor-specific gene expression. *bioRxiv*. 2026. doi: [10.64898/2026.11.24.768988](https://doi.org/10.64898/2026.11.24.768988)
+24. Seyhan Yazar, Jose Alquicira-Hernandez, Kristof Wing, et al.. Single-cell eQTL mapping identifies cell type–specific genetic control of autoimmune disease. *Science*. 2022. doi: [10.1126/science.abf3041](https://doi.org/10.1126/science.abf3041) PMID: [35389779](https://pubmed.ncbi.nlm.nih.gov/35389779/)
+25. Y Zhang, X Li, S Huang, et al.. Optic nerve single-nucleus transcriptomics identifies a human-enriched astrocyte subtype associated with glaucoma genetic risk. *Cell Reports*. 2026. doi: [10.1016/j.celrep.2026.118364](https://doi.org/10.1016/j.celrep.2026.118364) PMID: [43106499](https://pubmed.ncbi.nlm.nih.gov/43106499/)
 
 ## Bioinformatics tools & pipelines
 
