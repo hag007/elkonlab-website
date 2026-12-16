@@ -1,0 +1,92 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "202ddc9e-17d6-3fcb-abcd-1df380bf3eec",
+  "a051dae7-123c-3f38-9f90-8ee9c2b8c4a3"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-16",
+ "title": "Bioinformatics tools & pipelines · Wednesday, December 16",
+ "seconds": 143.1,
+ "drive": "https://drive.google.com/open?id=1OR6tzz8F6OgzR0YL3CKWkVdIXMZo_CAy",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Wednesday, December 16."
+  },
+  {
+   "t": 7.97,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines. Two tools today: one makes brain expression data easier to see, the other makes large proteomics searches faster to run."
+  },
+  {
+   "t": 19.09,
+   "s": "B",
+   "text": "The first is VEGABrain, a Research Square preprint from the Marques-Coelho lab. Bulk RNA-seq data from the developing human brain are widely reused, but they are hard to inspect spatially."
+  },
+  {
+   "t": 32.35,
+   "s": "A",
+   "text": "So the authors built an open-source web tool, with nothing to install, that paints gene expression onto cortical and subcortical atlas surfaces across five developmental windows. It also maps precomputed single-sample enrichment scores for 18,650 gene sets."
+  },
+  {
+   "t": 50.68,
+   "s": "B",
+   "text": "You can also submit your own gene list. It computes the same maps on demand, and tests in which brain regions and developmental stages that list stands out. That could be handy for a first look at, say, a set of disease-associated genes."
+  },
+  {
+   "t": 66.88,
+   "s": "A",
+   "text": "Some caution, though. It's a preprint, and the summary we have gives no benchmark numbers. And because the data are bulk, a regional signal could reflect cell type composition rather than regulation within cells."
+  },
+  {
+   "t": 79.42,
+   "s": "B",
+   "text": "The second tool tackles compute time. Spectronaut-nf, from the Collins lab in the Journal of Proteome Research, is a Nextflow pipeline for data-independent acquisition proteomics, where large Spectronaut searches are slow on a single workstation."
+  },
+  {
+   "t": 96.26,
+   "s": "A",
+   "text": "It splits the work into library generation, searching and result merging, then spreads those stages over the nodes of a cluster. On 72 diaPASEF files it took about 24 hours, versus 39 on a Windows workstation and 67 on a single Linux node."
+  },
+  {
+   "t": 113.78,
+   "s": "B",
+   "text": "It also scaled to 1,037 files, and protein and peptide identifications were consistent across platforms. That consistency matters as much as the speed. Still, the timing comparison rests on 72 files, and your gain will depend on your own cluster."
+  },
+  {
+   "t": 132.39,
+   "s": "A",
+   "text": "The takeaway: one tool lowers the barrier to exploring data and the other to processing it, but both deserve a test on a dataset you already know well."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "VEGABrain: a Visualizer of Enriched Gene Analysis for the developing human brain",
+     "authors": "Isaac Medeiros et al.",
+     "source": "Research Square",
+     "date": "2026-12-14",
+     "url": "https://doi.org/10.21203/rs.3.rs-11901287/v1",
+     "start": 19.1
+    },
+    {
+     "title": "Spectronaut-nf: A Nextflow Pipeline for Parallel Processing of DIA Data with Spectronaut",
+     "authors": "Chinmaya Narayana Kotimoole et al.",
+     "source": "Journal of Proteome Research",
+     "date": "2026-12-14",
+     "url": "https://doi.org/10.1021/acs.jproteome.6c00684",
+     "start": 79.4
+    }
+   ]
+  }
+ ]
+}
