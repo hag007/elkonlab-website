@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "dfbde65c-b5f1-3c39-a20f-820850c9772c"
+ ],
+ "topic": "Hearing loss genetics",
+ "slug": "hearing-loss-genetics",
+ "date": "2026-12-16",
+ "title": "Hearing loss genetics · Wednesday, December 16",
+ "seconds": 102.4,
+ "drive": "https://drive.google.com/open?id=15EwV7IE9lQLODIWKofNq5iiUqB6Mir3q",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Hearing loss genetics, for Wednesday, December 16."
+  },
+  {
+   "t": 6.8,
+   "s": "A",
+   "text": "Let's turn to Hearing loss genetics. We have one paper today, from the Yang lab in Protein and Cell, on how the mouse cochlea sets up its frequency map."
+  },
+  {
+   "t": 16.13,
+   "s": "B",
+   "text": "That map is called tonotopy. The base of the cochlea responds to high frequencies and the apex to low ones. The question is which molecular programs establish that axis during development."
+  },
+  {
+   "t": 28.75,
+   "s": "A",
+   "text": "The authors used a spatial transcriptomics method, Geo-seq, on the neonatal cochlea. They also profiled H3K27me3, a repressive histone mark, in the apical and basal turns. Expression showed regional gradients, and the mark was enriched toward the apex, along with the PRC2 complex that deposits it."
+  },
+  {
+   "t": 50.22,
+   "s": "B",
+   "text": "Then they tested function by deleting Eed, a core PRC2 component, in hair cells. The mice developed low-frequency hearing loss and lost inner hair cells from the apex to the middle turn, which fits the direction of the gradient."
+  },
+  {
+   "t": 65.65,
+   "s": "A",
+   "text": "Single-nucleus RNA sequencing adds a possible explanation. The mutant inner hair cells switched developmental programs back on and showed signatures of apoptosis."
+  },
+  {
+   "t": 76.56,
+   "s": "B",
+   "text": "Some caution, though. This is mouse work, and we only had a summary, without sample sizes or effect sizes. Also, losing apical cells shows they depend on Eed, but that alone doesn't prove the gradient instructs the frequency map."
+  },
+  {
+   "t": 92.14,
+   "s": "A",
+   "text": "The takeaway: in mice, Polycomb repression appears graded along the cochlea, and low-frequency inner hair cells are especially vulnerable without it."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Hearing loss genetics",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/hearing-loss-genetics/papers.html",
+   "papers": [
+    {
+     "title": "Spatial multi-omics of the neonatal cochlea reveals epigenomic gradients patterning cochlear tonotopy in mice",
+     "authors": "Yuan Zhang et al.",
+     "source": "Protein & Cell",
+     "date": "2026-12-14",
+     "url": "https://doi.org/10.1093/procel/pwag089",
+     "start": 6.8
+    }
+   ]
+  }
+ ]
+}

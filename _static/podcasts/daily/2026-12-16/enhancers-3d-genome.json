@@ -1,0 +1,111 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2d987fec-775d-39a7-8d28-e2e8b287ae02",
+  "47724faa-3a3f-3207-aa39-31c80182df3c",
+  "8cfb2031-8360-308e-ad52-cf8e6cb9c92e"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-16",
+ "title": "Enhancers & 3D genome · Wednesday, December 16",
+ "seconds": 164.0,
+ "drive": "https://drive.google.com/open?id=1AGlkodcGcbj5HDdsC5Q04pd5nua3bjRA",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Wednesday, December 16."
+  },
+  {
+   "t": 7.46,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome. We have three preprints, all on bioRxiv, and the first is really about promoters rather than enhancers."
+  },
+  {
+   "t": 16.66,
+   "s": "B",
+   "text": "It comes from the Bauer lab, and it asks which bases in the two gamma-globin promoters control fetal hemoglobin. The authors ran dense base-editing screens and analysed them with two new variant-effect tools, CRISPR-Millipede and CRISPR-Centipede."
+  },
+  {
+   "t": 33.59,
+   "s": "A",
+   "text": "They followed up with reporter assays, BPNet models and saturation mutagenesis by prime editing. The standout edits install a GATA1 motif at the distal BCL11A site. In primary erythroid cells, those raised fetal hemoglobin to between 37 and 62 percent, versus 12 percent in controls."
+  },
+  {
+   "t": 55.02,
+   "s": "B",
+   "text": "So an edit that creates an activator motif at a repressor's site can have a large effect. The caution is that this is a result in cultured cells, and our summary doesn't cover off-target edits or durability."
+  },
+  {
+   "t": 68.79,
+   "s": "A",
+   "text": "From single bases to contacts. The Drier lab presents fourCprimeR, an R and Bioconductor package for designing 4C-seq experiments. It picks primers and restriction enzyme pairs for many viewpoints, on any genome assembly."
+  },
+  {
+   "t": 83.66,
+   "s": "B",
+   "text": "The gain is coverage. It handles 94 percent of the human promoters that existing primer tables miss, and it lets one template serve far more gene pairs and triples. That matters when material is limited."
+  },
+  {
+   "t": 97.97,
+   "s": "A",
+   "text": "They also tested it at the bench. In melanoma libraries, its primers captured as many or more fragment ends near the viewpoint than database primers. I'd still want to see it in other cell types."
+  },
+  {
+   "t": 109.64,
+   "s": "B",
+   "text": "The third paper, from the Polovnikov lab, asks what fraction of true contacts single-cell Hi-C actually detects. The authors combine pairwise contact frequency with transitivity, roughly, whether two loci that share a contact partner also touch each other."
+  },
+  {
+   "t": 127.74,
+   "s": "A",
+   "text": "Using single-cell Hi-C and chromatin imaging, they jointly infer the capture radius and the recovery probability, without a polymer model. In three mouse embryonic stem cell datasets, at 5-kilobase resolution, only about 7 to 28 percent of contacts are recovered."
+  },
+  {
+   "t": 145.74,
+   "s": "B",
+   "text": "So a missing enhancer-promoter contact in one cell is weak evidence that it's absent. These estimates cover one cell type, so other systems may differ."
+  },
+  {
+   "t": 155.75,
+   "s": "A",
+   "text": "The takeaway: whether you are editing a promoter or mapping its contacts, know what your assay can resolve, and what it misses."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "Multimodal dissection of the γ-globin promoters identifies mechanisms of fetal hemoglobin reactivation",
+     "authors": "Basheer Becerra et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-14",
+     "url": "https://doi.org/10.64898/2026.12.10.773162",
+     "start": 16.7
+    },
+    {
+     "title": "fourCprimeR automates 4C-seq primer and restriction enzyme pair design for efficient multi-viewpoint experiments",
+     "authors": "Ameen Haj-Yahia et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-14",
+     "url": "https://doi.org/10.64898/2026.12.11.773467",
+     "start": 68.8
+    },
+    {
+     "title": "Closed, open, and missed: contact transitivity reveals chromatin geometry and recovery efficiency in single-cell Hi-C",
+     "authors": "Anastasia Chervinskaya et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-14",
+     "url": "https://doi.org/10.64898/2026.12.11.773309",
+     "start": 109.6
+    }
+   ]
+  }
+ ]
+}
