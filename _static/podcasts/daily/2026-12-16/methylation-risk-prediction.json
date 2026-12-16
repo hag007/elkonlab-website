@@ -1,0 +1,68 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2d7c2765-6b58-39f9-b534-53cae9a73020"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2026-12-16",
+ "title": "Methylation risk prediction · Wednesday, December 16",
+ "seconds": 110.3,
+ "drive": "https://drive.google.com/open?id=1lG2Qc3k91hP1Ltc7S_8e31xpvRafeUiu",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Wednesday, December 16."
+  },
+  {
+   "t": 7.22,
+   "s": "A",
+   "text": "Let's turn to Methylation risk prediction. There is one new paper today, a narrative review from the Ling lab in the Journal of Internal Medicine. It asks how useful blood DNA methylation could be as a biomarker in diabetes and obesity."
+  },
+  {
+   "t": 22.48,
+   "s": "B",
+   "text": "And the scope is broad. It covers disease risk, but also progression, complications and response to treatment. The central argument is that methylation risk scores add information on top of clinical factors."
+  },
+  {
+   "t": 36.53,
+   "s": "A",
+   "text": "The complication results are a good example. In type 2 diabetes, scores combined with clinical variables reached an area under the curve of 0.84 for incident macrovascular events, and 0.87 for incident chronic kidney disease."
+  },
+  {
+   "t": 53.22,
+   "s": "B",
+   "text": "Those figures are for the combined models, so the key question is how much methylation adds beyond the clinical variables alone. For metformin response, the review cites areas under the curve from 0.80 to 0.98. That is a wide range, and I'd want to see independent replication before leaning on the top end."
+  },
+  {
+   "t": 75.69,
+   "s": "A",
+   "text": "The authors do list the obstacles. Blood may not reflect the relevant tissues, causality is unresolved, reproducibility across populations is a concern, and there are no standardised assays for clinical use."
+  },
+  {
+   "t": 89.06,
+   "s": "B",
+   "text": "Also remember that this is a narrative review, so it isn't a formal meta-analysis with pooled estimates. The takeaway: blood methylation looks promising for predicting diabetes complications and drug response, but reproducibility across populations and standardised assays have to come before the clinic."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "DNA methylation: A promising epigenetic biomarker for risk prediction and therapeutic response in diabetes and obesity",
+     "authors": "Alice Maguolo et al.",
+     "source": "Journal of Internal Medicine",
+     "date": "2026",
+     "url": "https://doi.org/10.1111/joim.70190",
+     "start": 7.2
+    }
+   ]
+  }
+ ]
+}

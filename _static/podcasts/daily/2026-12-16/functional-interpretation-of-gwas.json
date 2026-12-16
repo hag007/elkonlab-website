@@ -1,0 +1,120 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "14bc3f46-2ce9-3cff-b101-321931f1b6ce",
+  "6266ca08-1759-348e-af12-7ef78746adc2",
+  "b2612bcb-583f-33f0-b090-0b4b8da81ab7",
+  "d2e8a509-ff89-327f-a556-e0912db2e31c"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-16",
+ "title": "Functional interpretation of GWAS · Wednesday, December 16",
+ "seconds": 180.3,
+ "drive": "https://drive.google.com/open?id=1fPe6cu7vubJQSMJO9EXesxmq10rDRZdZ",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Wednesday, December 16."
+  },
+  {
+   "t": 7.78,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS. There are four new papers, all preprints, so none has been peer reviewed yet."
+  },
+  {
+   "t": 15.43,
+   "s": "B",
+   "text": "The first, from the Javierre lab on bioRxiv, asks which variants, genes and developmental stages carry inherited risk for seven B-cell malignancies. The authors built a method called epiCOGS, which combines GWAS with a gene-regulatory map of human B-cell differentiation."
+  },
+  {
+   "t": 35.85,
+   "s": "A",
+   "text": "It gave 1.4 times more high-confidence variants than standard fine-mapping. It also prioritized 840 protein-coding genes, lying on average 187 kilobases from their variants."
+  },
+  {
+   "t": 49.43,
+   "s": "B",
+   "text": "The surprise is timing. Risk variants were enriched in enhancers of the matching normal cells, but also at earlier B-cell stages, so some risk may act well before the stage the tumor resembles. Still, more high-confidence variants doesn't mean they are all causal."
+  },
+  {
+   "t": 67.27,
+   "s": "A",
+   "text": "Distance matters in a Chesi lab preprint on bioRxiv too: in a human midbrain progenitor line, over 80 percent of SNP-to-gene links for ADHD, OCD and risk tolerance skipped the nearest gene."
+  },
+  {
+   "t": 81.4,
+   "s": "B",
+   "text": "The Ovcharenko lab, also on bioRxiv, asks whether we even consider the right variants. At immune loci, we usually focus on single-nucleotide variants, so the authors scored those jointly with insertions and deletions, using deep learning enhancer models."
+  },
+  {
+   "t": 100.76,
+   "s": "A",
+   "text": "In 374 linkage blocks, only the indel passed the predicted-effect threshold, and none of its linked SNVs did. Against reporter-assay data, the direction of effect was right for 76.8 percent of the strongest 5 percent of predictions. That figure covers only the top predictions, and reporter assays test sequences outside their native context."
+  },
+  {
+   "t": 124.41,
+   "s": "B",
+   "text": "The last one goes from locus to cell experiment. The Gao lab, on Research Square, combined psoriasis GWAS with bulk and single-cell immune eQTLs, and found 18 candidate genes."
+  },
+  {
+   "t": 138.6,
+   "s": "A",
+   "text": "One was KLRC2, which colocalized with psoriasis in blood and NK cells, with higher predicted expression linked to lower risk. Its protein, NKG2C, was reduced on patients' NK cells, and blocking it raised interferon gamma production."
+  },
+  {
+   "t": 155.95,
+   "s": "B",
+   "text": "So genetics and function point the same way, towards a protective brake. But colocalization alone can't prove causality, and lower levels in patients could partly reflect the disease itself."
+  },
+  {
+   "t": 168.42,
+   "s": "A",
+   "text": "The takeaway: interpreting a GWAS locus means looking beyond the nearest gene, the usual SNVs and the obvious cell stage, and then testing the candidate in cells."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Decoding B-Cell Malignancy Susceptibility Through Integrative 3D Epigenomics",
+     "authors": "P. Lopez-Marti et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.64898/2026.12.12.773537",
+     "start": 15.4
+    },
+    {
+     "title": "Regulatory INDEL Prioritization in SNV-Dominated Immune-Associated GWAS Loci",
+     "authors": "V. Chugh et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.12.773111",
+     "start": 81.4
+    },
+    {
+     "title": "Multiomic profiling of ReNcell VM differentiation reveals regulatory genome remodeling and prioritizes candidate effector genes for neuropsychiatric and behavioral traits",
+     "authors": "J. B. Faryean et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.64898/2026.12.13.773423",
+     "start": 67.3
+    },
+    {
+     "title": "NK cell KLRC2/NKG2C restrains IFN-γ production and is genetically linked to psoriasis susceptibility",
+     "authors": "Wanqing Sun et al.",
+     "source": "Research Square",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.21203/rs.3.rs-11865059/v1",
+     "start": 124.4
+    }
+   ]
+  }
+ ]
+}

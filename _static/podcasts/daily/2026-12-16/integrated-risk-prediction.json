@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "342ac501-ad96-3e63-9e7c-e1821ac57f4e"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-16",
+ "title": "Integrated risk prediction · Wednesday, December 16",
+ "seconds": 105.3,
+ "drive": "https://drive.google.com/open?id=1i4oaWkFQUcrSLLnX4CZdCKdPqai6S8w2",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Wednesday, December 16."
+  },
+  {
+   "t": 7.1,
+   "s": "A",
+   "text": "Let's turn to Integrated risk prediction. There is one new paper, from the Leo lab in Clinical Breast Cancer, and it asks a practical question: if you add a polygenic score to a clinical risk model, how many women actually change risk category?"
+  },
+  {
+   "t": 22.26,
+   "s": "B",
+   "text": "The model is CanRisk, and the score uses 313 SNPs. The authors followed a prospective multicenter design with 252 unaffected Swiss women. All had a family history of breast cancer, but negative panel testing for nine predisposition genes."
+  },
+  {
+   "t": 40.82,
+   "s": "A",
+   "text": "So these are women whose family history is not explained by those genes. Adding the score moved 37 percent of them to a different category, about 19 percent up and 18 percent down. The high-risk group doubled, from 7 to 14 percent."
+  },
+  {
+   "t": 55.92,
+   "s": "B",
+   "text": "And yet the mean lifetime risk stayed the same. The spread widened, so the score is separating women from each other, not raising risk across the board."
+  },
+  {
+   "t": 65.55,
+   "s": "A",
+   "text": "There is also a subgroup of 89 women where family history was left out. Median risk estimates fell, and about half dropped by at least one category. So the polygenic score doesn't make family history redundant."
+  },
+  {
+   "t": 78.46,
+   "s": "B",
+   "text": "One caution: reclassification is not accuracy. The summary we have reports no cancer outcomes, so we can't say the new categories are better calibrated. The cohort is also modest, and from a single country."
+  },
+  {
+   "t": 92.61,
+   "s": "A",
+   "text": "The takeaway: in women with familial risk and negative gene testing, a polygenic score often changes the risk category, but it works alongside family history, not instead of it."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Clinical Impact of Polygenic Risk Score Integration Into CanRisk in Women With Familial Breast Cancer Risk and Negative Germline Testing: A Prospective Multicenter Study (PRoScreen)",
+     "authors": "Tobias Bethge et al.",
+     "source": "Clinical Breast Cancer",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.clbc.2026.11.010",
+     "start": 7.1
+    }
+   ]
+  }
+ ]
+}
