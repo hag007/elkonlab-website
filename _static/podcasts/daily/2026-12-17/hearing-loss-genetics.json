@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "900ab8be-a6c9-3054-958f-97d37298b05f"
+ ],
+ "topic": "Hearing loss genetics",
+ "slug": "hearing-loss-genetics",
+ "date": "2026-12-17",
+ "title": "Hearing loss genetics · Thursday, December 17",
+ "seconds": 109.6,
+ "drive": "https://drive.google.com/open?id=1s72ifU_zVo1fEooIaPPjUlcPyUh33ah-",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Hearing loss genetics, for Thursday, December 17."
+  },
+  {
+   "t": 6.99,
+   "s": "A",
+   "text": "Let's turn to Hearing loss genetics. There is one new paper, from the Ishiyama lab, in Otology and Neurotology. It asks whether whole-genome sequencing can work on archival human temporal bones, so that inner-ear pathology can be linked to genotype."
+  },
+  {
+   "t": 22.55,
+   "s": "B",
+   "text": "That matters because you can't routinely biopsy the inner ear in a living patient, so these collections are a rare window on human pathology. The catch is that the specimens are embedded in celloidin, and the DNA suffers."
+  },
+  {
+   "t": 37.6,
+   "s": "A",
+   "text": "It clearly did here. The authors worked with a specimen with DFNA17, a dominant form of hearing loss caused by variants in the gene MYH9. The DNA was heavily fragmented, and mean coverage was only about six x."
+  },
+  {
+   "t": 53.29,
+   "s": "B",
+   "text": "Even so, they confirmed the known MYH9 variant, with 37 reads. But confirming a variant you already expect is much easier than discovering a new one. At six x genome-wide, I would be cautious about calling heterozygous variants without a prior candidate."
+  },
+  {
+   "t": 71.56,
+   "s": "A",
+   "text": "They also stained for the MYH9 protein. It localized to atrophic vessels in the saccular macula, and to the spiral ganglion, stria vascularis and spiral ligament. So genotype and tissue pathology come from the same ear."
+  },
+  {
+   "t": 86.12,
+   "s": "B",
+   "text": "It is still a single specimen, so the staining pattern is descriptive and doesn't establish a mechanism. The next test is whether the approach holds up across more bones and at greater depth."
+  },
+  {
+   "t": 98.43,
+   "s": "A",
+   "text": "The takeaway: archival temporal bones can yield enough DNA to confirm a known deafness variant, but this is a proof of concept, not yet a discovery tool."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Hearing loss genetics",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/hearing-loss-genetics/papers.html",
+   "papers": [
+    {
+     "title": "Whole-genome Sequencing of Archival Human Temporal Bones: Identification and Characterization of DFNA17",
+     "authors": "Adam Y Xiao et al.",
+     "source": "Otology & Neurotology",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.1097/mao.0000000000005129",
+     "start": 7.0
+    }
+   ]
+  }
+ ]
+}

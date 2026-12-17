@@ -1,0 +1,106 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "7910d15c-11d3-3fc7-8a6e-7be93b6d7b0f",
+  "841e6045-a089-32d7-8169-b1b07dd36529",
+  "fe72ba1a-926e-377e-a16c-4657e8cee2e6"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-17",
+ "title": "Enhancers & 3D genome · Thursday, December 17",
+ "seconds": 182.8,
+ "drive": "https://drive.google.com/open?id=1pkdW4AiWEQHsQQrEZ0t9LsMsgkFf6v9B",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Thursday, December 17."
+  },
+  {
+   "t": 7.74,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome. Two of today's three papers are about seeing DNA directly under the microscope, and the third is about what happens to repressed regulatory regions in cancer."
+  },
+  {
+   "t": 20.38,
+   "s": "B",
+   "text": "The first is a bioRxiv preprint from the Ha lab, called GOLDFISH-X. Standard DNA FISH uses heat to open the double helix. This method uses an exonuclease instead, so short genomic targets can be imaged together with RNA and proteins."
+  },
+  {
+   "t": 37.92,
+   "s": "A",
+   "text": "And the targets really are short. Within one nonrepetitive region, estimated allele detection was 92 percent for a 2.3 kilobase target, and nearly 70 percent at 656 base pairs."
+  },
+  {
+   "t": 51.56,
+   "s": "B",
+   "text": "They then measured the 3D distance between the Pdcd1 promoter and an enhancer 23.8 kilobases upstream, in mouse T cells. The medians differed between cell populations by only tens of nanometers, so I'd want to see how robust that shift is. The efficiency figures also come from a single region, and this isn't peer reviewed yet."
+  },
+  {
+   "t": 75.76,
+   "s": "A",
+   "text": "The second method tackles a different bottleneck, the sample itself. FOLD-FISH, from the Bienko lab in Nature Communications, adapts oligo-based DNA FISH to formalin-fixed, paraffin-embedded tissue, where imaging genome architecture has been difficult."
+  },
+  {
+   "t": 92.35,
+   "s": "B",
+   "text": "Across human tumor samples, signal-to-noise matched or exceeded standard BAC probes. The authors also designed probes for 1,026 cancer genes and automated the steps before hybridization. As a demonstration, they quantified the territories of chromosomes 17, 18 and 19 in breast and colon cancer."
+  },
+  {
+   "t": 115.61,
+   "s": "A",
+   "text": "So that's architecture at the chromosome scale, not enhancer-gene contacts. The two methods are complementary: one pushes resolution, the other opens up archived clinical tissue."
+  },
+  {
+   "t": 127.1,
+   "s": "B",
+   "text": "The third paper, from the Ovcharenko lab in PNAS, asks what happens in cancer to super-silencers, large regions with strong H3K27me3 repression. Profiling eight normal tissues and their matched cancers, the authors find that many become super-enhancers in tumors, often reactivating developmental regulation."
+  },
+  {
+   "t": 151.04,
+   "s": "A",
+   "text": "The converted elements are 16.9-fold enriched for metastasis-associated GWAS variants, and they're linked to feedback loops involving FOXA1, HOXB8 and PAX9. Enrichment is still an association, though. It doesn't show that a given conversion drives metastasis."
+  },
+  {
+   "t": 168.95,
+   "s": "B",
+   "text": "The takeaway: regulatory elements can switch roles in cancer, and imaging is getting closer to showing how the genome around them is arranged, in single cells and in real tumor tissue."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "GOLDFISH-X for multimodal and sub-kilobase genome imaging",
+     "authors": "P.-T. Chen et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.64898/2026.12.09.771168",
+     "start": 20.4
+    },
+    {
+     "title": "FOLD-FISH enables robust and versatile oligo-based DNA FISH in paraffin-embedded tissue samples",
+     "authors": "Xiaoze Li-Wang et al.",
+     "source": "Nature Communications",
+     "date": "2026",
+     "url": "https://doi.org/10.1038/s41467-026-78495-9",
+     "start": 7.7
+    },
+    {
+     "title": "Recurrent conversion of H3K27me3-marked super-silencers into super-enhancers rewires transcriptional programs in metastatic cancer",
+     "authors": "Di Huang and Ivan Ovcharenko",
+     "source": "Proceedings of the National Academy of Sciences of the United States of America",
+     "date": "2026",
+     "url": "https://doi.org/10.1073/pnas.2612362123",
+     "start": 127.1
+    }
+   ]
+  }
+ ]
+}
