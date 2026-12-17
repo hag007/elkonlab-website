@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "51809b4f-1452-30d4-a9e9-073fdaf05075"
+ ],
+ "topic": "Chronic Kidney Disease",
+ "slug": "chronic-kidney-disease",
+ "date": "2026-12-17",
+ "title": "Chronic Kidney Disease · Thursday, December 17",
+ "seconds": 102.6,
+ "drive": "https://drive.google.com/open?id=13aKdbY-RrwmzJoFKapICXYWmTeAAsmGA",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Chronic Kidney Disease, for Thursday, December 17."
+  },
+  {
+   "t": 7.01,
+   "s": "A",
+   "text": "Let's turn to Chronic Kidney Disease. We have one paper today, from the Guibaud lab in Prenatal Diagnosis, and it asks what it looks like before birth when a fetus carries variants in both copies of PKD1."
+  },
+  {
+   "t": 19.99,
+   "s": "B",
+   "text": "PKD1 is best known for dominant polycystic kidney disease, which usually shows up in adulthood. Here the authors looked back at 13 fetuses from 10 families, all diagnosed with a gene panel after an ultrasound showed hyperechogenic, or unusually bright, kidneys."
+  },
+  {
+   "t": 40.39,
+   "s": "A",
+   "text": "Every fetus had enlarged, bright kidneys on both sides, often with cysts or low amniotic fluid. And 46 percent had an adverse early outcome, which was linked to larger kidney size."
+  },
+  {
+   "t": 52.39,
+   "s": "B",
+   "text": "The other side is more reassuring. The seven surviving children had no kidney failure at a median of 18 months, although that is short follow-up, so it says little about later kidney function."
+  },
+  {
+   "t": 65.41,
+   "s": "A",
+   "text": "The practical point is that this picture can mimic recessive polycystic kidney disease. So the authors advise testing PKD1 in severe early cases, even when there is no family history."
+  },
+  {
+   "t": 77.77,
+   "s": "B",
+   "text": "I'd be careful with the numbers, though. This is a small retrospective series, some fetuses are related, and all were picked up because of abnormal kidneys, so milder presentations could be missed."
+  },
+  {
+   "t": 91.14,
+   "s": "A",
+   "text": "The takeaway: when a fetus has large, bright kidneys, biallelic PKD1 variants belong on the list of possible causes, even without a family history."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Chronic Kidney Disease",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/chronic-kidney-disease/papers.html",
+   "papers": [
+    {
+     "title": "Prenatal Diagnosis of Echogenic Kidneys With Biallelic PKD1 Variants: Sonographic Phenotype and Outcome",
+     "authors": "Mohammed Amin Bachi et al.",
+     "source": "Prenatal Diagnosis",
+     "date": "2026",
+     "url": "https://doi.org/10.1002/pd.70338",
+     "start": 7.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "1b11d463-7544-3090-9220-742e242643f7",
+  "f180f923-0c04-3ec7-a61a-4ccc8693fb30",
+  "f7ae65a2-81d5-3288-9358-06dde18817f5"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-17",
+ "title": "Bioinformatics tools & pipelines · Thursday, December 17",
+ "seconds": 160.6,
+ "drive": "https://drive.google.com/open?id=1UD0W28EIyiiLPj02Gc4Gnwx4N1LpeYtM",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Thursday, December 17."
+  },
+  {
+   "t": 8.18,
+   "s": "A",
+   "text": "Let's turn to bioinformatics tools and pipelines, with three bioRxiv preprints, none of them peer reviewed yet."
+  },
+  {
+   "t": 15.61,
+   "s": "B",
+   "text": "The first is popgen, from the Dam lab. It's an open-source Rust library for computing widely used summary statistics of genetic variation data. The question is whether you can get speed without giving up correctness."
+  },
+  {
+   "t": 30.68,
+   "s": "A",
+   "text": "On correctness, the authors tested their results against independent implementations and against existing tools such as scikit-allel and tskit. On speed, they report performance comparable to or better than current software."
+  },
+  {
+   "t": 44.62,
+   "s": "B",
+   "text": "Comparable or better is a modest claim, so I'd benchmark it on your own data before switching. It's also a library, so it looks most useful to people building their own tools."
+  },
+  {
+   "t": 56.09,
+   "s": "A",
+   "text": "Next is RNA Zoo, from the Carpenter lab. Deep learning models for RNA each need their own environment, input format and weights, so they're hard to run, let alone compare. This is a containerized Nextflow pipeline that runs thirteen task-specific models and ten foundation models from one interface, on CPU or GPU."
+  },
+  {
+   "t": 77.77,
+   "s": "B",
+   "text": "And the comparison turned up something sobering. In five of nine models, GC content and three-mer frequencies explained most of the variance in the embeddings. So much of what those models encode may be simple sequence composition."
+  },
+  {
+   "t": 93.39,
+   "s": "A",
+   "text": "There is signal beyond that, though. On transcripts matched for length and GC content, simple classifiers on the best embeddings beat an established coding-potential tool. That's one task, so I wouldn't generalize, but matched controls like those are worth copying."
+  },
+  {
+   "t": 109.17,
+   "s": "B",
+   "text": "The third paper asks how you find and reuse tools like these at all. From the Menager lab, it describes the Research Software Ecosystem, an open, version-controlled metadata commons. It gathers, validates and cross-links software records now scattered across registries, packaging systems and execution platforms."
+  },
+  {
+   "t": 130.62,
+   "s": "A",
+   "text": "The aim is that each platform has less to curate. The authors demonstrate a web portal, linked-data queries, and a command-line application for finding and deploying tools."
+  },
+  {
+   "t": 141.08,
+   "s": "B",
+   "text": "The caution is that the abstract reports no quantitative evaluation, so we can't say how complete or accurate the records are."
+  },
+  {
+   "t": 149.54,
+   "s": "A",
+   "text": "The takeaway: whether it's a fast library, a shared interface or a common catalogue, making tools easier to run and find also makes them easier to check."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "popgen: efficient methods for population genetic analysis using the Rust programming language",
+     "authors": "Kevin Thornton and Dante Dam",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.14.773904",
+     "start": 15.6
+    },
+    {
+     "title": "RNA Zoo: a collection of AI models for RNA function prediction",
+     "authors": "Eric Malekos and Susan Carpenter",
+     "source": "bioRxiv",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.64898/2026.12.13.773717",
+     "start": 56.1
+    },
+    {
+     "title": "A shared metadata commons for federated research software discovery and reuse",
+     "authors": "Mihail Anton et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.64898/2026.12.12.772303",
+     "start": 109.2
+    }
+   ]
+  }
+ ]
+}

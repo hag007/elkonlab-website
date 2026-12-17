@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "464bf863-22d4-3d3c-84a2-7b8daafbacbe",
+  "893c9978-c0df-3b12-baa3-76cc61297cd3"
+ ],
+ "topic": "Resources: Biobanks",
+ "slug": "resources-biobanks",
+ "date": "2026-12-17",
+ "title": "Resources: Biobanks · Thursday, December 17",
+ "seconds": 150.5,
+ "drive": "https://drive.google.com/open?id=1X1gOsbeij_AFyI3hAUH4yPmn0fO0rakm",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: Biobanks, for Thursday, December 17."
+  },
+  {
+   "t": 7.12,
+   "s": "A",
+   "text": "Let's turn to Resources: Biobanks. We have two papers, one on what a very large cohort can deliver, and one on who is missing from cohorts like it."
+  },
+  {
+   "t": 16.39,
+   "s": "B",
+   "text": "The first is a medRxiv preprint from the Neubauer lab, describing the completed heart MRI part of UK Biobank's imaging study of 100,000 people. It's a resource paper, so it covers the scan protocol, the participants, the quality checks and the automatically derived heart measures."
+  },
+  {
+   "t": 37.2,
+   "s": "A",
+   "text": "The core protocol was completed in 94,035 people, and 93,961 of them have at least one derived measure. Diagnostic image quality ranged from 92 to 99.7 percent, depending on the sequence."
+  },
+  {
+   "t": 54.44,
+   "s": "B",
+   "text": "For geneticists, the appeal is quantitative heart traits at a scale that could support association studies. And repeat imaging of about 60,000 people is under way, which should allow work on change over time, not just a single snapshot."
+  },
+  {
+   "t": 70.94,
+   "s": "A",
+   "text": "There are clear cautions, though. Participants were 96 percent White and had low rates of heart disease. So findings may not transfer to other ancestries, and case numbers for some conditions could be limited. It's also not yet peer reviewed."
+  },
+  {
+   "t": 85.14,
+   "s": "B",
+   "text": "That question of representation leads to the second paper, a perspective from the Malanchini lab in Epigenomics. Here the gap is age. Children are nearly 30 percent of the world's population, but under 7 percent of biobank participants."
+  },
+  {
+   "t": 101.4,
+   "s": "A",
+   "text": "The authors argue that genomic biomarkers therefore end up calibrated on adults and miss developmental variation. A biomarker tuned in adults can't be assumed to behave the same way in a child."
+  },
+  {
+   "t": 114.04,
+   "s": "B",
+   "text": "They call for large, diverse, long-term pediatric genomic cohorts, and they discuss the consent, data governance, funding and regulatory issues involved. Keep in mind that this is an argument, not a new dataset or analysis."
+  },
+  {
+   "t": 130.62,
+   "s": "A",
+   "text": "Still, it's a practical prompt to check the age range behind any score or biomarker before applying it to younger people."
+  },
+  {
+   "t": 138.06,
+   "s": "B",
+   "text": "The takeaway: scale and image quality make a biobank powerful, but who is in it, by ancestry, health and age, determines how far its results can travel."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: Biobanks",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-biobanks/papers.html",
+   "papers": [
+    {
+     "title": "UK Biobank cardiovascular magnetic resonance imaging in 100,000 participants: A unique, globally easily accessible research resource",
+     "authors": "S. E. Petersen et al.",
+     "source": "medRxiv",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.64898/2026.12.11.26370287",
+     "start": 16.4
+    },
+    {
+     "title": "Genomic advances require large-scale cohorts of children",
+     "authors": "Laurel Raffington et al.",
+     "source": "Epigenomics",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.1080/17501911.2026.2774674",
+     "start": 85.1
+    }
+   ]
+  }
+ ]
+}

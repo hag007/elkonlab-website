@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "6bc2451b-61ed-3eb1-80ab-970e64855dbe"
+ ],
+ "topic": "Resources: GWASs",
+ "slug": "resources-gwass",
+ "date": "2026-12-17",
+ "title": "Resources: GWASs · Thursday, December 17",
+ "seconds": 110.2,
+ "drive": "https://drive.google.com/open?id=1Gs3XFyY-vgIKSiYwYT1x_IaxpGrwcDQA",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: GWASs, for Thursday, December 17."
+  },
+  {
+   "t": 7.37,
+   "s": "A",
+   "text": "Let's turn to Resources: GWASs. There is one new paper today, a bioRxiv preprint from the Gottesman lab, and it's about the machinery behind these studies rather than a single trait."
+  },
+  {
+   "t": 19.15,
+   "s": "B",
+   "text": "The problem is cost. As biobanks grow, running association studies across many traits and ancestries gets expensive, especially on clouds where you pay for what you use. The authors ask how far better software can bring that down."
+  },
+  {
+   "t": 35.27,
+   "s": "A",
+   "text": "Their answer is an open-source toolkit called empiROAR. It stores genotypes in a compressed bitmap format, named ROAR. It then does whole-genome regression, ancestry-stratified GWAS and meta-analysis in a single pass."
+  },
+  {
+   "t": 48.97,
+   "s": "B",
+   "text": "And they tested it at scale, on whole-genome sequences from just over 504,000 All of Us participants. They covered 4,189 binary traits and more than a trillion associations, at a reported cost under one-twentieth of comparable analyses."
+  },
+  {
+   "t": 68.14,
+   "s": "A",
+   "text": "That matters for groups without a huge computing budget. Building ancestry stratification and meta-analysis into the same run could also make it easier to analyze everyone in the cohort, not only the largest group."
+  },
+  {
+   "t": 81.14,
+   "s": "B",
+   "text": "Some caution, though. We only had a short summary, not the full abstract, so we can't say how its results compare with established tools. I'd check calibration for rare variants and for traits with few cases, and what the cost baseline was. It also hasn't been peer reviewed."
+  },
+  {
+   "t": 99.2,
+   "s": "A",
+   "text": "So the takeaway: empiROAR promises much cheaper multi-ancestry GWAS at biobank scale, and its accuracy is the thing to check before adopting it."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: GWASs",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-gwass/papers.html",
+   "papers": [
+    {
+     "title": "empiROAR: a next-generation toolkit for biobank-scale genetic studies",
+     "authors": "D. Jakubosky et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.11.773385",
+     "start": 7.4
+    }
+   ]
+  }
+ ]
+}
