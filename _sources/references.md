@@ -1,6 +1,6 @@
 # References
 
-967 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+969 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -251,9 +251,11 @@
 67. Belinda Wang, Matthew N Tran, Sheng Wang, et al.. Whole-exome sequencing in individuals with obsessive-compulsive disorder and chronic tic disorders identifies 36 large-effect risk genes. *Nat Neurosci*. 2026. doi: [10.1038/s41593-026-02419-5](https://doi.org/10.1038/s41593-026-02419-5) PMID: [42680906](https://pubmed.ncbi.nlm.nih.gov/42680906/)
 68. Daniel J. Weiner, Ajay Nadig, Karthik A. Jagadeesh, et al.. Polygenic architecture of rare coding variation across 394,783 exomes. *Nature*. 2023. doi: [10.1038/s41586-022-05684-z](https://doi.org/10.1038/s41586-022-05684-z) PMID: [36755099](https://pubmed.ncbi.nlm.nih.gov/36755099/)
 69. Michael C. Wu, Seunggeun Lee, Tianxi Cai, et al.. Rare-Variant Association Testing for Sequencing Data with the Sequence Kernel Association Test. *The American Journal of Human Genetics*. 2011. doi: [10.1016/j.ajhg.2011.05.029](https://doi.org/10.1016/j.ajhg.2011.05.029) PMID: [21737059](https://pubmed.ncbi.nlm.nih.gov/21737059/)
-70. Yuchen Yang, Eden Martin, Lindsay Farrer, et al.. Joint Analysis of Common Regulatory and Rare Coding Variants for Improved Power in Kernel Association Tests. *bioRxiv*. 2026. doi: [10.64898/2026.11.11.765949](https://doi.org/10.64898/2026.11.11.765949)
-71. Yuxin Yuan, Yuanyuan Guan, Yannuo Feng, et al.. Rare coding and noncoding variants map 1,342 diseases and biomarkers in 490,549 whole genomes. *medRxiv*. 2026. doi: [10.64898/2026.03.24.26349148](https://doi.org/10.64898/2026.03.24.26349148) PMID: [41929321](https://pubmed.ncbi.nlm.nih.gov/41929321/)
-72. Wei Zhou, Wenjian Bi, Zhangchen Zhao, et al.. SAIGE-GENE+ improves the efficiency and accuracy of set-based rare variant association tests. *Nat Genet*. 2022. doi: [10.1038/s41588-022-01178-w](https://doi.org/10.1038/s41588-022-01178-w) PMID: [36138231](https://pubmed.ncbi.nlm.nih.gov/36138231/)
+70. Hongyu Xiao, Sarah Gagliano Taliun, Daniel Taliun. Investigating allele count cutoffs for safe sharing of sequencing-based GWAS summary statistics. *bioRxiv*. 2026. doi: [10.64898/2026.12.15.774193](https://doi.org/10.64898/2026.12.15.774193)
+71. Yuchen Yang, Eden Martin, Lindsay Farrer, et al.. Joint Analysis of Common Regulatory and Rare Coding Variants for Improved Power in Kernel Association Tests. *bioRxiv*. 2026. doi: [10.64898/2026.11.11.765949](https://doi.org/10.64898/2026.11.11.765949)
+72. Sheila Nanaama Yeboah, Mariam Isayan, Spencer Grant, et al.. Association of ITSN1 variants with Parkinson's disease risk and onset in large-scale biobank data. *medRxiv*. 2026. doi: [10.64898/2026.12.15.26370165](https://doi.org/10.64898/2026.12.15.26370165)
+73. Yuxin Yuan, Yuanyuan Guan, Yannuo Feng, et al.. Rare coding and noncoding variants map 1,342 diseases and biomarkers in 490,549 whole genomes. *medRxiv*. 2026. doi: [10.64898/2026.03.24.26349148](https://doi.org/10.64898/2026.03.24.26349148) PMID: [41929321](https://pubmed.ncbi.nlm.nih.gov/41929321/)
+74. Wei Zhou, Wenjian Bi, Zhangchen Zhao, et al.. SAIGE-GENE+ improves the efficiency and accuracy of set-based rare variant association tests. *Nat Genet*. 2022. doi: [10.1038/s41588-022-01178-w](https://doi.org/10.1038/s41588-022-01178-w) PMID: [36138231](https://pubmed.ncbi.nlm.nih.gov/36138231/)
 
 ## Single-cell omics & GWAS integration
 
