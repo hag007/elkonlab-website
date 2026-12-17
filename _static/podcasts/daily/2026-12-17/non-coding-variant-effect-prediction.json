@@ -1,0 +1,92 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "94e4d367-802f-38b0-ae94-f00bfc6080fe",
+  "e18a51f2-1ae3-342e-a6c0-6caae49c0f6e"
+ ],
+ "topic": "Non-coding variant effect prediction",
+ "slug": "non-coding-variant-effect-prediction",
+ "date": "2026-12-17",
+ "title": "Non-coding variant effect prediction · Thursday, December 17",
+ "seconds": 142.0,
+ "drive": "https://drive.google.com/open?id=1v48gxwwz5HuxDQdgDU1P18j3oEtPunzq",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Non-coding variant effect prediction, for Thursday, December 17."
+  },
+  {
+   "t": 7.88,
+   "s": "A",
+   "text": "Let's turn to non-coding variant effect prediction. We have two preprints today, both about what sequence models actually learn."
+  },
+  {
+   "t": 15.29,
+   "s": "B",
+   "text": "The first is LORIS, from the Chen lab, on bioRxiv. It starts from a bias in sequence-based splicing predictors. Protein-coding exons carry a reading frame signal, driven by codons, and the models pick up on it, which makes them score variants less accurately."
+  },
+  {
+   "t": 33.26,
+   "s": "A",
+   "text": "So part of what looks like splicing knowledge is really coding knowledge. The authors' fix is to fine-tune existing models on long non-coding RNAs. Those transcripts are spliced too, but under weaker coding constraint, so the reading frame is a less useful shortcut."
+  },
+  {
+   "t": 49.44,
+   "s": "B",
+   "text": "The bias dropped across models, and variant-effect prediction improved in 22 of 25 model-benchmark comparisons. That is consistent, but it counts wins and doesn't tell us how large the gains are. I'd check the effect sizes, and the three comparisons that didn't improve."
+  },
+  {
+   "t": 68.39,
+   "s": "A",
+   "text": "The second preprint, from the Gottschalk lab and also on bioRxiv, changes the inputs instead. The question is how cytokines that activate overlapping STAT pathways still switch on different genes. The model takes signaling dynamics alongside DNA sequence."
+  },
+  {
+   "t": 84.68,
+   "s": "B",
+   "text": "Adding signaling improved per-gene expression predictions in held-out conditions, compared with a sequence-only model. The STAT motifs it highlighted also coincided with measured STAT3 binding, which is a useful check on the interpretation."
+  },
+  {
+   "t": 101.2,
+   "s": "A",
+   "text": "They then perturbed the signaling inputs inside the model. Different signals were linked to different flanking motifs, for example ISRE with phosphorylated STAT1, and NF kappa B with p65 and phosphorylated p38. Those are model-derived links, so I'd treat them as hypotheses to test."
+  },
+  {
+   "t": 120.58,
+   "s": "B",
+   "text": "And no variant-effect evaluation is reported, so its value for interpreting variants is still open. Context-dependent regulatory variants would be a natural next test."
+  },
+  {
+   "t": 132.37,
+   "s": "A",
+   "text": "The takeaway: better variant prediction may depend as much on choosing the right training data and cellular context as on the model itself."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Non-coding variant effect prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/non-coding-variant-effect-prediction/papers.html",
+   "papers": [
+    {
+     "title": "LORIS: learning from non-coding RNA reduces reading frame bias and improves splice-variant prediction",
+     "authors": "Ken Chen et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.14.773968",
+     "start": 15.3
+    },
+    {
+     "title": "A signaling-informed sequence-to-function model predicts STAT-specific regulatory logic",
+     "authors": "A. R. Martinez-Turak et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.13.773671",
+     "start": 68.4
+    }
+   ]
+  }
+ ]
+}

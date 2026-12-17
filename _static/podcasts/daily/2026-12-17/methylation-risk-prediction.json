@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2fd9a19d-50f5-341d-9730-409ebcb6909e",
+  "8b02edeb-db0e-34e8-b389-a49436ce2865"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2026-12-17",
+ "title": "Methylation risk prediction · Thursday, December 17",
+ "seconds": 144.8,
+ "drive": "https://drive.google.com/open?id=1Ny0UhfmeFiZRBl1cprgnBjjTFBL3ZCe_",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Thursday, December 17."
+  },
+  {
+   "t": 7.42,
+   "s": "A",
+   "text": "Let's turn to Methylation risk prediction, where both of today's papers are about epigenetic clocks."
+  },
+  {
+   "t": 13.81,
+   "s": "B",
+   "text": "The first is a medRxiv preprint from the Maher lab. It asks whether a history of common persistent infections goes along with faster epigenetic aging in older adults."
+  },
+  {
+   "t": 25.55,
+   "s": "A",
+   "text": "The data come from a population cohort in Baltimore, measured at two time points. The authors took antibodies to five persistent infections and compared them with three methylation measures: GrimAge, PhenoAge and DunedinPACE."
+  },
+  {
+   "t": 40.13,
+   "s": "B",
+   "text": "Two signals held at both waves. People seropositive for more of the infections had faster DunedinPACE, and cytomegalovirus was linked to GrimAge acceleration."
+  },
+  {
+   "t": 52.13,
+   "s": "A",
+   "text": "Seeing the same pattern twice is encouraging, but it is the same cohort, so it is not independent replication. These are also associations. Antibodies mark past exposure, and they can't tell us that infection drives the aging signal."
+  },
+  {
+   "t": 66.6,
+   "s": "B",
+   "text": "The study also didn't test effects on later clinical outcomes, so the link to actual disease risk stays open. And it has not been peer reviewed yet."
+  },
+  {
+   "t": 76.38,
+   "s": "A",
+   "text": "It also shows that the choice of clock matters, which is the subject of the second paper, a review from the Aroke lab in Advanced Biology. It asks how to match a clock to the research question, tissue, population and disease endpoint."
+  },
+  {
+   "t": 90.98,
+   "s": "B",
+   "text": "The advice is practical. Use first-generation clocks to estimate chronological age, second-generation clocks for healthspan and mortality risk, and pace-of-aging measures for interventions and short-term change."
+  },
+  {
+   "t": 105.3,
+   "s": "A",
+   "text": "The authors add two cautions. Most clocks were trained in European-ancestry groups, so transfer to other populations can't be assumed. And they are not reliable enough for decisions about individual patients."
+  },
+  {
+   "t": 117.66,
+   "s": "B",
+   "text": "That helps when reading the infection study too. GrimAge and DunedinPACE are built to capture different things, so a virus tracking with one and total infection burden with the other need not be a contradiction."
+  },
+  {
+   "t": 131.54,
+   "s": "A",
+   "text": "The takeaway: methylation clocks can be informative in group-level research, as long as the clock fits the question and the population, but they are not ready to guide care for individual patients."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Association of Common Infections With Accelerated Epigenetic Aging in the Baltimore Epidemiologic Catchment Area Study Follow-Up",
+     "authors": "David W Sosnowski et al.",
+     "source": "medRxiv",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.64898/2026.12.14.26370420",
+     "start": 13.8
+    },
+    {
+     "title": "Considerations for Selecting DNA Methylation Clocks in Geroscience: A Comprehensive Review",
+     "authors": "Fiona B.A.T. Agbor et al.",
+     "source": "Advanced Biology",
+     "date": "2026",
+     "url": "https://doi.org/10.1002/adbi.70182",
+     "start": 76.4
+    }
+   ]
+  }
+ ]
+}

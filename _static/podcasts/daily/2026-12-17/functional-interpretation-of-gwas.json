@@ -1,0 +1,125 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2a333448-3969-39e1-8577-ce14290fdfeb",
+  "88659a23-fb5a-38c0-8394-8b4483b278a4",
+  "8d8bd61a-e831-3568-8a26-32d622dd896b",
+  "d194461d-1869-32e2-8347-83d73f709ff3"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-17",
+ "title": "Functional interpretation of GWAS · Thursday, December 17",
+ "seconds": 187.8,
+ "drive": "https://drive.google.com/open?id=1LzWuybXhKHPenrsCqXNAiGVhtGS8HipD",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Thursday, December 17."
+  },
+  {
+   "t": 8.1,
+   "s": "A",
+   "text": "Let's turn to functional interpretation of GWAS, where four new papers try to get from associated variants to cell types and genes."
+  },
+  {
+   "t": 16.66,
+   "s": "B",
+   "text": "The largest is a medRxiv preprint from the Lettre lab. It asks what whole-genome sequencing adds for 15 blood-cell traits, since imputation-based GWAS capture some variants incompletely."
+  },
+  {
+   "t": 30.39,
+   "s": "A",
+   "text": "They meta-analyzed five cohorts with up to 712,330 people and found 10,164 significant variant-trait pairs. They also built five polygenic scores that track hematopoietic lineages."
+  },
+  {
+   "t": 46.12,
+   "s": "B",
+   "text": "For me, the key step is combining rare-variant aggregate tests with enhancer-to-gene links specific to each blood cell type. That tied 396 variants in 304 regulatory elements to 75 putative causal genes. Putative matters here, because enhancer links are still predictions."
+  },
+  {
+   "t": 67.31,
+   "s": "A",
+   "text": "A published paper takes a different route, through splicing. In Nature Genetics, the Li lab presents LeafCutter2, which quantifies unproductive splicing from short-read RNA-seq, meaning transcripts destined for nonsense-mediated decay."
+  },
+  {
+   "t": 82.7,
+   "s": "B",
+   "text": "They map QTLs for those events, and these often colocalize with expression QTLs and GWAS loci. So some expression effects may really begin as splicing effects."
+  },
+  {
+   "t": 94.21,
+   "s": "A",
+   "text": "Adding protein QTLs and Alzheimer's GWAS data, they found unproductive splicing events in 17 Alzheimer's risk genes, including TSPAN14, PICALM and CASS4. The authors say these probably mediate genetic risk, though colocalization alone doesn't prove causality."
+  },
+  {
+   "t": 113.12,
+   "s": "B",
+   "text": "Back to enhancers, with a bioRxiv preprint from the Madsen lab on type 2 diabetes. They merged eight public single-nucleus chromatin accessibility studies into an islet atlas of 526,082 nuclei from 98 donors."
+  },
+  {
+   "t": 131.22,
+   "s": "A",
+   "text": "Diabetes-associated peaks in alpha and beta cells were largely cell type-specific, and enriched for diabetes and glucose-trait variants. PBX1 emerged as a candidate beta-cell regulator, with supporting protein data."
+  },
+  {
+   "t": 146.63,
+   "s": "B",
+   "text": "I'd remember that the donor count, not the nucleus count, limits disease comparisons, and that merging eight studies makes batch effects a concern."
+  },
+  {
+   "t": 156.77,
+   "s": "A",
+   "text": "Briefly, TACO, a medRxiv preprint from the Cai lab, borrows gene co-regulation shared across ancestries to boost transcriptome-wide association power in underrepresented populations, while modelling pleiotropy separately to limit false positives."
+  },
+  {
+   "t": 173.87,
+   "s": "B",
+   "text": "The takeaway: interpreting a GWAS locus increasingly means combining evidence on cell type, regulatory mechanism and ancestry, rather than relying on any single layer."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "TACO: Leveraging Trans-Ancestry Gene Co-Regulation for Transcriptome-Wide Association Studies",
+     "authors": "Rijiang Zhou et al.",
+     "source": "medRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.14.26370481",
+     "start": 156.8
+    },
+    {
+     "title": "Analyzing 712,330 genomes across populations connects blood-cell trait variants to hematopoietic lineages, natural selection, effector genes, and human diseases",
+     "authors": "Quan Sun et al.",
+     "source": "medRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.15.26370479",
+     "start": 16.7
+    },
+    {
+     "title": "Charting single-nucleus chromatin accessibility in human pancreatic islets",
+     "authors": "Jonas Lemvig et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.15.774143",
+     "start": 113.1
+    },
+    {
+     "title": "Genetic and functional analysis of unproductive splicing using LeafCutter2",
+     "authors": "Carlos F. Buen Abad Najar et al.",
+     "source": "Nature Genetics",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.1038/s41588-026-02874-7",
+     "start": 67.3
+    }
+   ]
+  }
+ ]
+}

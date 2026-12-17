@@ -1,0 +1,138 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "481f9ed0-fa5d-3112-a7bc-9a55823e66d0",
+  "4c593cae-0989-35b3-8197-0b9e691b4b55",
+  "74f75ee3-4654-385c-b577-cbf5c9ab8ff6",
+  "bf12b4ba-1b61-375e-9fa0-389f307bcaef",
+  "d94297b6-5d36-3660-8ca2-ba69f9bbb59b",
+  "da7cf095-6aaf-334a-9b49-2e6d96cbf8c3"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-17",
+ "title": "Integrated risk prediction · Thursday, December 17",
+ "seconds": 182.2,
+ "drive": "https://drive.google.com/open?id=17Loo-cm4OHApqFEliY0vyovYY2hmN18o",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Thursday, December 17."
+  },
+  {
+   "t": 7.37,
+   "s": "A",
+   "text": "Let's turn to integrated risk prediction. A shared question today is how much a new data layer adds to what we already know about a patient."
+  },
+  {
+   "t": 15.49,
+   "s": "B",
+   "text": "A medRxiv preprint from the Zhao lab asks this for psoriatic arthritis, with about 2,500 plasma proteins in over 43,000 UK Biobank participants. The protein score beat a psoriasis polygenic score, with a C-index of 0.75 versus 0.66, and it lifted the clinical model from 0.82 to 0.86."
+  },
+  {
+   "t": 44.21,
+   "s": "A",
+   "text": "But there were only 85 incident cases. And among people who already had psoriasis, arguably the group where you'd most want a prediction, the combined model reached just 0.67."
+  },
+  {
+   "t": 56.04,
+   "s": "B",
+   "text": "The Yuan lab, in Molecular Biomedicine, takes proteins to residual risk after coronary stenting. They built machine-learning models on 452 proteins in 600 patients, and the AUC rose from 0.63 to 0.70 in the test set."
+  },
+  {
+   "t": 75.86,
+   "s": "A",
+   "text": "In a later validation set it went from 0.70 to 0.75, but that gain was not significant. The panel did give a similar improvement in UK Biobank, which is reassuring, though overall discrimination is still modest."
+  },
+  {
+   "t": 92.28,
+   "s": "B",
+   "text": "At a much larger scale, the Jin lab in Aging Cell studied dementia in about 368,000 UK Biobank participants aged 50 or older. They combined polygenic scores with a metabolic vulnerability index, which reflects inflammation and malnutrition."
+  },
+  {
+   "t": 111.78,
+   "s": "A",
+   "text": "People high on both had about three times the risk of all-cause dementia, with a small but significant additive interaction. It's observational, so the index may mark early disease rather than cause it."
+  },
+  {
+   "t": 123.74,
+   "s": "B",
+   "text": "Briefly, a Chang lab preprint on medRxiv adds Fitbit features to demographics and a polygenic score, raising the AUROC for diabetes-range HbA1c from 0.74 to 0.80, but for current status, not future disease."
+  },
+  {
+   "t": 142.69,
+   "s": "A",
+   "text": "The Grolmusz lab, in Cancer Epidemiology, Biomarkers and Prevention, links an HLA haplotype to ovarian cancer penetrance in Hungarian BRCA1 carriers, but it did not replicate in UK Biobank."
+  },
+  {
+   "t": 157.7,
+   "s": "B",
+   "text": "And an Inouye lab review in the European Heart Journal supports the clinical validity of cardiovascular polygenic scores, while calling for prospective evidence and flagging ancestry transferability."
+  },
+  {
+   "t": 171.6,
+   "s": "A",
+   "text": "The takeaway: extra data layers often improve prediction, but the gains are mostly modest and need testing in the patients who would actually use them."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Time-Concordant Genomic and Wearable Phenotyping of Current Glycemic Status",
+     "authors": "Sungjoo Han et al.",
+     "source": "medRxiv",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.64898/2026.12.13.26370172",
+     "start": 123.7
+    },
+    {
+     "title": "Plasma proteomic signatures and prediction of incident psoriatic arthritis",
+     "authors": "Wenjie Cheng et al.",
+     "source": "medRxiv",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.64898/2026.12.13.26370200",
+     "start": 15.5
+    },
+    {
+     "title": "Plasma proteomics improves residual risk prediction after percutaneous coronary intervention: a cohort study",
+     "authors": "Ce Zhang et al.",
+     "source": "Molecular Biomedicine",
+     "date": "2026-12-15",
+     "url": "https://doi.org/10.1186/s43556-026-00683-2",
+     "start": 56.0
+    },
+    {
+     "title": "HLA genotyping identifies a candidate association with ovarian cancer penetrance in women with germline pathogenic BRCA1 variants",
+     "authors": "Marcell Kákonyi et al.",
+     "source": "Cancer Epidemiology, Biomarkers & Prevention",
+     "date": "2026",
+     "url": "https://doi.org/10.1158/1055-9965.epi-26-1147",
+     "start": 142.7
+    },
+    {
+     "title": "Polygenic risk scores for cardiovascular disease: towards precision medicine",
+     "authors": "Jack W O'Sullivan et al.",
+     "source": "European Heart Journal",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/eurheartj/ehag1000",
+     "start": 157.7
+    },
+    {
+     "title": "Metabolic Vulnerability Index and Genetic Predisposition in Relation to Cognitive Function, Brain Structure, and Incident Dementia: A Prospective Cohort Study",
+     "authors": "Yihong Ding et al.",
+     "source": "Aging Cell",
+     "date": "2026",
+     "url": "https://doi.org/10.1111/acel.70869",
+     "start": 92.3
+    }
+   ]
+  }
+ ]
+}
