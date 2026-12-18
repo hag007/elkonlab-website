@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "f5290df5-2d76-3392-ba02-24ec0464ba10"
+ ],
+ "topic": "Fine mapping",
+ "slug": "fine-mapping",
+ "date": "2026-12-18",
+ "title": "Fine mapping · Friday, December 18",
+ "seconds": 113.5,
+ "drive": "https://drive.google.com/open?id=11bi2P4K-YJtQpwm7sClLUg3XVnGKvhi5",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Fine mapping, for Friday, December 18."
+  },
+  {
+   "t": 6.09,
+   "s": "A",
+   "text": "Let's turn to fine mapping, and today we have one paper, on sex differences in genetic effects."
+  },
+  {
+   "t": 12.26,
+   "s": "B",
+   "text": "It's from the Zhou lab, published in Nature Communications. They ask how to find likely causal variants whose effects differ between males and females, using only summary statistics."
+  },
+  {
+   "t": 24.73,
+   "s": "A",
+   "text": "The method is called sdSuSiE, a Bayesian fine-mapping approach. Its input is sex-stratified GWAS summary statistics, and it models linkage disequilibrium. It also allows the genetic variance to differ between the sexes, which matters because assuming equal variances could distort the signal."
+  },
+  {
+   "t": 43.77,
+   "s": "B",
+   "text": "They applied it to 626 traits in the UK Biobank. Compared with other methods, it cut the number of putative causal variants by between 17 and 96 percent, so the credible sets are much tighter."
+  },
+  {
+   "t": 58.54,
+   "s": "A",
+   "text": "That's a wide range, and it probably depends a lot on the trait. Did they show the variants are biologically meaningful and not just fewer?"
+  },
+  {
+   "t": 66.57,
+   "s": "B",
+   "text": "There's some support. The SNPs it found were enriched in exons. About 7.5 percent also had sex-dimorphic effects on gene expression, and the clearest case was liver."
+  },
+  {
+   "t": 78.7,
+   "s": "A",
+   "text": "The liver result fits what we know about sex differences in metabolism. One caveat is that everything comes from the UK Biobank, which is mostly of European ancestry, so we'd want to see it replicated in other cohorts and ancestries."
+  },
+  {
+   "t": 93.57,
+   "s": "B",
+   "text": "Agreed. Still, sex-stratified summary statistics are becoming common, so the method should be easy to use on many existing datasets."
+  },
+  {
+   "t": 103.25,
+   "s": "A",
+   "text": "The takeaway is that modelling sex differences directly can sharpen fine mapping, and it may point to sex-specific regulation in tissues like liver."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Fine mapping",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/fine-mapping/papers.html",
+   "papers": [
+    {
+     "title": "Sex-dimorphic fine-mapping with summary statistics in genome-wide association studies",
+     "authors": "Lu Liu et al.",
+     "source": "Nature Communications",
+     "date": "2026",
+     "url": "https://doi.org/10.1038/s41467-026-79257-3",
+     "start": 12.3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "1c35fb95-d683-3768-95a4-087e393bff84",
+  "982e4853-34f1-3141-890b-bf24e4ee2cea"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-18",
+ "title": "Integrated risk prediction · Friday, December 18",
+ "seconds": 149.1,
+ "drive": "https://drive.google.com/open?id=1zlCYadhC3BqjbuT90qJrRhoH_sDsOmTm",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Friday, December 18."
+  },
+  {
+   "t": 7.1,
+   "s": "A",
+   "text": "Let's turn to integrated risk prediction, where two new papers ask what genetics gains when you pair it with something else."
+  },
+  {
+   "t": 14.28,
+   "s": "B",
+   "text": "The first is from the Lu lab, in Bioinformatics. They ask whether brain imaging can serve as individual context for genetic risk of ischaemic stroke. Their deep learning model, called IDPGeno, combines genome-wide variants with imaging-derived phenotypes of brain structure."
+  },
+  {
+   "t": 33.95,
+   "s": "A",
+   "text": "And it performed well. The area under the ROC curve was 0.837, compared with at most 0.807 for gene-only models and for the other multimodal baselines they tested."
+  },
+  {
+   "t": 47.4,
+   "s": "B",
+   "text": "What I like is that they looked inside the model. The gene-imaging dependencies it learned involved diffusion phenotypes and vascular genes such as COL4A2 and NOTCH3, which makes biological sense for small vessel disease."
+  },
+  {
+   "t": 64.16,
+   "s": "A",
+   "text": "I'd still want to see it tested in an independent cohort. The summary gives no sample size or ancestry details, and deep models can overfit. Brain imaging is also not something most people have on file."
+  },
+  {
+   "t": 76.69,
+   "s": "B",
+   "text": "The second paper uses a much cheaper extra input, family history. It's from the Mishra lab in EBioMedicine, and it asks whether a polygenic score adds anything to family history for predicting endometriosis, in about 3,400 women from the Australian GELLES study."
+  },
+  {
+   "t": 97.01,
+   "s": "A",
+   "text": "Family history was the slightly better single predictor, with an AUC of 0.66 against 0.64 for the polygenic score. But the two were only weakly correlated, and each was independently associated with disease."
+  },
+  {
+   "t": 112.18,
+   "s": "B",
+   "text": "Combining them raised the AUC to 0.69. The authors are careful here: they see that as a reason for further study, not as proof of clinical utility. It's one cohort, and a modest gain."
+  },
+  {
+   "t": 126.29,
+   "s": "A",
+   "text": "So both papers make the same point from different directions: genetic scores tell you more when you add individual context, whether that's a brain scan or a family tree."
+  },
+  {
+   "t": 136.67,
+   "s": "B",
+   "text": "The takeaway is that combining genetics with other data improved prediction in both studies, but both results need replication before anyone uses them in the clinic."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Modelling the Brain Structural Modulation on Genetic Predisposition Enables Personalised Ischaemic Stroke Risk Prediction",
+     "authors": "Yue Yang et al.",
+     "source": "Bioinformatics",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/bioinformatics/btag936",
+     "start": 14.3
+    },
+    {
+     "title": "Contrasting polygenic and familial contributions to endometriosis risk",
+     "authors": "Sally Mortlock et al.",
+     "source": "EBioMedicine",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.ebiom.2026.106609",
+     "start": 76.7
+    }
+   ]
+  }
+ ]
+}

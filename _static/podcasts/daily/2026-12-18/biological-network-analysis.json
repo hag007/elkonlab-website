@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2a9c9786-e074-3331-84e6-5db371eebf7b",
+  "c2723622-3641-3916-bbdd-79d27b8082e1"
+ ],
+ "topic": "Biological network analysis",
+ "slug": "biological-network-analysis",
+ "date": "2026-12-18",
+ "title": "Biological network analysis · Friday, December 18",
+ "seconds": 142.8,
+ "drive": "https://drive.google.com/open?id=183V9Lcl_cTZ4EoyNLNkJX0qRxJcLr11W",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Biological network analysis, for Friday, December 18."
+  },
+  {
+   "t": 7.67,
+   "s": "A",
+   "text": "Let's turn to biological network analysis, with two new preprints that both use interaction networks to sharpen what gene-level data can tell us."
+  },
+  {
+   "t": 16.92,
+   "s": "B",
+   "text": "The first is from the Frishman lab, posted on bioRxiv. It asks whether interaction topology helps estimate protein complex activity from gene expression, which standard gene-set scores ignore."
+  },
+  {
+   "t": 30.66,
+   "s": "A",
+   "text": "Their method, NetComplex, ranks genes within each sample, spreads that signal over a protein interaction network with a random walk with restart, and then combines the result into a single score per complex."
+  },
+  {
+   "t": 44.22,
+   "s": "B",
+   "text": "They tested it in ten CPTAC cohorts, where transcriptomes and proteomes are measured together. Its scores matched the proteomic sample structure better than those of eight other scoring methods."
+  },
+  {
+   "t": 56.62,
+   "s": "A",
+   "text": "It's reassuring that the advantage held whether they used STRING, BioGRID or HuRI as the network. One caveat from the authors themselves is that generic smoothing explained part of the gain, so not all of the benefit comes from complex-specific topology."
+  },
+  {
+   "t": 72.78,
+   "s": "B",
+   "text": "The second preprint, also on bioRxiv, comes from the Botia lab. GeneFacet addresses the fact that gene embeddings used for prioritization stay fixed whatever disease or tissue you care about."
+  },
+  {
+   "t": 86.51,
+   "s": "A",
+   "text": "They learn a graph of GO annotations plus tissue and cell-type expression for 16,922 genes. Then they adjust each gene's embedding toward a set of context nodes or seed genes, without retraining."
+  },
+  {
+   "t": 100.45,
+   "s": "B",
+   "text": "Adding context improved recovery of Genomics England disease panel genes. With five seeds, mean recall at one hundred went from 0.052 to 0.078, which is a real relative gain but still a modest absolute number."
+  },
+  {
+   "t": 119.8,
+   "s": "A",
+   "text": "And single-cell embeddings still did better on gene sets derived from variants and association studies, so context is not a universal win. Both papers are preprints and need independent replication."
+  },
+  {
+   "t": 132.74,
+   "s": "B",
+   "text": "The common thread is that networks are most useful when they are tuned to the question, whether that means complex structure or disease context."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Biological network analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/biological-network-analysis/papers.html",
+   "papers": [
+    {
+     "title": "NetComplex: estimating protein complex expression across transcriptomic and proteomic data",
+     "authors": "Zihao Chen et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.15.773794",
+     "start": 16.9
+    },
+    {
+     "title": "GeneFacet: Contextual gene representations in heterogeneous biological graphs",
+     "authors": "Jose Luis Mellina Andreu et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.15.774177",
+     "start": 72.8
+    }
+   ]
+  }
+ ]
+}

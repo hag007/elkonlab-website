@@ -1,0 +1,92 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "90fc5c2d-9377-3e0c-9aa6-352b92850d9e",
+  "f1fbeb20-6640-3077-8136-eac10bde7b79"
+ ],
+ "topic": "Polygenic risk prediction",
+ "slug": "polygenic-risk-prediction",
+ "date": "2026-12-18",
+ "title": "Polygenic risk prediction · Friday, December 18",
+ "seconds": 140.9,
+ "drive": "https://drive.google.com/open?id=1iDEKcRwvOnCGKHtyiExqbM4godjS_oJe",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Polygenic risk prediction, for Friday, December 18."
+  },
+  {
+   "t": 7.12,
+   "s": "A",
+   "text": "Let's turn to polygenic risk prediction, where we have two new medRxiv preprints, both from the sixteenth."
+  },
+  {
+   "t": 13.87,
+   "s": "B",
+   "text": "The first comes from the Polimanti lab. They ask whether the link between a metabolite polygenic score and a disease is specific to that metabolite, or whether it reflects pleiotropy shared across related metabolites."
+  },
+  {
+   "t": 28.43,
+   "s": "A",
+   "text": "They built fifty-eight scores from two hundred twenty-two metabolites and tested them against six hundred thirty-nine outcomes in UK Biobank, with about three hundred sixty-two thousand participants. That gave four thousand three hundred twenty-eight score-disease associations."
+  },
+  {
+   "t": 44.74,
+   "s": "B",
+   "text": "The interesting part is what happened when the authors modeled correlated scores jointly. The effect direction flipped for thirteen percent of associations, and only two percent got stronger. So looking at one metabolite score at a time can be misleading."
+  },
+  {
+   "t": 61.41,
+   "s": "A",
+   "text": "They replicated in All of Us, with about ninety-nine and a half thousand people, and replication depended a lot on the disease category. It was sixty percent for endocrine and metabolic outcomes but only five percent for digestive ones."
+  },
+  {
+   "t": 75.96,
+   "s": "B",
+   "text": "The second preprint, from the Medland lab, is much smaller and more clinical. It asks whether polygenic scores for type two diabetes and BMI relate to self-reported metabolic side effects in six hundred seventy-two ClozaGene participants taking clozapine for treatment-refractory schizophrenia."
+  },
+  {
+   "t": 97.09,
+   "s": "A",
+   "text": "The diabetes score was independently associated with clozapine-associated diabetes, with an odds ratio of one point six nine and a confidence interval from one point two to two point four two. The BMI score was not associated with weight gain, with an odds ratio of one point one two and an interval crossing one."
+  },
+  {
+   "t": 117.92,
+   "s": "B",
+   "text": "Caveats there are the modest sample size and the self-reported outcomes. Like the first paper, it shows that a score's relevance depends on the outcome it's tested against."
+  },
+  {
+   "t": 128.98,
+   "s": "A",
+   "text": "The takeaway is that polygenic scores are most informative when we account for correlated traits and for the specific clinical context, and when we check that results replicate."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Polygenic risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/polygenic-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Multivariate Genome-wide Modeling Reveals Widespread Pleiotropy Linking Circulating Metabolites to Human Diseases",
+     "authors": "L. M. Spindola et al.",
+     "source": "medRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.15.26370516",
+     "start": 13.9
+    },
+    {
+     "title": "Divergent effects of genetic risk for type 2 diabetes and BMI among individuals taking clozapine for treatment refractory schizophrenia",
+     "authors": "A. B. Mutema et al.",
+     "source": "medRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.14.26370485",
+     "start": 76.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "063c9331-b081-3a19-8549-05b2c26f742d",
+  "3d3d2c98-0bd0-3b33-b29d-1fcee3517853"
+ ],
+ "topic": "Rare variant analysis",
+ "slug": "rare-variant-analysis",
+ "date": "2026-12-18",
+ "title": "Rare variant analysis · Friday, December 18",
+ "seconds": 143.9,
+ "drive": "https://drive.google.com/open?id=125sWks8V6YqpfSEPU1hiMh0yDZR-7Qew",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Rare variant analysis, for Friday, December 18."
+  },
+  {
+   "t": 6.95,
+   "s": "A",
+   "text": "Let's turn to rare variant analysis, where we have two new preprints, and both bear on how we share and interpret biobank-scale results."
+  },
+  {
+   "t": 15.41,
+   "s": "B",
+   "text": "The first is from the Taliun lab, on bioRxiv. They ask a practical question: how low can the allele count go before shared rare-variant summary statistics reveal who took part in a study?"
+  },
+  {
+   "t": 28.92,
+   "s": "A",
+   "text": "To measure that, the authors built a machine-learning framework called GWAS-SAFE. It estimates membership-inference risk at different allele-count cutoffs, and they tested it on real and simulated genomes."
+  },
+  {
+   "t": 41.17,
+   "s": "B",
+   "text": "The key finding is that risk stayed high at a cutoff of five, which is the REGENIE default, even at biobank scale. Cutoffs of ten or more may be suitable, depending on study size."
+  },
+  {
+   "t": 53.92,
+   "s": "A",
+   "text": "That's directly relevant to anyone who posts summary statistics, since many people leave that default as it is. It's still a preprint, though, so the exact thresholds deserve independent checking."
+  },
+  {
+   "t": 65.02,
+   "s": "B",
+   "text": "The second is from GP2, on medRxiv. It tests whether a reported link between rare loss-of-function variants in ITSN1 and Parkinson's disease holds up across nine ancestries."
+  },
+  {
+   "t": 78.55,
+   "s": "A",
+   "text": "They pooled GP2, UK Biobank and All of Us, giving 64,076 cases and 354,293 controls, and ran single-variant, SKAT and SKAT-O tests."
+  },
+  {
+   "t": 92.75,
+   "s": "B",
+   "text": "The results are mixed. Loss-of-function enrichment in European-ancestry cases showed up again in UK Biobank, but not in GP2 or All of Us. Nominal gene-based signals in other ancestries didn't replicate across datasets."
+  },
+  {
+   "t": 109.4,
+   "s": "A",
+   "text": "And no variant was associated with age at onset. So the support for ITSN1 as a risk gene is uneven, which is a useful reminder that a single-cohort signal can depend on that cohort."
+  },
+  {
+   "t": 121.65,
+   "s": "B",
+   "text": "In a way, the two papers fit together. Replication like this depends on shared rare-variant results, and the first paper shows that sharing them safely needs stricter allele-count cutoffs."
+  },
+  {
+   "t": 134.06,
+   "s": "A",
+   "text": "The takeaway: test rare-variant findings in several cohorts before trusting them, and think twice before releasing very low allele counts."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Rare variant analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/rare-variant-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Investigating allele count cutoffs for safe sharing of sequencing-based GWAS summary statistics",
+     "authors": "Hongyu Xiao et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.15.774193",
+     "start": 15.4
+    },
+    {
+     "title": "Association of ITSN1 variants with Parkinson's disease risk and onset in large-scale biobank data",
+     "authors": "Sheila Nanaama Yeboah et al.",
+     "source": "medRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.15.26370165",
+     "start": 65.0
+    }
+   ]
+  }
+ ]
+}

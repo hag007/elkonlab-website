@@ -1,0 +1,157 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "099f00e6-f67d-3e54-87f8-f41ebb19f5c8",
+  "24ae5e45-50b4-357f-955e-ae89f4aabce1",
+  "513f14d8-c1a1-3565-8b46-d14a68218b30",
+  "a94379e4-c8d7-3e52-9e52-0fbb4ca70776",
+  "c333cc67-a8c4-391e-adbb-e4c1907ccd90",
+  "cedc7225-af8d-3839-94c9-45619f00d43c",
+  "e5aedf05-0f04-3cfe-8134-8d47d33a5fc3"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-18",
+ "title": "Bioinformatics tools & pipelines · Friday, December 18",
+ "seconds": 185.0,
+ "drive": "https://drive.google.com/open?id=1FSTEcQ9kkc4NEnGELBmo-i9NV-31xRrB",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Friday, December 18."
+  },
+  {
+   "t": 7.97,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines, where we have seven new papers."
+  },
+  {
+   "t": 13.25,
+   "s": "B",
+   "text": "First, Ensembl 2027 from the Martin lab in Nucleic Acids Research. It describes Ensembl's full move in 2026 to a new web platform that merges its formerly separate sites and is built to scale."
+  },
+  {
+   "t": 29.49,
+   "s": "A",
+   "text": "And it really is scaling. The new site grew from 2,919 to 8,185 genomes in a year, and they expect it to pass 33,000 as microbial genomes are migrated. One new feature is a sequence view for looking at structural variation in pairwise genome alignments."
+  },
+  {
+   "t": 49.75,
+   "s": "B",
+   "text": "One caution: the authors say work is still going on to match the old site's functions, so some familiar workflows may not be there yet."
+  },
+  {
+   "t": 59.03,
+   "s": "A",
+   "text": "Next, MetaLM from the Allali lab, a bioRxiv preprint. The question is whether a language model tuned on metagenomics can turn plain-language goals into pipelines that actually run."
+  },
+  {
+   "t": 71.14,
+   "s": "B",
+   "text": "They tuned an eight-billion-parameter model on 45,156 instruction records and wrapped it in an agent that plans, runs tools, checks outputs and fixes errors. The agent reproduced the main findings of three published studies."
+  },
+  {
+   "t": 88.34,
+   "s": "A",
+   "text": "But here is the catch. When given detailed instructions, both the untuned base model and a frontier model also reproduced the one study used for that comparison. So the value of the specialized tuning is still an open question."
+  },
+  {
+   "t": 102.35,
+   "s": "B",
+   "text": "Third, PanWSGA from the Wang lab in Advanced Science. Instead of building a pangenome from scratch, it compares one new bacterial genome against 1,801 precomputed species pangenomes and labels its genes as core, accessory or putatively unique."
+  },
+  {
+   "t": 122.17,
+   "s": "A",
+   "text": "In benchmarks against Roary, Panaroo and PPanGGOLiN, its core-genome calls were consistent, and it did better at recovering divergent homologous genes."
+  },
+  {
+   "t": 133.45,
+   "s": "B",
+   "text": "Briefly, the others. DRAM2, a preprint from the Wrighton lab, rebuilds microbial metabolic annotation to run up to nine times faster and infers 28 metabolic traits per genome."
+  },
+  {
+   "t": 146.94,
+   "s": "A",
+   "text": "Along the same metabolic lines, OptME from the Ma lab in Bioinformatics suggests gene engineering targets, though the abstract gives no accuracy figures."
+  },
+  {
+   "t": 157.27,
+   "s": "B",
+   "text": "Spacelab, a preprint from the Graybuck lab, is a browser-based viewer for galleries of spatial transcriptomics samples with over a million cells each. And BdelloBrowser, a preprint from the Zakrzewska-Czerwinska lab, brings together multi-omics data for a predatory bacterium."
+  },
+  {
+   "t": 176.71,
+   "s": "A",
+   "text": "The takeaway: tools are scaling up fast, but claims about what AI adds still need careful head-to-head comparisons."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "DRAM2: scalable software for annotation and interpretation of microbial metabolism across ecosystems",
+     "authors": "M. A. Borton et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.15.774208",
+     "start": 133.4
+    },
+    {
+     "title": "MetaLM: A Specialized Large Language Model and Agentic System for Generating and Executing Metagenomic Pipelines",
+     "authors": "G. Akotenou et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.15.774124",
+     "start": 59.0
+    },
+    {
+     "title": "Spacelab: Scalable cloud native data visualization to enable sharing of large spatial transcriptomics data collections",
+     "authors": "C. M. La France et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.10.772731",
+     "start": 157.3
+    },
+    {
+     "title": "BdelloBrowser: an integrated multi-omics browser for the predatory bacterium Bdellovibrio bacteriovorus",
+     "authors": "K. Milcarz and J. Zakrzewska-Czerwinska",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.15.774327",
+     "start": 157.3
+    },
+    {
+     "title": "Ensembl 2027",
+     "authors": "Emily L Clark et al.",
+     "source": "Nucleic Acids Research",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.1093/nar/gkag1194",
+     "start": 13.2
+    },
+    {
+     "title": "OptME: a mechanism- and AI-driven web server for predicting metabolic engineering targets",
+     "authors": "Jingyi Cai et al.",
+     "source": "Bioinformatics",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/bioinformatics/btag942",
+     "start": 146.9
+    },
+    {
+     "title": "PanWSGA: A Web-Based Platform for Rapid Reference-Guided Pangenome Contextualization of Bacterial Genomes",
+     "authors": "Ghulam Muhammad Sami Ullah Asif et al.",
+     "source": "Advanced Science",
+     "date": "2026",
+     "url": "https://doi.org/10.1002/advs.79327",
+     "start": 102.3
+    }
+   ]
+  }
+ ]
+}

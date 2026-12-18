@@ -1,0 +1,138 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "04815b43-2847-3ec8-8867-5cee4655f455",
+  "04fefeee-6660-3a53-a732-06c60c95c362",
+  "3d81eaff-0e24-340b-91af-5e3f9ff4401e",
+  "a8329e31-9c3c-3abc-9d0a-1dcaa1653322",
+  "a9fd8d94-6e74-3d6e-83c7-c496d3a27b19",
+  "dea6d0b4-77c7-3d01-a7b2-3fda204e8ed7"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-18",
+ "title": "Enhancers & 3D genome · Friday, December 18",
+ "seconds": 174.4,
+ "drive": "https://drive.google.com/open?id=1HitX6plw61bHjoNezcTD--dDp-2LMXDt",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Friday, December 18."
+  },
+  {
+   "t": 7.48,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome, where the question of which gene an enhancer actually talks to comes up again and again."
+  },
+  {
+   "t": 16.04,
+   "s": "B",
+   "text": "The cleanest test of that today is a bioRxiv preprint from the Cai lab. They ask whether TAD structure or promoter preference decides an enhancer's target. In the Drosophila Hox complex, the ftz gene sits inside the Scr locus between two boundaries, SF1 and SF2."
+  },
+  {
+   "t": 36.81,
+   "s": "A",
+   "text": "Deleting either boundary blended the early expression of the two genes. The distal Scr enhancers lose their TAD-assisted route, and the early enhancers near ftz reach both promoters."
+  },
+  {
+   "t": 49.68,
+   "s": "B",
+   "text": "Late enhancers stay specific, which fits a TAD that forms at the blastoderm stage and then decays. So the domain overrides specificity only during a developmental window. It's still one locus in one organism, though."
+  },
+  {
+   "t": 65.43,
+   "s": "A",
+   "text": "Next, a bioRxiv preprint from the Rajapakse lab uses new bulk and single-cell Pore-C data from mouse embryonic stem cells to pull structural backbones out of multi-way contacts."
+  },
+  {
+   "t": 77.94,
+   "s": "B",
+   "text": "Backbone contacts between chromosomes are enriched for CTCF and Pol II, and the ones within chromosomes match bulk Hi-C better than controls do. Every cell covers the bulk backbones, even though full multi-way contacts rarely recur."
+  },
+  {
+   "t": 95.57,
+   "s": "A",
+   "text": "So you get a shared scaffold with variable details in each cell, and the backbones can help fill in sparse single-cell data."
+  },
+  {
+   "t": 102.96,
+   "s": "B",
+   "text": "On similar data, the Luo lab introduces MCinTAD, a deep learning caller for nested TADs, in Interdisciplinary Sciences: Computational Life Sciences. They report better accuracy, but the abstract gives no figures."
+  },
+  {
+   "t": 120.27,
+   "s": "A",
+   "text": "A bioRxiv preprint from the Boemmel lab maps enhancers in the heart that change activity with age. ETS factors mark the ones that gain activity and AP-1 the ones that lose it, and one locus may drive an age-dependent switch in myosin genes."
+  },
+  {
+   "t": 136.77,
+   "s": "B",
+   "text": "Two preprints look at how enhancers get opened. The Ahmad lab finds that most early ecdysone-responsive elements in Drosophila cells already carry the receptor, GAF, Pol II and BAF before the hormone arrives. The Gonzalez lab finds HOX13 opens chromatin partly by recruiting SWI/SNF, but that doesn't fully explain its pioneer activity."
+  },
+  {
+   "t": 164.41,
+   "s": "A",
+   "text": "The takeaway is that whether an enhancer is primed, which domain it sits in, and when that domain exists all help decide which gene it switches on."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "The BAF chromatin remodeler pioneers steroid-induced enhancers in Drosophila",
+     "authors": "C. Danyko et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.15.774316",
+     "start": 136.8
+    },
+    {
+     "title": "Age-associated enhancer dynamics and their impact on cardiac gene regulation",
+     "authors": "T. Patel et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.10.772221",
+     "start": 120.3
+    },
+    {
+     "title": "A developmentally regulated TAD overrides intrinsic enhancer-promoter specificity in the Drosophila Hox complex",
+     "authors": "Z. Ma et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.15.771227",
+     "start": 16.0
+    },
+    {
+     "title": "Structural Backbones of Higher-Order Chromatin Architecture",
+     "authors": "Z. Huang et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.64898/2026.12.15.773462",
+     "start": 65.4
+    },
+    {
+     "title": "Multiple mechanisms underlie HOX13 control of chromatin accessibility to shape developmental transcriptional transitions",
+     "authors": "Marie Kmita et al.",
+     "source": "Research Square",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.21203/rs.3.rs-12033506/v1",
+     "start": 136.8
+    },
+    {
+     "title": "MCinTAD: Identifying Nested Topologically Associating Domains from Multi-Way Chromatin Interaction Data via Hypergraph Representation and Deep Learning",
+     "authors": "J Wang et al.",
+     "source": "Interdisciplinary Sciences: Computational Life Sciences",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.1007/s12539-026-00898-5",
+     "start": 103.0
+    }
+   ]
+  }
+ ]
+}

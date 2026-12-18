@@ -1,0 +1,111 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "43744f42-5e11-31dd-9d23-b719b607ab39",
+  "4c76e64a-18c0-3820-b164-b4e316fc30ba",
+  "8f7b78aa-e149-3c89-b77b-6a633e27a133"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-18",
+ "title": "Functional interpretation of GWAS · Friday, December 18",
+ "seconds": 167.9,
+ "drive": "https://drive.google.com/open?id=1nuSfncw6SYotslJfxk_kAUMHMOvMpSJm",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Friday, December 18."
+  },
+  {
+   "t": 7.8,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS, with three preprints that all try to get from risk loci to the genes and cells behind them."
+  },
+  {
+   "t": 16.88,
+   "s": "B",
+   "text": "The first, from the Li lab on Research Square, asks how well blood eQTL panels link GWAS loci to disease genes through colocalisation. They ran five thousand two hundred and eight coloc tests across twenty-seven blood eQTL datasets, one synovium dataset and four FinnGen outcomes."
+  },
+  {
+   "t": 39.07,
+   "s": "A",
+   "text": "They also recorded loci that couldn't be tested. At the cardiovascular loci, about seventy-three percent of locus and dataset pairs were untestable."
+  },
+  {
+   "t": 48.59,
+   "s": "B",
+   "text": "Calls of strong sharing also depended on the prior and on the dataset release. So the authors recommend reporting the number of testable pairs, results that hold up across priors, and a statistic for direction of effect."
+  },
+  {
+   "t": 63.17,
+   "s": "A",
+   "text": "The second paper, from the Damrauer lab on medRxiv, asks through which lung cell types and life stages inherited COPD risk acts, using a multi-population GWAS of about two hundred twenty-one thousand cases and one point nine five million controls."
+  },
+  {
+   "t": 79.84,
+   "s": "B",
+   "text": "Combined with single-cell lung atlases covering development, healthy adults and COPD, it reports one hundred eighty-four loci and one hundred seventy-nine candidate effector genes across epithelial, endothelial, mesenchymal and immune cells."
+  },
+  {
+   "t": 97.47,
+   "s": "A",
+   "text": "Many of those genes change expression during postnatal development, and thirty-one transcription-factor regulons were enriched for them. They still need validation, though."
+  },
+  {
+   "t": 107.59,
+   "s": "B",
+   "text": "The third, from the Yuan lab on Research Square, uses about two hundred thirty-six thousand microglial nuclei. It asks whether Alzheimer's pathology acts on a single microglial state, and where Alzheimer's heritability sits within microglia."
+  },
+  {
+   "t": 124.9,
+   "s": "A",
+   "text": "Heritability was enriched three point one to three point four fold in microglia-specific genes, and cell-state analyses need a correction for marker genes. Colocalisation with microglial eQTLs implicated nine risk genes, mostly in endocytosis, including BIN1, PICALM and CD2AP."
+  },
+  {
+   "t": 146.69,
+   "s": "B",
+   "text": "Unlike the first paper, that one uses eQTLs from the relevant cell type, which helps given how many loci the blood panels couldn't test."
+  },
+  {
+   "t": 156.71,
+   "s": "A",
+   "text": "The takeaway: the right cell context makes GWAS easier to interpret, but report which loci couldn't be tested and how robust each colocalisation is."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Resolution, reach and failure modes of blood eQTL panels as disease-gene localisation instruments: a four- outcome colocalisation benchmark",
+     "authors": "Jiaozhen Hao and Minghui Li",
+     "source": "Research Square",
+     "date": "2026-12-17",
+     "url": "https://doi.org/10.21203/rs.3.rs-11750989/v1",
+     "start": 16.9
+    },
+    {
+     "title": "A multi-population GWAS resolves the temporal, cellular, and trait-specific architecture of COPD risk",
+     "authors": "Andrew Pregnall et al.",
+     "source": "medRxiv",
+     "date": "2026-12-17",
+     "url": "https://doi.org/10.64898/2026.12.15.26370045",
+     "start": 63.2
+    },
+    {
+     "title": "A Population-Wide Shift Along the Disease-Associated Microglia Programme Accompanies Alzheimer's Disease Pathology",
+     "authors": "Yawei Li et al.",
+     "source": "Research Square",
+     "date": "2026-12-17",
+     "url": "https://doi.org/10.21203/rs.3.rs-11535428/v1",
+     "start": 107.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "61e26b23-36b8-3d54-845f-15cf94e7012e",
+  "7da3db78-a313-3243-9ef3-8f9c2453b7fe"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2026-12-18",
+ "title": "Methylation risk prediction · Friday, December 18",
+ "seconds": 142.9,
+ "drive": "https://drive.google.com/open?id=1VKZBTtqCW6gDoMDu7nmvIzAM5CvWW5nc",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Friday, December 18."
+  },
+  {
+   "t": 7.16,
+   "s": "A",
+   "text": "Let's turn to methylation risk prediction. Both of today's papers use epigenetic clocks as their readout, not disease endpoints."
+  },
+  {
+   "t": 15.15,
+   "s": "B",
+   "text": "The first is from the Bischoff-Ferrari lab, in GeroScience. It's a secondary analysis of the DO-HEALTH trial in adults aged seventy and over. It asks whether intrinsic capacity, the WHO composite of physical and mental function, tracks methylation clocks."
+  },
+  {
+   "t": 32.48,
+   "s": "A",
+   "text": "In the seven hundred seventy-seven participants with methylation data, higher baseline intrinsic capacity went with a younger GrimAge two. There was also borderline evidence that it went with a slower DunedinPACE over three years."
+  },
+  {
+   "t": 46.61,
+   "s": "B",
+   "text": "In the full trial of two thousand one hundred fifteen people, higher capacity was also linked to lower odds of pre-frailty. Because it's a two by two by two factorial trial, the authors could also test omega three supplementation, which raised intrinsic capacity modestly."
+  },
+  {
+   "t": 65.84,
+   "s": "A",
+   "text": "A few cautions. The clock analysis uses only about a third of the trial, and the DunedinPACE signal is borderline. Also, omega three moved intrinsic capacity, but the summary doesn't say it moved the clocks themselves."
+  },
+  {
+   "t": 79.76,
+   "s": "B",
+   "text": "The second paper is from the Boyle lab, in Brain, Behavior, and Immunity. It asks whether belonging to more social groups relates to epigenetic ageing, in four hundred ninety participants from the UK Understanding Society study."
+  },
+  {
+   "t": 95.04,
+   "s": "A",
+   "text": "More group memberships went with a slower DunedinPACE, and that held after adjusting for smoking in a subset of two hundred seventy-five people. There was no association with PhenoAge."
+  },
+  {
+   "t": 106.29,
+   "s": "B",
+   "text": "So once again the pace-of-ageing measure is the one that responds, which fits the borderline DunedinPACE signal in the trial. But this study is cross-sectional, so we can't tell which way the relationship runs, and it didn't look at disease outcomes."
+  },
+  {
+   "t": 122.3,
+   "s": "A",
+   "text": "That's the bigger point for this topic. Neither paper predicts disease directly. Both treat clocks as intermediate markers."
+  },
+  {
+   "t": 129.16,
+   "s": "B",
+   "text": "The takeaway is that DunedinPACE keeps picking up differences in function and social life, but tying these clocks to actual disease risk still needs longitudinal data with disease outcomes."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Intrinsic capacity tracks DNA methylation clocks of biological ageing and is modifiable by omega-3 supplementation: a geroscience-anchored secondary analysis of the DO-HEALTH 2×2×2 factorial randomised controlled trial",
+     "authors": "Maud Wieczorek et al.",
+     "source": "GeroScience",
+     "date": "2026-12-16",
+     "url": "https://doi.org/10.1007/s11357-026-02701-1",
+     "start": 15.2
+    },
+    {
+     "title": "Associations between multiple social group membership and epigenetic aging",
+     "authors": "Stephen Gallagher et al.",
+     "source": "Brain, Behavior, and Immunity",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.bbi.2026.107342",
+     "start": 79.8
+    }
+   ]
+  }
+ ]
+}
