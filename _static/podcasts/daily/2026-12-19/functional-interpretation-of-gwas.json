@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "aefa16ef-092c-3b77-b069-83f8d6352fc9",
+  "ba3d8506-0e88-3f91-b463-253f54fea326"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-19",
+ "title": "Functional interpretation of GWAS · Saturday, December 19",
+ "seconds": 150.2,
+ "drive": "https://drive.google.com/open?id=1bd-VKivq6cYeiwPJpSk9QNcmuN_4NHXc",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Saturday, December 19."
+  },
+  {
+   "t": 7.93,
+   "s": "A",
+   "text": "Let's turn to functional interpretation of GWAS, with two papers that try to get from association signals to genes and cellular contexts."
+  },
+  {
+   "t": 17.13,
+   "s": "B",
+   "text": "The first is a medRxiv preprint from the Cole lab. It asks whether variant-effect predictions from biological foundation models can help find drug targets that have genetic support."
+  },
+  {
+   "t": 29.98,
+   "s": "A",
+   "text": "The authors used predictions from a model called FlashRNA to weight gene-based tests and Mendelian randomization. They added a Monte Carlo step to account for uncertainty in the predictions, and ran this across nineteen UK Biobank traits."
+  },
+  {
+   "t": 45.59,
+   "s": "B",
+   "text": "They found seven hundred and eight tissue-specific gene-trait links that both unweighted tests and GTEx eQTL-weighted tests missed. They also got many more usable instruments than GTEx gives, and stronger enrichment for approved drug targets and for success in clinical trials."
+  },
+  {
+   "t": 64.78,
+   "s": "A",
+   "text": "The extra instruments matter, because eQTL-based Mendelian randomization is often limited by how few genes have usable instruments. Still, it's a preprint that uses one biobank, so it needs independent replication."
+  },
+  {
+   "t": 78.84,
+   "s": "B",
+   "text": "The second paper, from the Wu lab in Clinical and Applied Thrombosis and Hemostasis, asks whether Crohn's disease and atherosclerosis share genetic and cellular mechanisms."
+  },
+  {
+   "t": 91.42,
+   "s": "A",
+   "text": "The authors combined GWAS summary statistics with GTEx expression and splicing QTLs, plus spatial and single-cell transcriptomes. Their methods were genetic correlation, stratified LD score regression and MAGMA for cell-type enrichment, and colocalization."
+  },
+  {
+   "t": 109.15,
+   "s": "B",
+   "text": "B cells came out as a shared cellular context. Of fifty prioritized genes, CTSW, FNIP1 and PLAU had the strongest support. These are candidates from an integrative analysis, so they would need functional follow-up."
+  },
+  {
+   "t": 125.44,
+   "s": "A",
+   "text": "Both papers use GTEx, the first as a baseline to beat and the second as a core input. That shows how much interpretation still depends on the QTL resources we have."
+  },
+  {
+   "t": 136.54,
+   "s": "B",
+   "text": "The takeaway is that richer functional priors, whether predicted or measured, are narrowing down which genes and cell types GWAS signals point to, but those leads still need validation."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Biological foundation model variant-effect predictions add to genetic support for drug targets",
+     "authors": "N. Lorincz-Comi et al.",
+     "source": "medRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.17.26370801",
+     "start": 17.1
+    },
+    {
+     "title": "Integrating Genetic and Single-Cell Analyses Prioritizes Candidate Genes and Cell Types for Crohn's Disease and Atherosclerosis",
+     "authors": "Shiyao Hua et al.",
+     "source": "Clinical and Applied Thrombosis/Hemostasis",
+     "date": "2026",
+     "url": "https://doi.org/10.1177/10760296261517921",
+     "start": 78.8
+    }
+   ]
+  }
+ ]
+}
