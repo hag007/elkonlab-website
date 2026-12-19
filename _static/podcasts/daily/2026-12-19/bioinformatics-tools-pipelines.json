@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "5768fc3f-05dd-3ee4-98f2-d68616d18a8c"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-19",
+ "title": "Bioinformatics tools & pipelines · Saturday, December 19",
+ "seconds": 105.0,
+ "drive": "https://drive.google.com/open?id=1pWbsbbjKMw0YITB7QD14PFrx_7P4gq-t",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Saturday, December 19."
+  },
+  {
+   "t": 8.06,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines, where today we have one preprint, and it's about teaching rather than software."
+  },
+  {
+   "t": 15.81,
+   "s": "B",
+   "text": "It comes from the Guerra lab and is on bioRxiv. The question is how learners' skill gaps should shape reproducibility training in bioinformatics, and what that training actually achieves, which the authors note is rarely shown."
+  },
+  {
+   "t": 31.22,
+   "s": "A",
+   "text": "Their answer is a framework called CEREBRO. It breaks computational reproducibility into seventeen competencies that can each be assessed. They first used it in a course with modules on Git, containers and Nextflow."
+  },
+  {
+   "t": 44.05,
+   "s": "B",
+   "text": "The setup is neat. Thirty-nine participants rated their own skills at the start, and those baseline ratings decided the teaching plan, so the course was aimed at the gaps the participants reported."
+  },
+  {
+   "t": 56.97,
+   "s": "A",
+   "text": "And the result is that self-rated skill rose for every one of the seventeen competencies. For Git, containers and Nextflow the gain was about one point on a zero to four scale."
+  },
+  {
+   "t": 68.03,
+   "s": "B",
+   "text": "That's where I'd be careful. These are self-reports, not tested skill, and the design had no control group, so we can't separate real learning from growing confidence or the general effect of taking any course."
+  },
+  {
+   "t": 82.52,
+   "s": "A",
+   "text": "Agreed. Still, a shared list of competencies gives course organizers a common way to plan and compare training, and a later study could add objective tests or a comparison group."
+  },
+  {
+   "t": 94.26,
+   "s": "B",
+   "text": "So the takeaway is that CEREBRO is a useful structure for designing reproducibility training, but whether it improves actual skill hasn't been shown yet."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "CEREBRO: A competency-based framework for designing and evaluating reproducibility training in bioinformatics",
+     "authors": "Nilson Coimbra et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-17",
+     "url": "https://doi.org/10.64898/2026.12.16.774637",
+     "start": 15.8
+    }
+   ]
+  }
+ ]
+}
