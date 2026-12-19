@@ -1,0 +1,96 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "838359cf-968b-3c06-9a7b-94bee1977b38",
+  "c29dd101-99ee-324c-bccc-3d1846390f48"
+ ],
+ "topic": "Rare variant analysis",
+ "slug": "rare-variant-analysis",
+ "date": "2026-12-19",
+ "title": "Rare variant analysis · Saturday, December 19",
+ "seconds": 149.1,
+ "drive": "https://drive.google.com/open?id=1VILa8VmDaDB7eydOTwT2FOjVGyMDkGwV",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Rare variant analysis, for Saturday, December 19."
+  },
+  {
+   "t": 6.95,
+   "s": "A",
+   "text": "Let's turn to Rare variant analysis, with two papers on what rare variants add, and how that differs across ancestries."
+  },
+  {
+   "t": 14.68,
+   "s": "B",
+   "text": "The first is a medRxiv preprint from the Malawsky lab. It asks whether a child's burden of damaging rare exonic variants, weighted by gene constraint, predicts development and cognition at age six."
+  },
+  {
+   "t": 28.73,
+   "s": "A",
+   "text": "The data are 843 South African mother and child pairs from the Drakenstein cohort. Children with a higher burden scored lower on both a local assessment, the ELOM, and an international one, the WPPSI four, and burden explained about one percent of the variance."
+  },
+  {
+   "t": 47.08,
+   "s": "B",
+   "text": "That's small, but it held after adjusting for the mother's own burden and for environmental factors. The effect was also about the same size as in a British birth cohort, which suggests the signal carries over to an African population."
+  },
+  {
+   "t": 62.34,
+   "s": "A",
+   "text": "It's still a preprint, though, and 843 pairs is a modest sample, so I'd want to see it replicated in other African cohorts."
+  },
+  {
+   "t": 71.19,
+   "s": "B",
+   "text": "The second paper, in Genome Medicine, comes from the TOPMed Consortium's Anthropometry Working Group. It asks whether adding rare and ultra-rare variants to polygenic scores improves prediction of BMI and obesity."
+  },
+  {
+   "t": 86.75,
+   "s": "A",
+   "text": "The authors ran BMI association studies separately for each ancestry, using UK Biobank and TOPMed whole genomes from about 558,000 people. They then built common-variant scores, rare-variant scores and ultra-rare gene burden scores, and tested them in the BioMe biobank."
+  },
+  {
+   "t": 107.11,
+   "s": "B",
+   "text": "The rare-variant scores explained only zero point two to one percent of BMI variance. But compared with the common-variant scores, they added the most in African and Hispanic or Latino participants, and they made it easier to pick out people at risk of class three obesity."
+  },
+  {
+   "t": 125.74,
+   "s": "A",
+   "text": "That fits with the first paper. In both, rare-variant burden explains only a small share of variance, yet it gives a real signal in diverse, non-European samples."
+  },
+  {
+   "t": 136.22,
+   "s": "B",
+   "text": "So the takeaway is that rare variants explain little variance on their own, but they may matter most in ancestries and at trait extremes where common-variant tools have struggled."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Rare variant analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/rare-variant-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Consistent associations between rare exonic variant burden and child development and cognition in African and European populations",
+     "authors": "Michaela Anne O'Hare et al.",
+     "source": "medRxiv",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.64898/2026.12.15.26370563",
+     "start": 14.7
+    },
+    {
+     "title": "Rare variants contribute to polygenic prediction of obesity across diverse populations",
+     "authors": "Zhe Wang et al.",
+     "source": "Genome Medicine",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.1186/s13073-026-01835-3"
+    }
+   ]
+  }
+ ]
+}

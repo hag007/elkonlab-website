@@ -1,0 +1,92 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "3e16b789-4002-3cf1-9518-29675031de5a",
+  "8c4fdff8-4238-339d-983b-9851a850cebb"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-19",
+ "title": "Enhancers & 3D genome · Saturday, December 19",
+ "seconds": 149.5,
+ "drive": "https://drive.google.com/open?id=1tgpiCwg4r1WrqqSW_Z9pc7epp1yGIJH8",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Saturday, December 19."
+  },
+  {
+   "t": 7.52,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome, where two papers today look at how genome folding decides which enhancers reach which promoters."
+  },
+  {
+   "t": 16.72,
+   "s": "B",
+   "text": "The first is a Research Square preprint from the Henssen lab. They ask which regulatory elements get amplified along with the oncogenes CCND1, NSD3 or EGFR in breast and lung tumours. To get at that, they combine long-read whole-genome sequencing, which also reads out methylation, with Hi-C on twenty-two tumours."
+  },
+  {
+   "t": 40.09,
+   "s": "A",
+   "text": "The key observation is that the amplicons keep their internal three-dimensional folding. They also consistently retain enhancers within one megabase of the oncogene. Those enhancers are demethylated, accessible and in contact with the oncogene's promoter, and which ones are kept depends on the cancer type."
+  },
+  {
+   "t": 59.24,
+   "s": "B",
+   "text": "They also tested function. Using CRISPR interference on one of these CCND1 enhancers reduced proliferation, but only in hormone receptor-positive breast cancer cells. So the amplified enhancer seems to matter in a context-specific way."
+  },
+  {
+   "t": 76.95,
+   "s": "A",
+   "text": "The caveats are twenty-two tumours, a single enhancer validated, and preprint status, so this needs larger cohorts before it can be generalized."
+  },
+  {
+   "t": 86.54,
+   "s": "B",
+   "text": "The second paper comes from the Georgiev lab in Genetics and goes back to a classic system, the Drosophila Bithorax complex. Using deletions, the authors ask what the Fab-6, Fab-7 and Fab-8 boundaries actually do for Abd-B regulation."
+  },
+  {
+   "t": 104.34,
+   "s": "A",
+   "text": "Beyond insulating neighbouring iab domains, they find that Fab-8 contains a bypass module. This module keeps the iab-7 enhancers in long-range contact with the Abd-B promoter. Removing all three boundaries produces mixed segment identities."
+  },
+  {
+   "t": 120.14,
+   "s": "B",
+   "text": "So boundaries do two jobs at once: they separate domains and they organise enhancer-promoter contacts. That fits nicely with the first paper, where amplicons keep their folding, which suggests the architecture comes along with the enhancers."
+  },
+  {
+   "t": 136.36,
+   "s": "A",
+   "text": "The takeaway is that in both fly development and human cancer amplicons, 3D structure doesn't just sit in the background but actively determines which enhancers can drive their target genes."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "Recurrent cancer-type-specific local enhancers shape high-level oncogene amplification architecture",
+     "authors": "Frank Dubois et al.",
+     "source": "Research Square",
+     "date": "2026-12-17",
+     "url": "https://doi.org/10.21203/rs.3.rs-11767596/v1",
+     "start": 16.7
+    },
+    {
+     "title": "Boundaries are critical for the ability of enhancers in the iab domains to efficiently activate the Abd-B promoter in the Drosophila Bithorax complex",
+     "authors": "O Kyrchanova et al.",
+     "source": "Genetics",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/genetics/iyag368",
+     "start": 86.5
+    }
+   ]
+  }
+ ]
+}
