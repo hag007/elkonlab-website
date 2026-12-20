@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "b00dc490-8751-3327-a04b-a803e70bb799"
+ ],
+ "topic": "Chronic Kidney Disease",
+ "slug": "chronic-kidney-disease",
+ "date": "2026-12-20",
+ "title": "Chronic Kidney Disease · Sunday, December 20",
+ "seconds": 112.5,
+ "drive": "https://drive.google.com/open?id=1vGgwovry3yFecam2Jj5bteRwzwF92p_g",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Chronic Kidney Disease, for Sunday, December 20."
+  },
+  {
+   "t": 6.67,
+   "s": "A",
+   "text": "Let's turn to Chronic Kidney Disease. Today there's just one new item, and it's an editorial, not a research paper."
+  },
+  {
+   "t": 13.63,
+   "s": "B",
+   "text": "It comes from the Wongboonsin lab and appeared in the American Journal of Kidney Diseases. It covers the genetic architecture of membranoproliferative glomerulonephritis, focusing on what cohorts of East Asian ancestry add to our understanding of the disease."
+  },
+  {
+   "t": 31.92,
+   "s": "A",
+   "text": "For listeners outside nephrology, membranoproliferative glomerulonephritis is a glomerular disease, so it fits the part of this topic about familial and monogenic nephropathies. The central question is how much we miss when most genetic studies of a disease draw on a narrow set of ancestries."
+  },
+  {
+   "t": 51.11,
+   "s": "B",
+   "text": "We need to be careful here. No abstract is available, so we can't check the specific arguments, any genes the authors highlight, or any numbers they cite. Everything beyond the framing would be guesswork."
+  },
+  {
+   "t": 64.48,
+   "s": "A",
+   "text": "Agreed. It's also an editorial, so it's commentary and not new data. Most likely it responds to a primary study in the same issue, and that study is where the evidence would be."
+  },
+  {
+   "t": 75.21,
+   "s": "B",
+   "text": "That suggests something practical. Anyone working on glomerular disease genetics should find the accompanying research article and read the editorial alongside it, especially for questions about ancestry-specific variants and replication."
+  },
+  {
+   "t": 91.54,
+   "s": "A",
+   "text": "And the broader point stands for our own work. Diverse ancestry cohorts can sharpen both discovery and fine-mapping."
+  },
+  {
+   "t": 98.57,
+   "s": "B",
+   "text": "The takeaway: it's a short editorial calling attention to East Asian genetic data in membranoproliferative glomerulonephritis, and the evidence is in the primary paper it discusses."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Chronic Kidney Disease",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/chronic-kidney-disease/papers.html",
+   "papers": [
+    {
+     "title": "Diversifying and Demystifying the Genetic Architecture of Membranoproliferative Glomerulonephritis: Insights From East Asian Ancestry",
+     "authors": "Apinya Jusakul et al.",
+     "source": "American journal of kidney diseases : the official journal of the National Kidney Foundation",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.1053/j.ajkd.2026.11.002",
+     "start": 13.6
+    }
+   ]
+  }
+ ]
+}

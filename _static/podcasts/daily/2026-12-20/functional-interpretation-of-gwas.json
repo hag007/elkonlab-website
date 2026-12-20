@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "1484e3f4-a5e0-370f-a250-c82f05df552d"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-20",
+ "title": "Functional interpretation of GWAS · Sunday, December 20",
+ "seconds": 123.3,
+ "drive": "https://drive.google.com/open?id=10cwmnLSpROjvfT2XRrGf-6ElSnF-t5fl",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Sunday, December 20."
+  },
+  {
+   "t": 7.67,
+   "s": "A",
+   "text": "Let's turn to functional interpretation of GWAS."
+  },
+  {
+   "t": 10.96,
+   "s": "B",
+   "text": "There's one paper today, from the Amariuta lab, published in Nature Genetics. It asks how we can build good genetic models of gene expression for populations or cell types that don't have large eQTL datasets."
+  },
+  {
+   "t": 26.23,
+   "s": "A",
+   "text": "That gap matters, because most expression prediction models are trained mostly on European ancestry samples. So transcriptome-wide association studies in other ancestries lose power, or miss genes entirely."
+  },
+  {
+   "t": 39.65,
+   "s": "B",
+   "text": "The method is called MAGEPRO. It takes eQTL summary statistics from several ancestries and combines them in a regularized linear model. That way a small target cohort can borrow strength from larger external datasets."
+  },
+  {
+   "t": 55.26,
+   "s": "A",
+   "text": "And it predicted expression better than existing tools, both in simulations and in eight eQTL cohorts from three ancestries. That real-data check is more convincing than simulations alone."
+  },
+  {
+   "t": 67.96,
+   "s": "B",
+   "text": "Then they used it for TWAS across sixty-six GWAS covering twenty-two phenotypes in three ancestries. They report two thousand three hundred thirty-one new gene-trait associations, and many of them replicated across ancestries."
+  },
+  {
+   "t": 84.01,
+   "s": "A",
+   "text": "Cross-ancestry replication is reassuring. Still, a TWAS association isn't proof of causality, because linkage and co-regulated neighboring genes can confound it. So these genes are candidates for fine-mapping and experiments."
+  },
+  {
+   "t": 98.35,
+   "s": "B",
+   "text": "Agreed. The summary also says the method applies to underrepresented cell types, which could help with the cell-type-specific mechanisms this field cares about."
+  },
+  {
+   "t": 109.24,
+   "s": "A",
+   "text": "Takeaway: pooling eQTL information across ancestries makes gene-level interpretation of GWAS more powerful and more equitable, but the new associations still need functional follow-up."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Powerful mapping of cis-genetic effects on gene expression across diverse populations identifies disease-critical genes",
+     "authors": "Kai Akamatsu et al.",
+     "source": "Nature Genetics",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.1038/s41588-026-02864-9",
+     "start": 11.0
+    }
+   ]
+  }
+ ]
+}

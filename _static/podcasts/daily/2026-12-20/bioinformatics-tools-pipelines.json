@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "02e22a08-bed7-3374-97ff-a38386b06316",
+  "ca0de2b7-2bd8-335e-9849-a592b1cb15c0"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-20",
+ "title": "Bioinformatics tools & pipelines · Sunday, December 20",
+ "seconds": 149.1,
+ "drive": "https://drive.google.com/open?id=14KVK2tFRJN2Rs8m1Em6Ap1xahFdXGDzA",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Sunday, December 20."
+  },
+  {
+   "t": 7.78,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines, where both new papers are about making analyses easier to run and easier to check."
+  },
+  {
+   "t": 16.41,
+   "s": "B",
+   "text": "The first is a bioRxiv preprint from the MMRF Immune Atlas Network, called CoMMpass Explorer. It's an interactive tool built on the MMRF CoMMpass multiple myeloma study, which covers eleven hundred forty-three patients."
+  },
+  {
+   "t": 34.42,
+   "s": "A",
+   "text": "So the question is how to let researchers compare patient groups they define themselves without writing their own pipelines. What can you actually compare?"
+  },
+  {
+   "t": 43.18,
+   "s": "B",
+   "text": "Clinical data, genomic data, bulk RNA, and new single-cell data. Survival analysis, mutation comparisons, pathway enrichment and cell-type analyses are all built in. As a check, the authors reproduced earlier CoMMpass findings, such as WEE1 overexpression being prognostic."
+  },
+  {
+   "t": 64.88,
+   "s": "A",
+   "text": "They also found genes and pathways that are overexpressed in patients at high risk under Consensus Genomic Staging. Keep in mind that this is a preprint, and those new associations come from a single cohort, so they would need replication elsewhere."
+  },
+  {
+   "t": 80.38,
+   "s": "B",
+   "text": "The second preprint, also on bioRxiv, is from the Silva lab. It benchmarks widely used functional annotation pipelines, including Prokka, Bakta, EggNOG-mapper, PGAP, KofamScan, InterProScan and Pannzer2."
+  },
+  {
+   "t": 96.86,
+   "s": "A",
+   "text": "The reference is the curated RefSeq annotation for four genomes: E. coli, B. subtilis, yeast and Drosophila. That covers both prokaryotes and eukaryotes, although four genomes is still a small sample of the tree of life."
+  },
+  {
+   "t": 111.24,
+   "s": "B",
+   "text": "PGAP agreed best with the reference on structural annotation in prokaryotes, but no tool won on every criterion. The authors give practical advice on choosing a pipeline, and they release a reproducible workflow for running the annotators and summarizing their output."
+  },
+  {
+   "t": 129.47,
+   "s": "A",
+   "text": "That ties in nicely with the first paper. Both validate against known answers, whether that's previously published findings or curated references, before anyone relies on the tool."
+  },
+  {
+   "t": 140.7,
+   "s": "B",
+   "text": "The takeaway is that a tool is only as trustworthy as its benchmark, so check how it was validated before you pick it."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "CoMMpass Explorer enables multiple myeloma patient cohort comparison using integrated clinical, genomic, and gene expression resources",
+     "authors": "Wanxing Zhang et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.64898/2026.12.17.774253",
+     "start": 16.4
+    },
+    {
+     "title": "Reference genome based benchmark of functional annotation tools for prokaryotes and eukaryotes",
+     "authors": "Bruno Henrique Dias de Oliva et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.64898/2026.12.11.772635",
+     "start": 80.4
+    }
+   ]
+  }
+ ]
+}

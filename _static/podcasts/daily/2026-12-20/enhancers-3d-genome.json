@@ -1,0 +1,116 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "704d81de-59d0-3280-8dd7-f9eead0ccf87",
+  "7121a712-91eb-3ff0-98ac-05cf96fd7d5b",
+  "c64a96eb-79e3-3af4-8090-b25b17c1927a"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-20",
+ "title": "Enhancers & 3D genome · Sunday, December 20",
+ "seconds": 178.5,
+ "drive": "https://drive.google.com/open?id=1LWcgMEWFm9FGrfYAiwtxdlw1YNuf0XRQ",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Sunday, December 20."
+  },
+  {
+   "t": 7.31,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome, and today we have three papers that work at very different scales."
+  },
+  {
+   "t": 14.29,
+   "s": "B",
+   "text": "The biggest is EnhancerAtlas 3.0 from the Gao lab, in Nucleic Acids Research. It's an update of a database that calls enhancers by combining evidence from many assays, and then predicts which genes they target."
+  },
+  {
+   "t": 29.51,
+   "s": "A",
+   "text": "The scale is large. They merged 45,664 datasets from 23 technologies, 26 species and 1,627 tissues or cell types, using a weighted Dice-based scheme, and got about 40 million consensus enhancers."
+  },
+  {
+   "t": 47.36,
+   "s": "B",
+   "text": "For target genes, the authors benchmarked 17 machine learning models. They picked LightGBM for human and mouse and a random forest for fly, and predicted about 30 million enhancer-gene links across 602 tissues or cell types."
+  },
+  {
+   "t": 64.62,
+   "s": "A",
+   "text": "It's a useful resource, but keep in mind that those links are predictions. How well they hold up depends on how good the training labels and the benchmarks are."
+  },
+  {
+   "t": 73.72,
+   "s": "B",
+   "text": "The Xia lab takes a similar atlas approach in a single species, cattle, in Molecular Biology and Evolution. They used 208 ATAC-seq profiles, 112 histone mark datasets and 8 promoter capture Hi-C datasets."
+  },
+  {
+   "t": 91.12,
+   "s": "A",
+   "text": "That gave about 499 thousand cis-regulatory elements, covering roughly 10 percent of the autosomal genome. When the authors added global cattle population genomics, they found that variants differentiated between populations are enriched in regulatory regions."
+  },
+  {
+   "t": 109.0,
+   "s": "B",
+   "text": "They also point to specific candidates: an ANTXR2 enhancer haplotype linked to anthrax resistance, and an HMGA2 promoter variant linked to small body size. These are prioritized candidates, so functional tests are still needed."
+  },
+  {
+   "t": 126.08,
+   "s": "A",
+   "text": "The Brinster lab's paper in Science Advances does include that kind of test. Within the same mouse, they compared expression and chromatin accessibility in somatic cells from fertile and infertile testes, and built gene regulatory networks from that."
+  },
+  {
+   "t": 141.08,
+   "s": "B",
+   "text": "Sertoli and peritubular myoid cells changed the most, and the networks predicted that Sox9 drives Dhh. When the authors deleted a predicted intronic Dhh enhancer, Dhh expression went down, which confirms one inferred enhancer-gene link."
+  },
+  {
+   "t": 159.8,
+   "s": "A",
+   "text": "One validated link is a small number next to 30 million predicted ones, but that's how these predictions get confirmed."
+  },
+  {
+   "t": 167.32,
+   "s": "B",
+   "text": "So the takeaway: enhancer atlases keep getting bigger, and experiments like that enhancer deletion are what turn their predicted links into confirmed ones."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "A multi-tissue regulatory atlas reveals population-differentiated noncoding variation in cattle",
+     "authors": "Fuwen Wang et al.",
+     "source": "Molecular biology and evolution",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/molbev/msag315",
+     "start": 73.7
+    },
+    {
+     "title": "Testis somatic cell gene regulatory networks underlie feedback responses to the depletion of male germ cells",
+     "authors": "EC Whelan et al.",
+     "source": "Science advances",
+     "date": "2026",
+     "url": "https://doi.org/10.1126/sciadv.aed7154",
+     "start": 126.1
+    },
+    {
+     "title": "EnhancerAtlas 3.0: an expanded resource for enhancer annotation and target gene prediction across 1627 tissue/cell types in 26 species",
+     "authors": "Yumei Xian et al.",
+     "source": "Nucleic acids research",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/nar/gkag1277",
+     "start": 14.3
+    }
+   ]
+  }
+ ]
+}

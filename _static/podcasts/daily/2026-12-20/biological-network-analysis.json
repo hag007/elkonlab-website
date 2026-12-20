@@ -1,0 +1,92 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "4eb03161-e32c-301a-92eb-c4d563a3e99b",
+  "d7f83433-f0de-34bf-ac06-48dd9aff1d54"
+ ],
+ "topic": "Biological network analysis",
+ "slug": "biological-network-analysis",
+ "date": "2026-12-20",
+ "title": "Biological network analysis · Sunday, December 20",
+ "seconds": 150.9,
+ "drive": "https://drive.google.com/open?id=17tOS_lEScL-pXOxNiAiFIarEFE2HMW0P",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Biological network analysis, for Sunday, December 20."
+  },
+  {
+   "t": 7.5,
+   "s": "A",
+   "text": "Let's turn to Biological network analysis, with two bioRxiv preprints that both look for finer structure inside the protein interactome."
+  },
+  {
+   "t": 17.07,
+   "s": "B",
+   "text": "The first is from the Menichetti lab. Disease modules are usually defined as the largest connected component of disease proteins in the interactome, which treats each module as a single block. The question is whether useful functional substructure is hidden inside."
+  },
+  {
+   "t": 34.74,
+   "s": "A",
+   "text": "The authors took modules for asthma, pulmonary arterial hypertension, COPD and coronary artery disease. They split each one into overlapping clusters with the Mapper algorithm and summarized the clusters with persistent homology. Between 11 and 25 percent of the resulting units were enriched for coherent pathways, compared with under 7 percent in controls."
+  },
+  {
+   "t": 58.0,
+   "s": "B",
+   "text": "The topological scores also tracked how many drug targets a unit contained, so this could help prioritize parts of a module rather than the whole thing. Still, it covers four diseases and it's a preprint. I'd want to know how stable the clusters are when Mapper's settings change."
+  },
+  {
+   "t": 75.69,
+   "s": "A",
+   "text": "The second preprint, from the Uzun lab, asks whether a patient's recurrent glioblastoma protein interaction network can be predicted from the RNA-seq of the primary tumour."
+  },
+  {
+   "t": 86.97,
+   "s": "B",
+   "text": "The authors trained a variational graph autoencoder on 75 paired IDH-wildtype glioblastomas from the GLASS and TCGA cohorts. It reconstructed the recurrence networks with an area under the ROC curve of 0.957 for edges. It also recovered newly central hub genes well above chance and beat a Personalized PageRank baseline."
+  },
+  {
+   "t": 114.03,
+   "s": "A",
+   "text": "It pointed to FN1 as a hub that emerges at recurrence. The caveat is scale: 75 pairs is a modest training set, and the summary doesn't mention an independent validation cohort, so that performance needs to hold up elsewhere."
+  },
+  {
+   "t": 129.12,
+   "s": "B",
+   "text": "The two papers fit together nicely. Both move away from one fixed network, toward structure resolved within a disease module or within a single patient."
+  },
+  {
+   "t": 139.81,
+   "s": "A",
+   "text": "The takeaway: interactome analysis is getting more fine-grained, but both studies are early preprints that need replication before they guide target choices."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Biological network analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/biological-network-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Topological Data Analysis Reveals Functional Substructure in Disease Modules of the Human Interactome",
+     "authors": "Joseph Loscalzo et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.64898/2026.12.17.774879",
+     "start": 17.1
+    },
+    {
+     "title": "Patient-specific prediction of glioblastoma recurrence networks with a variational graph autoencoder",
+     "authors": "Michael Sun et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.64898/2026.12.11.773291",
+     "start": 75.7
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "80b54b22-49f8-31ac-a46a-6a5fd7d0da66"
+ ],
+ "topic": "Resources: Biobanks",
+ "slug": "resources-biobanks",
+ "date": "2026-12-20",
+ "title": "Resources: Biobanks · Sunday, December 20",
+ "seconds": 108.5,
+ "drive": "https://drive.google.com/open?id=1Uc8UZ4YqX11XY3ttUJUVUV_TwYSy6CYW",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: Biobanks, for Sunday, December 20."
+  },
+  {
+   "t": 6.8,
+   "s": "A",
+   "text": "Let's turn to Resources: Biobanks. One new preprint today, from the Castelli lab on bioRxiv, and it's about the MHC region."
+  },
+  {
+   "t": 15.34,
+   "s": "B",
+   "text": "The MHC is one of the hardest parts of the genome to work with. It's extremely polymorphic, so reads often align badly to the reference. What was the question?"
+  },
+  {
+   "t": 26.12,
+   "s": "A",
+   "text": "The authors wanted a public reference resource for the MHC. It links phased SNPs and indels to high-resolution HLA allele calls and to extended haplotypes. Right now those usually live in separate datasets."
+  },
+  {
+   "t": 39.38,
+   "s": "B",
+   "text": "And the data?"
+  },
+  {
+   "t": 40.82,
+   "s": "A",
+   "text": "They reanalyzed whole-genome sequencing from five thousand three hundred fifty-two people. That covers the 1000 Genomes Project, the Human Genome Diversity Project, and the Brazilian SABE cohort. Their pipeline is designed to reduce alignment bias, and the variants are on GRCh38."
+  },
+  {
+   "t": 59.39,
+   "s": "B",
+   "text": "Adding SABE is a good choice, because admixed Brazilian samples are underrepresented in most reference panels. How accurate were the HLA calls?"
+  },
+  {
+   "t": 69.57,
+   "s": "A",
+   "text": "They called alleles for sixteen genes at up to four-field resolution. The calls agreed with independent typing and with long-read data. The summary doesn't give exact concordance numbers, though."
+  },
+  {
+   "t": 81.14,
+   "s": "B",
+   "text": "So we should check the full accuracy figures per gene once we read the paper. It's also still a preprint. Still, it could help with HLA imputation and disease association studies across diverse populations."
+  },
+  {
+   "t": 95.62,
+   "s": "A",
+   "text": "The takeaway: an open, ancestry-diverse MHC panel built from sequencing could make HLA imputation more reliable, but we'll need the detailed validation numbers first."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: Biobanks",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-biobanks/papers.html",
+   "papers": [
+    {
+     "title": "A catalog of genetic variation in the MHC region obtained by whole-genome sequencing of public datasets",
+     "authors": "H. S. Andrade et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.64898/2026.12.17.773841",
+     "start": 6.8
+    }
+   ]
+  }
+ ]
+}

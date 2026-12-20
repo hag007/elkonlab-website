@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "7121a712-91eb-3ff0-98ac-05cf96fd7d5b",
+  "b93f0f75-0e5a-378d-aaaf-77ec371f07d9"
+ ],
+ "topic": "Resources: Atlases",
+ "slug": "resources-atlases",
+ "date": "2026-12-20",
+ "title": "Resources: Atlases · Sunday, December 20",
+ "seconds": 153.6,
+ "drive": "https://drive.google.com/open?id=1jUzz-sKjMXOE5ZnqCYMmwbVS_omiYHXk",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: Atlases, for Sunday, December 20."
+  },
+  {
+   "t": 6.8,
+   "s": "A",
+   "text": "Let's turn to Resources: Atlases. Both papers today are about livestock, but they matter for anyone who interprets noncoding variation."
+  },
+  {
+   "t": 15.68,
+   "s": "B",
+   "text": "The first comes from the Xia lab, in Molecular Biology and Evolution. They built an ENCODE-style regulatory atlas for cattle from 208 ATAC-seq profiles, 112 histone-mark datasets and 8 promoter-capture Hi-C datasets."
+  },
+  {
+   "t": 33.21,
+   "s": "A",
+   "text": "From that they map about 499 thousand cis-regulatory elements, covering roughly 10 percent of the autosomal genome. Then they bring in population genomics from cattle around the world."
+  },
+  {
+   "t": 45.82,
+   "s": "B",
+   "text": "The main finding is that variants that differ between populations are enriched in these regulatory regions. So a lot of the selection signal between breeds seems to be noncoding."
+  },
+  {
+   "t": 58.25,
+   "s": "A",
+   "text": "They also use the atlas to prioritize candidate variants. One example is an enhancer haplotype at ANTXR2 linked to anthrax resistance. Another is a promoter variant at HMGA2 linked to small body size."
+  },
+  {
+   "t": 72.57,
+   "s": "B",
+   "text": "Those are candidates, not confirmed causal variants, so functional validation is the next step. Still, it's a useful template for annotating a genome in a species with no human-scale ENCODE."
+  },
+  {
+   "t": 85.85,
+   "s": "A",
+   "text": "The second paper is PigBiobank 2.0 from the Zhang lab, in Nucleic Acids Research. It's an update within the FarmGTEx resource that brings together genotype-phenotype associations for 617 pig traits in about 172 thousand animals."
+  },
+  {
+   "t": 103.88,
+   "s": "B",
+   "text": "It adds molecular QTLs across 66 pig tissues, plus associations for more than 290 human traits for comparison across species. The rebuilt database handles fast queries over 13.3 billion records, including PheWAS."
+  },
+  {
+   "t": 121.66,
+   "s": "A",
+   "text": "It also adds bulk downloads and an AI assistant. The stated aim is to help interpret genetic findings in pigs and carry them over to human traits."
+  },
+  {
+   "t": 131.34,
+   "s": "B",
+   "text": "The two connect nicely. The cattle atlas tells you where regulatory elements are, and the pig resource links variants to molecular and organism-level traits."
+  },
+  {
+   "t": 142.12,
+   "s": "A",
+   "text": "The takeaway is that farm-animal genomics now has its own regulatory maps and QTL resources, and they're becoming useful for interpreting human genetics too."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: Atlases",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-atlases/papers.html",
+   "papers": [
+    {
+     "title": "A multi-tissue regulatory atlas reveals population-differentiated noncoding variation in cattle",
+     "authors": "Fuwen Wang et al.",
+     "source": "Molecular biology and evolution",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/molbev/msag315",
+     "start": 15.7
+    },
+    {
+     "title": "PigBiobank 2.0: an expanded multi-omics genetic regulatory knowledgebase for pig complex traits",
+     "authors": "Haonan Zeng et al.",
+     "source": "Nucleic Acids Research",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.1093/nar/gkag1196",
+     "start": 85.8
+    }
+   ]
+  }
+ ]
+}

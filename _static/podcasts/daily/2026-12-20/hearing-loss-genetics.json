@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "497c41f9-9500-3d53-a929-9ad9bab73c89",
+  "c8a17e38-6736-3582-9576-206a5341c9c8"
+ ],
+ "topic": "Hearing loss genetics",
+ "slug": "hearing-loss-genetics",
+ "date": "2026-12-20",
+ "title": "Hearing loss genetics · Sunday, December 20",
+ "seconds": 135.8,
+ "drive": "https://drive.google.com/open?id=19Yh1EnWhCVZmxd-MPjeiB5_uYA6Mf21K",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Hearing loss genetics, for Sunday, December 20."
+  },
+  {
+   "t": 6.71,
+   "s": "A",
+   "text": "Let's turn to Hearing loss genetics, where both new papers are about how genetic testing for hearing loss should be done in the clinic."
+  },
+  {
+   "t": 14.53,
+   "s": "B",
+   "text": "The first is a systematic review from the Zakariyah lab in Medicine, Baltimore, on variants in MT-RNR1, a mitochondrial gene, in people with hearing loss."
+  },
+  {
+   "t": 27.21,
+   "s": "A",
+   "text": "They kept fifteen studies up to February 2024, about one hundred sixty-six thousand participants, mostly from China, and summarized them without a meta-analysis."
+  },
+  {
+   "t": 38.39,
+   "s": "B",
+   "text": "The most common variant was m dot one five five five A to G. Study after study tied it to hearing loss caused by aminoglycoside antibiotics and to nonsyndromic hearing loss."
+  },
+  {
+   "t": 51.08,
+   "s": "A",
+   "text": "That drug link matters, because knowing the variant lets you avoid the exposure. The authors argue for targeted MT-RNR1 screening alongside broader genomic testing."
+  },
+  {
+   "t": 61.88,
+   "s": "B",
+   "text": "The caveats: most participants were Chinese, so frequencies may not hold elsewhere. Without a meta-analysis there is no pooled estimate, and the search ended in early 2024."
+  },
+  {
+   "t": 74.96,
+   "s": "A",
+   "text": "The second paper, from the Araújo lab in PLoS One, asks which nonsyndromic hearing loss genes have the strongest combined evidence for a diagnostic panel."
+  },
+  {
+   "t": 85.87,
+   "s": "B",
+   "text": "After a scoping review, they checked each gene in international databases for gene-disease validity, known disease-causing variants, and how often it is tested. That left ninety-four nuclear genes, and from those they propose a sixty-five gene panel."
+  },
+  {
+   "t": 103.16,
+   "s": "A",
+   "text": "The authors note the main limitation themselves: nobody has yet tested the panel's diagnostic yield in patients. So it is a proposal, not a validated test."
+  },
+  {
+   "t": 113.31,
+   "s": "B",
+   "text": "The two papers fit together. The panel covers nuclear genes, while the review argues for adding mitochondrial MT-RNR1 screening."
+  },
+  {
+   "t": 122.87,
+   "s": "A",
+   "text": "The takeaway is that a good hearing loss test probably needs both a well-chosen nuclear gene panel and a mitochondrial screen, and both still need to be checked in diverse patient groups."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Hearing loss genetics",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/hearing-loss-genetics/papers.html",
+   "papers": [
+    {
+     "title": "MT-RNR1 gene variants and hearing loss: A systematic review",
+     "authors": "Samar M Altoukhi et al.",
+     "source": "Medicine (Baltimore)",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.1097/md.0000000000051967",
+     "start": 14.5
+    },
+    {
+     "title": "Genetic diagnosis of non-syndromic hearing loss: Development of a targeted panel",
+     "authors": "Abigail Gabrielli Dantas Albuquerque Chou et al.",
+     "source": "PLoS One",
+     "date": "2026-12-18",
+     "url": "https://doi.org/10.1371/journal.pone.0364717",
+     "start": 75.0
+    }
+   ]
+  }
+ ]
+}

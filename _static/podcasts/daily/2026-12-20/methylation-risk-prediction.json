@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "5ad3ddec-31cd-3480-ac2d-e527cb60bf51",
+  "8a3180d5-4d20-357b-ba71-410df2fcb21f"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2026-12-20",
+ "title": "Methylation risk prediction · Sunday, December 20",
+ "seconds": 137.5,
+ "drive": "https://drive.google.com/open?id=1ul09XgpDPCdAKMuyxwc94j6Sw7bR3Wul",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Sunday, December 20."
+  },
+  {
+   "t": 7.1,
+   "s": "A",
+   "text": "Let's turn to methylation risk prediction. Both papers today ask how far we can trust methylation-based scores."
+  },
+  {
+   "t": 13.98,
+   "s": "B",
+   "text": "The first is from the Yao lab, in Cancer Epidemiology, Biomarkers and Prevention. The authors applied three epigenetic clocks, Horvath, Hannum and PhenoAge, to tumor methylation from 603 women with breast cancer in the Women's Circle of Health Study."
+  },
+  {
+   "t": 32.55,
+   "s": "A",
+   "text": "They wanted to know whether the clocks agree with each other, and what explains age acceleration in the tumor. Agreement was only moderate, with an intraclass correlation of about zero point five five."
+  },
+  {
+   "t": 44.2,
+   "s": "B",
+   "text": "So the clock you pick can change your answer. What drove the acceleration?"
+  },
+  {
+   "t": 48.86,
+   "s": "A",
+   "text": "Mostly tumor subtype. It was much higher in estrogen receptor positive tumors and lower in triple negative ones. It was not linked to race, body mass index or body fat."
+  },
+  {
+   "t": 59.73,
+   "s": "B",
+   "text": "One caution is that in tumors, a clock reading may reflect subtype biology as much as aging. It is also a single cohort, so we would want replication."
+  },
+  {
+   "t": 70.41,
+   "s": "A",
+   "text": "The second paper is a review from the Ivanchenko lab in Immunological Reviews. It covers blood methylation predictors of immune cell composition and of circulating inflammatory proteins, the EpiScore-type proxies, as well as composite inflammation and aging scores."
+  },
+  {
+   "t": 88.01,
+   "s": "B",
+   "text": "The authors compare how these predictors were built and evaluated, and they flag overfitting, data leakage and poor comparability across studies. They also summarize reported links to cardiometabolic, mental health, cancer and immune-mediated outcomes."
+  },
+  {
+   "t": 105.6,
+   "s": "A",
+   "text": "Their conclusion is that these scores need external validation, standardization and proof that they add value over existing biomarkers and clinical predictors before they are used more widely."
+  },
+  {
+   "t": 118.18,
+   "s": "B",
+   "text": "The clock paper fits that point. Three established scores, run on the same samples, only moderately agreed."
+  },
+  {
+   "t": 125.39,
+   "s": "A",
+   "text": "The takeaway is that methylation scores are promising, but until they agree with each other and do better than what we already measure, treat them as research tools, not clinical predictors."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Epigenetic Age Acceleration in Breast Tumors: Concordance Across DNA Methylation Clocks and Associations with Tumor, Lifestyle, and Adiposity Factors",
+     "authors": "Nancy R Crenshaw et al.",
+     "source": "Cancer Epidemiol Biomarkers Prev",
+     "date": "2026",
+     "url": "https://doi.org/10.1158/1055-9965.epi-26-1215",
+     "start": 14.0
+    },
+    {
+     "title": "From DNA Methylation to Immune and Inflammatory Phenotypes: Predictive Models and Biological Associations",
+     "authors": "A Kalyakulina et al.",
+     "source": "Immunol Rev",
+     "date": "2027",
+     "url": "https://doi.org/10.1111/imr.70204",
+     "start": 70.4
+    }
+   ]
+  }
+ ]
+}
