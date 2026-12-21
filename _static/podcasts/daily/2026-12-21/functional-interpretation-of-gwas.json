@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "bdea625c-9cac-36fb-9823-642171bb8858"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-21",
+ "title": "Functional interpretation of GWAS · Monday, December 21",
+ "seconds": 120.7,
+ "drive": "https://drive.google.com/open?id=1iz5YZeRBD0kmbadGGdOnQEKhbJ_-vk0i",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Monday, December 21."
+  },
+  {
+   "t": 7.88,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS, where we have one paper today, on schizophrenia."
+  },
+  {
+   "t": 14.16,
+   "s": "B",
+   "text": "It's from the Cheng lab, published in Schizophrenia Research. They wanted to know which druggable genes might be causally linked to schizophrenia risk through their expression."
+  },
+  {
+   "t": 24.69,
+   "s": "A",
+   "text": "First they ran Mendelian randomization using blood cis-eQTLs from eQTLGen and GTEx as instruments. The outcomes were schizophrenia GWAS from the Psychiatric Genomics Consortium and from FinnGen."
+  },
+  {
+   "t": 39.59,
+   "s": "B",
+   "text": "The candidate that came out was BTN3A2, a butyrophilin family gene. The authors then ran summary-data-based Mendelian randomization with the HEIDI test, which checks whether the expression signal and the disease signal share a causal variant rather than reflecting linkage, and that analysis supported it."
+  },
+  {
+   "t": 61.08,
+   "s": "A",
+   "text": "Then they went down to single-cell resolution, using eQTLs from fourteen immune cell types and eight brain cell types. That pointed to five immune and two brain cell types."
+  },
+  {
+   "t": 72.46,
+   "s": "B",
+   "text": "Here's where I'd be careful. The single-cell results were not consistent across sensitivity analyses, so the cell-type picture is suggestive at best."
+  },
+  {
+   "t": 82.81,
+   "s": "A",
+   "text": "Agreed. Single-cell eQTL panels are usually much smaller than bulk ones, so weak instruments are a real worry. Also, BTN3A2 sits in the MHC region on chromosome six, where long-range linkage makes it hard to pin down which gene is causal."
+  },
+  {
+   "t": 100.95,
+   "s": "B",
+   "text": "So the gene-level result is the stronger part, and the question of which cell types matter is still open."
+  },
+  {
+   "t": 107.79,
+   "s": "A",
+   "text": "The takeaway: BTN3A2 is a reasonable druggable candidate for schizophrenia, but which immune or brain cells it acts through still needs better-powered single-cell data."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Potential effects of BTN3A2 expression in peripheral immune and brain cells on schizophrenia risk: Evidence from sc-eQTL and Mendelian randomization",
+     "authors": "Gengchen Lu et al.",
+     "source": "Schizophrenia Research",
+     "date": "2026-12-19",
+     "url": "https://doi.org/10.1016/j.schres.2026.12.014",
+     "start": 14.2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "dabc5903-0372-33be-bb7e-ffff4c419c0c"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-21",
+ "title": "Integrated risk prediction · Monday, December 21",
+ "seconds": 107.4,
+ "drive": "https://drive.google.com/open?id=1AAJ3olaE9Bqf5Fi1xhP4bW5HTd97dx1G",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Monday, December 21."
+  },
+  {
+   "t": 7.2,
+   "s": "A",
+   "text": "Let's turn to integrated risk prediction, where we have one new paper on fracture risk."
+  },
+  {
+   "t": 12.48,
+   "s": "B",
+   "text": "It comes from the Wu lab and is published in Osteoporosis International. The question is whether two extra pieces of information improve on FRAX, the standard fracture risk tool, for predicting fractures over ten years. One is sarcopenia, defined by handgrip strength, and the other is a genome-wide polygenic score."
+  },
+  {
+   "t": 34.16,
+   "s": "A",
+   "text": "The cohort is 2,051 postmenopausal women from the Women's Health Initiative, and they include Black, Hispanic and White women. That's useful, since most polygenic scores are built mainly on European-ancestry data."
+  },
+  {
+   "t": 48.53,
+   "s": "B",
+   "text": "The main result is null. Once FRAX was accounted for, neither sarcopenia status nor polygenic score category was significantly linked to fractures."
+  },
+  {
+   "t": 59.2,
+   "s": "A",
+   "text": "Adding sarcopenia also didn't improve the model on any of the metrics they checked. The area under the curve for major fractures stayed at about 0.68, and the Brier score and net benefit didn't change either."
+  },
+  {
+   "t": 72.65,
+   "s": "B",
+   "text": "The big caveat is that there were few fractures, so the estimates are imprecise. A null result here doesn't rule out a modest effect, especially within each ancestry group, where the numbers would be smaller still."
+  },
+  {
+   "t": 86.42,
+   "s": "A",
+   "text": "So it's more a sign that FRAX is hard to beat than a final verdict on these markers. A larger cohort with more fractures would be the natural next step."
+  },
+  {
+   "t": 95.22,
+   "s": "B",
+   "text": "The takeaway is that adding grip strength and a polygenic score to FRAX didn't measurably improve fracture prediction, but the study was too small to settle the question."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Prognostic association of handgrip-defined probable or possible sarcopenia status and polygenic risk with 10-year fracture incidence among Black, Hispanic, and White Women: A Women's Health Initiative Study",
+     "authors": "Jongyun Jung and Qing Wu",
+     "source": "Osteoporosis International",
+     "date": "2026-12-19",
+     "url": "https://doi.org/10.1007/s00198-026-08385-9",
+     "start": 12.5
+    }
+   ]
+  }
+ ]
+}
