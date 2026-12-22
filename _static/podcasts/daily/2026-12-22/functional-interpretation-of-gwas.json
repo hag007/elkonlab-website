@@ -1,0 +1,111 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "3e78aa93-fd68-3c21-9f56-9374980d55dc",
+  "9d16b42c-eeea-3cff-9274-f3f4b0cb13d2",
+  "f7d4038e-a09e-33fa-b185-11eeec71bdc1"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-22",
+ "title": "Functional interpretation of GWAS · Tuesday, December 22",
+ "seconds": 181.2,
+ "drive": "https://drive.google.com/open?id=1wOZmYJr1Iw2XU4EoYJk_saNCIb_ZLeyZ",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Tuesday, December 22."
+  },
+  {
+   "t": 7.95,
+   "s": "A",
+   "text": "Let's turn to functional interpretation of GWAS. Today we have three papers asking which cells, tissues and genes carry the risk variants."
+  },
+  {
+   "t": 16.28,
+   "s": "B",
+   "text": "The first is a preprint on medRxiv from the Gazal lab. It introduces scFM, a method that fine-maps single-cell eQTLs jointly across cell types, learning how effects are shared and which cell types are active."
+  },
+  {
+   "t": 32.56,
+   "s": "A",
+   "text": "Applied to nine immune cell types from OneK1K, it found more regulatory effects than SuSiE or mvSuSiE. Its effects also gave one point seven to four point three fold more heritability enrichment for blood and immune traits."
+  },
+  {
+   "t": 48.55,
+   "s": "B",
+   "text": "The striking result is that effects shared by only some cell types, or specific to one, were far more enriched for disease heritability than effects shared by all. The authors illustrate this with a psoriasis locus acting through PTPN2."
+  },
+  {
+   "t": 65.16,
+   "s": "A",
+   "text": "One caveat is that this rests on immune cells from a single resource, so it's still an open question whether it holds in other tissues. The second preprint, on bioRxiv from the Qiu lab, comes at cellular context from another angle."
+  },
+  {
+   "t": 79.52,
+   "s": "B",
+   "text": "The authors built a chromatin toolkit called Epione and a sequence model called ACESO, trained on about two million nuclei from nineteen organs. It infers chromatin accessibility and cell-state-specific variant effects from RNA-only single-cell data."
+  },
+  {
+   "t": 97.92,
+   "s": "A",
+   "text": "In a spatially imaged fetal heart, its predicted eQTL responses matched cardiac anatomy and placed trait-associated variants in distinct compartments. They also found that conserved lineage programs do not guarantee conserved variant effects across species."
+  },
+  {
+   "t": 114.81,
+   "s": "B",
+   "text": "That's a useful warning for anyone borrowing regulatory annotations from another species. The third paper is from the Wang lab in the Journal of Neuroscience Research. It runs a classical post-GWAS pipeline on a UK Biobank study of multisite chronic pain in about three hundred eighty-eight thousand people."
+  },
+  {
+   "t": 136.55,
+   "s": "A",
+   "text": "The authors combined TWAS with GTEx version eight weights, MAGMA, FOCUS fine-mapping, conditional analysis, Mendelian randomization and colocalization, which gave sixty-six consensus candidate genes. Colocalization supported pairs such as PHACTR1 in aorta, MAU2 in caudate and RPP25 in pancreas."
+  },
+  {
+   "t": 159.0,
+   "s": "B",
+   "text": "Those are bulk-tissue candidates, though. The first two papers suggest that the causal context may be a specific cell state that bulk expression weights could miss."
+  },
+  {
+   "t": 169.23,
+   "s": "A",
+   "text": "So the takeaway is that pinning down where risk variants act increasingly means modeling cell-type-specific and context-specific effects, rather than averaging over whole tissues."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Joint fine-mapping of single-cell eQTLs resolves disease-relevant regulatory sharing",
+     "authors": "X. Rui et al.",
+     "source": "medRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.18.26370917",
+     "start": 16.3
+    },
+    {
+     "title": "Decoding context-dependent regulatory landscapes across cells, tissues and species",
+     "authors": "Z. Zeng et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.21.775554",
+     "start": 65.2
+    },
+    {
+     "title": "An Integrated Post-GWAS Analysis of Multisite Chronic Pain Reveals Candidate Genes and Their Underlying Mechanisms",
+     "authors": "J. Luan and Y. Wang",
+     "source": "Journal of Neuroscience Research",
+     "date": "2026",
+     "url": "https://doi.org/10.1002/jnr.70181",
+     "start": 114.8
+    }
+   ]
+  }
+ ]
+}

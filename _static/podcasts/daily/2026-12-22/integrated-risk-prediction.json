@@ -1,0 +1,116 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2afc57eb-4050-32ae-af37-67f472daea4e",
+  "46a92741-9955-38f2-9db2-fdb9b13d122f",
+  "e20aceda-b58e-31b2-97d4-341983f81e0d"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-22",
+ "title": "Integrated risk prediction · Tuesday, December 22",
+ "seconds": 165.8,
+ "drive": "https://drive.google.com/open?id=10qVGJozY9qG8RpXNnUrS4nvarHAzRZfA",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Tuesday, December 22."
+  },
+  {
+   "t": 7.29,
+   "s": "A",
+   "text": "Let's turn to integrated risk prediction, where three new papers combine genetic, clinical and metabolic data."
+  },
+  {
+   "t": 14.45,
+   "s": "B",
+   "text": "First, a medRxiv preprint from the Paige lab asked whether a coronary artery disease polygenic risk score adds clinical utility on top of a clinical risk model. They followed 14,074 European-ancestry participants in the Australian QSkin cohort for five years."
+  },
+  {
+   "t": 34.93,
+   "s": "A",
+   "text": "The score had a hazard ratio of 1.42 per standard deviation and raised the AUC from 0.737 to 0.753."
+  },
+  {
+   "t": 45.78,
+   "s": "B",
+   "text": "But net benefit at the 5 and 10 percent treatment thresholds rose only slightly, about one extra true case per 1,800 people assessed, mostly in men and people aged 60 to 79."
+  },
+  {
+   "t": 60.68,
+   "s": "A",
+   "text": "A useful reality check, though it's a preprint in a European-only cohort. Next, the Kloviņš lab in PLoS One, on early-onset diabetes in Latvia."
+  },
+  {
+   "t": 70.65,
+   "s": "B",
+   "text": "They studied 63 patients with suspected MODY, combining sequencing for monogenic variants with type 1 and type 2 diabetes polygenic scores, and found 22 pathogenic or likely pathogenic variants in GCK, HNF1A, HNF4A and RFX6."
+  },
+  {
+   "t": 91.76,
+   "s": "A",
+   "text": "Patients without a MODY variant had higher type 1 diabetes polygenic scores, but neither score clearly separated the two groups, so the authors present the scores as an add-on to variant testing."
+  },
+  {
+   "t": 104.37,
+   "s": "B",
+   "text": "With 63 patients, that caution makes sense. Finally, the Zhang lab in Brain and Behavior built a compact NMR metabolomic risk score for incident ischemic stroke in about 449,000 UK Biobank participants."
+  },
+  {
+   "t": 121.81,
+   "s": "A",
+   "text": "They checked it in a held-out test set. After full adjustment, people in the top quartile had about 1.55-fold higher stroke risk than those in the bottom quartile."
+  },
+  {
+   "t": 132.47,
+   "s": "B",
+   "text": "Adding the metabolomic and polygenic scores to the clinical model raised the AUC from about 0.72 to 0.75, with the best model using both."
+  },
+  {
+   "t": 145.66,
+   "s": "A",
+   "text": "That gain is similar to the coronary result, which raises the same question about treatment decisions."
+  },
+  {
+   "t": 152.2,
+   "s": "B",
+   "text": "The takeaway is that adding these scores to clinical models consistently gives small gains, so the real test is whether those gains change clinical decisions in diverse populations."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "A coronary artery disease polygenic risk score modestly improves five-year risk prediction and clinical utility at guideline thresholds in an Australian cohort",
+     "authors": "M. R. Muyinda et al.",
+     "source": "medRxiv",
+     "date": "2026-12-21",
+     "url": "https://doi.org/10.64898/2026.12.18.26370936",
+     "start": 14.4
+    },
+    {
+     "title": "Whole-genome sequencing and polygenic risk scores in early-onset diabetes: A Latvian cohort study",
+     "authors": "Ivanna Atava et al.",
+     "source": "PLoS One",
+     "date": "2026",
+     "url": "https://doi.org/10.1371/journal.pone.0349331",
+     "start": 60.7
+    },
+    {
+     "title": "Development and Validation of a Parsimonious Metabolomic Risk Score for Incident Ischemic Stroke in the UK Biobank",
+     "authors": "Xiangjia Qi and Zhenchang Zhang",
+     "source": "Brain and Behavior",
+     "date": "2026",
+     "url": "https://doi.org/10.1002/brb3.71947",
+     "start": 104.4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "50af605b-bedb-3fbe-aabe-8078f16babd3"
+ ],
+ "topic": "Rare variant analysis",
+ "slug": "rare-variant-analysis",
+ "date": "2026-12-22",
+ "title": "Rare variant analysis · Tuesday, December 22",
+ "seconds": 114.1,
+ "drive": "https://drive.google.com/open?id=13elzvGFwEqIA_FhnHY7eNpPA_iiv--qV",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Rare variant analysis, for Tuesday, December 22."
+  },
+  {
+   "t": 7.05,
+   "s": "A",
+   "text": "Let's turn to rare variant analysis, where we have one new preprint today."
+  },
+  {
+   "t": 11.65,
+   "s": "B",
+   "text": "It's from the Pitt lab, posted on medRxiv. The question is whether MG23, a calcium leak channel in the sarcoplasmic reticulum encoded by the gene TMEM109, affects blood pressure."
+  },
+  {
+   "t": 26.18,
+   "s": "A",
+   "text": "They combine experimental work with human genetics. On the experimental side they used knockout mice and vascular smooth muscle cell experiments, and on the human side they ran gene-level rare-variant tests in UK Biobank."
+  },
+  {
+   "t": 41.04,
+   "s": "B",
+   "text": "At the gene level, TMEM109 was associated with hypertension. Two variants with opposite effects seem to drive that signal. One is a protective missense variant, A210V, and the other is a risk variant, R229C, which adds a palmitoylation site to the protein."
+  },
+  {
+   "t": 62.55,
+   "s": "A",
+   "text": "The protective variant was replicated in All of Us, which helps. The summary doesn't say whether the risk variant was replicated, so I'd be more careful with that one."
+  },
+  {
+   "t": 71.88,
+   "s": "B",
+   "text": "The mouse data point the same way. Knockout mice were protected from hypertension induced by angiotensin two, which fits a model where less MG23 function lowers blood pressure."
+  },
+  {
+   "t": 85.27,
+   "s": "A",
+   "text": "One thing to keep in mind is that this is a preprint and we only had a short summary to work from, with no abstract. So we don't know the effect sizes, the ancestry makeup of the cohorts, or exactly how the gene-level test was set up."
+  },
+  {
+   "t": 99.8,
+   "s": "B",
+   "text": "The takeaway is that combining biobank rare-variant tests with knockout models makes TMEM109 a promising lead for hypertension, but it needs peer review and broader replication."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Rare variant analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/rare-variant-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Altered function of MG23 plays a role in hypertension: evidence from experimental models and rare variants in the UK Biobank",
+     "authors": "X. Guo et al.",
+     "source": "medRxiv",
+     "date": "2026-12-21",
+     "url": "https://doi.org/10.64898/2026.12.18.26370863",
+     "start": 11.7
+    }
+   ]
+  }
+ ]
+}

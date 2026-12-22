@@ -1,0 +1,120 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "35fe287a-541b-362c-b0ce-613e6e84094e",
+  "48aa7b0f-eb50-39d5-9818-4c2ca3259107",
+  "63452e25-ab05-3520-b280-24e3e7428370",
+  "e06e9697-cf21-3077-ac28-26f6a2b51b73"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-22",
+ "title": "Bioinformatics tools & pipelines · Tuesday, December 22",
+ "seconds": 167.3,
+ "drive": "https://drive.google.com/open?id=1cLLCTC28ETmxTIUHd1I03Dj0fTp3Pn0X",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Tuesday, December 22."
+  },
+  {
+   "t": 8.03,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines, where there are four new resources."
+  },
+  {
+   "t": 13.31,
+   "s": "B",
+   "text": "First, a bioRxiv preprint from the Wang lab introduces SVTP. It genotypes structural variants from long reads by combining local read evidence with a haplotype-resolved pangenome reference."
+  },
+  {
+   "t": 27.76,
+   "s": "A",
+   "text": "They report genotyping at least ten percent better than existing tools, with the biggest gains at complex loci. On one hundred samples from the 1000 Genomes Project, it gave the most complete genotypes and used forty-four to fifty-five percent less runtime."
+  },
+  {
+   "t": 43.96,
+   "s": "B",
+   "text": "It could also genotype two hundred seventy-three difficult, medically relevant genes. That makes it appealing for clinical long-read work. But one hundred samples is a modest benchmark, and it's still a preprint, so independent comparisons matter."
+  },
+  {
+   "t": 60.05,
+   "s": "A",
+   "text": "Second, also on bioRxiv and from the Yi lab, is KSSDstrain. It types genomes by placing sequence sketches on a reference tree, so new genomes can be grouped without reprocessing the old ones. It comes with references for three hundred thirty bacterial species."
+  },
+  {
+   "t": 76.47,
+   "s": "B",
+   "text": "Its types agreed well with established classifications, with normalized mutual information of zero point seven nine to zero point eight five. On SARS-CoV-2, it dated lineage replacements to within a week of the Pango labels."
+  },
+  {
+   "t": 93.01,
+   "s": "A",
+   "text": "Good agreement, but not identical, so I'd use it alongside curated schemes rather than as a replacement. Like SVTP, it relies on a structured reference to place new data efficiently, a tree in this case instead of a pangenome."
+  },
+  {
+   "t": 107.59,
+   "s": "B",
+   "text": "Third, MADDIE, a bioRxiv preprint from the Dorrestein lab. It's a human-supervised large language model workflow that steers untargeted metabolomics analysis around the user's own hypothesis, so non-experts can use it."
+  },
+  {
+   "t": 124.13,
+   "s": "A",
+   "text": "On public datasets it recovered published findings, surfaced new patterns and proposed testable hypotheses within hours, and it flagged data limitations. Those new patterns are leads to validate, not results."
+  },
+  {
+   "t": 137.88,
+   "s": "B",
+   "text": "Finally, in Genetics, the Jaiswal lab describes release twenty-four of Plant Reactome. It has three hundred fifty-one curated rice pathways projected by orthology to one hundred thirty-eight more species, and curation now runs on a new web-based tool."
+  },
+  {
+   "t": 155.87,
+   "s": "A",
+   "text": "The takeaway: whether it's a pangenome, a tree or a curated pathway map, a good reference structure is what makes these tools fast, reusable and interpretable."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "MADDIE: A human-supervised language model workflow aids analysis and biological interpretation of untargeted metabolomics experiments",
+     "authors": "H. Heath et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-20",
+     "url": "https://doi.org/10.64898/2026.12.12.773540",
+     "start": 107.6
+    },
+    {
+     "title": "KSSDstrain links genome typing to lineage tracking through phylogenetic placement",
+     "authors": "H. Yang and H. Yi",
+     "source": "bioRxiv",
+     "date": "2026-12-20",
+     "url": "https://doi.org/10.64898/2026.12.14.774067",
+     "start": 60.0
+    },
+    {
+     "title": "Pangenome-guided genotyping of structural variants from long reads with SVTP",
+     "authors": "H. Hu et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-20",
+     "url": "https://doi.org/10.64898/2026.12.14.773774",
+     "start": 13.3
+    },
+    {
+     "title": "Plant Reactome: A Pathway Knowledgebase and Discovery Platform",
+     "authors": "P Gupta et al.",
+     "source": "Genetics",
+     "date": "2027-01-04",
+     "url": "https://doi.org/10.1093/genetics/iyag358",
+     "start": 137.9
+    }
+   ]
+  }
+ ]
+}
