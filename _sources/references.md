@@ -1,6 +1,6 @@
 # References
 
-1074 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+1075 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -859,9 +859,11 @@
 22. Urmo Võsa, Annique Claringbould, Harm-Jan Westra, et al.. Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression. *Nat Genet*. 2021. doi: [10.1038/s41588-021-00913-z](https://doi.org/10.1038/s41588-021-00913-z) PMID: [34475573](https://pubmed.ncbi.nlm.nih.gov/34475573/)
 23. Fuwen Wang, Aixin Li, Weixuan Xiang, et al.. A multi-tissue regulatory atlas reveals population-differentiated noncoding variation in cattle. *Molecular biology and evolution*. 2026. doi: [10.1093/molbev/msag315](https://doi.org/10.1093/molbev/msag315) PMID: [43209065](https://pubmed.ncbi.nlm.nih.gov/43209065/)
 24. Jingbo Yang, Ronnie Li, Zhaohui Qin. BRIDGE: inter-tissue imputation with contrastive learning improves recovery of donor-specific gene expression. *bioRxiv*. 2026. doi: [10.64898/2026.11.24.768988](https://doi.org/10.64898/2026.11.24.768988)
-25. Seyhan Yazar, Jose Alquicira-Hernandez, Kristof Wing, et al.. Single-cell eQTL mapping identifies cell type–specific genetic control of autoimmune disease. *Science*. 2022. doi: [10.1126/science.abf3041](https://doi.org/10.1126/science.abf3041) PMID: [35389779](https://pubmed.ncbi.nlm.nih.gov/35389779/)
-26. Haonan Zeng, Qing Lin, Xiaodian Cai, et al.. PigBiobank 2.0: an expanded multi-omics genetic regulatory knowledgebase for pig complex traits. *Nucleic Acids Research*. 2026. doi: [10.1093/nar/gkag1196](https://doi.org/10.1093/nar/gkag1196) PMID: [43208858](https://pubmed.ncbi.nlm.nih.gov/43208858/)
-27. Y Zhang, X Li, S Huang, et al.. Optic nerve single-nucleus transcriptomics identifies a human-enriched astrocyte subtype associated with glaucoma genetic risk. *Cell Reports*. 2026. doi: [10.1016/j.celrep.2026.118364](https://doi.org/10.1016/j.celrep.2026.118364) PMID: [43106499](https://pubmed.ncbi.nlm.nih.gov/43106499/)
+25. Y.-B. Yang, L. Wang, J.-C. Feng, et al.. Design limits on disease inference from integrated expression atlases. *bioRxiv*. 2026. doi: [10.64898/2026.12.19.775430](https://doi.org/10.64898/2026.12.19.775430)
+26. Seyhan Yazar, Jose Alquicira-Hernandez, Kristof Wing, et al.. Single-cell eQTL mapping identifies cell type–specific genetic control of autoimmune disease. *Science*. 2022. doi: [10.1126/science.abf3041](https://doi.org/10.1126/science.abf3041) PMID: [35389779](https://pubmed.ncbi.nlm.nih.gov/35389779/)
+27. Haonan Zeng, Qing Lin, Xiaodian Cai, et al.. PigBiobank 2.0: an expanded multi-omics genetic regulatory knowledgebase for pig complex traits. *Nucleic Acids Research*. 2026. doi: [10.1093/nar/gkag1196](https://doi.org/10.1093/nar/gkag1196) PMID: [43208858](https://pubmed.ncbi.nlm.nih.gov/43208858/)
+28. Z. Zeng, X. Song, M. Wang, et al.. Decoding context-dependent regulatory landscapes across cells, tissues and species. *bioRxiv*. 2026. doi: [10.64898/2026.12.21.775554](https://doi.org/10.64898/2026.12.21.775554)
+29. Y Zhang, X Li, S Huang, et al.. Optic nerve single-nucleus transcriptomics identifies a human-enriched astrocyte subtype associated with glaucoma genetic risk. *Cell Reports*. 2026. doi: [10.1016/j.celrep.2026.118364](https://doi.org/10.1016/j.celrep.2026.118364) PMID: [43106499](https://pubmed.ncbi.nlm.nih.gov/43106499/)
 
 ## Bioinformatics tools & pipelines
 
