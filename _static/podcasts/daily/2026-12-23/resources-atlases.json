@@ -1,0 +1,83 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "4b050fac-77d0-3310-b387-8563ad4bba38"
+ ],
+ "topic": "Resources: Atlases",
+ "slug": "resources-atlases",
+ "date": "2026-12-23",
+ "title": "Resources: Atlases · Wednesday, December 23",
+ "seconds": 109.6,
+ "drive": "https://drive.google.com/open?id=1IMw5oA4ygzXAiRSttA0lpnCDhKxC8ZXO",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: Atlases, for Wednesday, December 23."
+  },
+  {
+   "t": 7.12,
+   "s": "A",
+   "text": "Let's turn to Resources: Atlases."
+  },
+  {
+   "t": 9.82,
+   "s": "B",
+   "text": "We have one paper today, a bioRxiv preprint from the He lab. It asks whether integrated single-cell atlases like CELLxGENE can be used for case-control comparisons when the patients come from one study and the healthy donors come from another."
+  },
+  {
+   "t": 28.02,
+   "s": "A",
+   "text": "That's a tempting shortcut, because those atlases put so many donors in one place. So what did they test?"
+  },
+  {
+   "t": 34.52,
+   "s": "B",
+   "text": "They compared healthy donors with healthy donors, taken from different studies. In lung and brain, roughly forty-three to forty-seven percent of genes came out as different, even though no disease was involved at all."
+  },
+  {
+   "t": 48.63,
+   "s": "A",
+   "text": "So nearly half the genome looks differentially expressed just because the samples came from different studies. That tells you study effects outweigh a lot of the biology you'd hope to find."
+  },
+  {
+   "t": 59.37,
+   "s": "B",
+   "text": "Right, and the authors don't stop at the warning. They offer a tool that estimates the effective number of donors behind each comparison, along with a null distribution built from the differences between healthy studies. Using that null cuts the false calls substantially."
+  },
+  {
+   "t": 76.51,
+   "s": "A",
+   "text": "The effective donor count is a useful idea. A comparison can involve thousands of cells and still rest on a handful of donors, or really on one or two studies."
+  },
+  {
+   "t": 86.67,
+   "s": "B",
+   "text": "One caution is that it's a preprint, and the summary reports results only for lung and brain. We'd want to see whether other tissues behave the same way."
+  },
+  {
+   "t": 96.34,
+   "s": "A",
+   "text": "The takeaway is that integrated atlases are excellent references, but when cases and controls come from different studies, check the comparison against differences between healthy studies before you trust it."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: Atlases",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-atlases/papers.html",
+   "papers": [
+    {
+     "title": "Design limits on disease inference from integrated expression atlases",
+     "authors": "Y.-B. Yang et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.19.775430",
+     "start": 9.8
+    }
+   ]
+  }
+ ]
+}

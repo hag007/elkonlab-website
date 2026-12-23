@@ -1,0 +1,141 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "08e3abf8-8153-3ee0-a961-7ae8a3a2056d",
+  "3815ed40-baf6-391f-b9fc-a84a0f4e6e47",
+  "3f91d303-15ce-3de1-aa59-b9112c18ff76",
+  "53032d8e-12cc-3ea3-abd0-d0c141e8e001",
+  "6d62b892-e723-3ab6-a84c-0f37bc5e1115",
+  "88831c41-69c5-3370-a06e-e538c2d06292",
+  "cfe44486-4a35-3843-94bc-5a6300011349"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-23",
+ "title": "Enhancers & 3D genome · Wednesday, December 23",
+ "seconds": 173.9,
+ "drive": "https://drive.google.com/open?id=1cAA1Qm2Z5VN660XKyCBUM67a4gB77iCA",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Wednesday, December 23."
+  },
+  {
+   "t": 7.59,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome. Several papers today ask how enhancers find their target genes, and how they share them."
+  },
+  {
+   "t": 15.79,
+   "s": "B",
+   "text": "First, from the Sun lab in Nucleic Acids Research, there's PEhub. It builds pairwise enhancer-promoter contacts into multi-way enhancer hubs around each promoter."
+  },
+  {
+   "t": 27.4,
+   "s": "A",
+   "text": "Pairwise data can't show several enhancers touching one promoter at once. So they called hubs from H3K27ac HiChIP in GM12878 cells and confirmed them with Pore-C."
+  },
+  {
+   "t": 43.14,
+   "s": "B",
+   "text": "In six human brain regions, they found shared and region-specific hub classes that separate genetic risk and transcription factor usage. The caveat is that the multi-way check used one cell line, not brain."
+  },
+  {
+   "t": 57.44,
+   "s": "A",
+   "text": "Train-C, a bioRxiv preprint from the Eisenman lab, uses oligo-barcoded antibodies as both factor labels and ligation bridges. So one experiment gives separate contact maps for several transcription factors."
+  },
+  {
+   "t": 71.48,
+   "s": "B",
+   "text": "In K562 cells, maps for CTCF, MAX, MYC and MGA were reproducible. MAX paired with MYC or MGA, but MYC rarely paired with MGA. Wild-type MGA, compared with a DNA-binding mutant, shifted loops at the MYC locus from MYC-MAX toward MAX-MGA, while CTCF contacts stayed the same."
+  },
+  {
+   "t": 99.57,
+   "s": "A",
+   "text": "So the partners on a loop can change while the structure underneath holds. A bioRxiv preprint from the Beekman lab fits that. In B-cell differentiation, genes in the same TAD tend to change expression together, and enhancers rarely switch target promoters."
+  },
+  {
+   "t": 115.66,
+   "s": "B",
+   "text": "From the Zhang lab, InferC, in IEEE Transactions on Computational Biology and Bioinformatics, estimates loop strength from single-cell ATAC-seq to order cells along development. SEAReg, a bioRxiv preprint also listed under the Zhang lab, combines spatial accessibility with H3K27ac to link transcription factors, enhancers and target genes in mouse brain."
+  },
+  {
+   "t": 145.05,
+   "s": "A",
+   "text": "The Pongor lab's PeakSig, a bioRxiv preprint, is a web server that tests peak sets against about forty thousand reference epigenomic tracks. And a Research Square preprint, also listed under the Sun lab, shows that a single-copy enhancer from wild wheat raised flour yield in an elite cultivar."
+  },
+  {
+   "t": 164.21,
+   "s": "B",
+   "text": "The takeaway is that enhancers increasingly look like parts of shared hubs and neighbourhoods, not single switches for single genes."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "PEhub reveals the hierarchical organization of multi-way enhancer hubs in the human brain",
+     "authors": "Jiang Tan and Yidan Sun",
+     "source": "Nucleic Acids Research",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/nar/gkag1385",
+     "start": 15.8
+    },
+    {
+     "title": "Coordinated expression of neighbouring genes is favoured over enhancer retargeting during B-cell differentiation",
+     "authors": "R. G. Aydin et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.16.774602",
+     "start": 99.6
+    },
+    {
+     "title": "PeakSig: a web server for genomic interval enrichment and locus-level regulatory annotation",
+     "authors": "A. Beno et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.16.774452",
+     "start": 145.1
+    },
+    {
+     "title": "A superior enhancer from wild wheat progenitor boosts flour yield",
+     "authors": "Yingyin Yao et al.",
+     "source": "Research Square",
+     "date": "2026-12-22",
+     "url": "https://doi.org/10.21203/rs.3.rs-11967759/v1"
+    },
+    {
+     "title": "InferC: Inferring Chromatin Architecture and Developmental Potential using Single-cell Chromatin Accessibility",
+     "authors": "Zijun Yan et al.",
+     "source": "IEEE Transactions on Computational Biology and Bioinformatics",
+     "date": "2026",
+     "url": "https://doi.org/10.1109/tcbbio.2026.3766314",
+     "start": 115.7
+    },
+    {
+     "title": "Train-C: multiplexed and combinatorial profiling of transcription factor-associated chromatin contacts",
+     "authors": "Y. Su et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.18.775362",
+     "start": 57.4
+    },
+    {
+     "title": "SEAReg decodes multi-scale chromatin regulation from spatial epigenomics data across diverse tissues, modalities and developmental stages",
+     "authors": "M. Xie et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-21",
+     "url": "https://doi.org/10.64898/2026.12.18.775202",
+     "start": 115.7
+    }
+   ]
+  }
+ ]
+}

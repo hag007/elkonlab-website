@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "6273bff3-645f-3bbb-aaa1-a978e292f10f",
+  "a013b120-3fd3-31b8-8397-ba522c75a85e"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-23",
+ "title": "Bioinformatics tools & pipelines · Wednesday, December 23",
+ "seconds": 142.0,
+ "drive": "https://drive.google.com/open?id=1URzgoPM8gv0a6zw4N9EWI19xbi4VrhIm",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Wednesday, December 23."
+  },
+  {
+   "t": 8.06,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines, where today we have two papers about making prediction tools easier to use."
+  },
+  {
+   "t": 16.18,
+   "s": "B",
+   "text": "The first one is a protocol chapter from the Raghava lab in Methods in Molecular Biology. It isn't a new method. It's a step-by-step guide to their existing PlantDRPpred web server and standalone tool, which predicts plant disease resistance proteins."
+  },
+  {
+   "t": 34.51,
+   "s": "A",
+   "text": "So what does the guide actually walk you through?"
+  },
+  {
+   "t": 37.12,
+   "s": "B",
+   "text": "Three things, each with worked case studies. You can predict whether a single protein is a resistance protein, scan a whole plant proteome for candidates, or test how point mutations change the predicted resistance. That last one also makes it a design tool."
+  },
+  {
+   "t": 54.56,
+   "s": "A",
+   "text": "One caution is that a protocol chapter reports no new benchmarks, so anyone using it should check the original validation of the predictor. Still, a clear, reproducible workflow helps groups without much computational experience."
+  },
+  {
+   "t": 69.18,
+   "s": "B",
+   "text": "The second paper is a bigger step. It comes from the Poulogiannis lab in Cell Reports and presents Metabofon, a machine-learning framework that estimates tumor metabolite levels from gene-expression data across many cancer types."
+  },
+  {
+   "t": 84.95,
+   "s": "A",
+   "text": "That's attractive, because transcriptomes are everywhere and metabolomic profiles are scarce. The authors also made it an easy-to-use web platform."
+  },
+  {
+   "t": 93.73,
+   "s": "B",
+   "text": "They used it to map tumor metabolism under different oncogenic alterations. From that map they found de novo pyrimidine synthesis to be a weak point of PIK3CA-mutant breast cancer, and they validated it."
+  },
+  {
+   "t": 109.16,
+   "s": "A",
+   "text": "That validation matters, because these metabolomes are inferred, not measured. Expression doesn't always track metabolite levels, so I'd treat other predictions from the tool as hypotheses until they're tested."
+  },
+  {
+   "t": 121.97,
+   "s": "B",
+   "text": "Both papers wrap a predictive model in an accessible web interface, one for plant immunity and one for cancer metabolism."
+  },
+  {
+   "t": 130.83,
+   "s": "A",
+   "text": "The takeaway: user-friendly prediction servers widen access to complex analyses, but their outputs are only as trustworthy as the validation behind them."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "Prediction, Design, and Genome-Wide Scanning of Plant Disease Resistance Proteins Using PlantDRPpred",
+     "authors": "PS Gahlot et al.",
+     "source": "Methods in Molecular Biology",
+     "date": "2026-12-21",
+     "url": "https://doi.org/10.1007/978-1-0716-5739-3_19",
+     "start": 16.2
+    },
+    {
+     "title": "Metabofon infers tumor metabolomes from transcriptomic signatures to map oncogenic vulnerabilities",
+     "authors": "T Karalis et al.",
+     "source": "Cell Reports",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.celrep.2026.118517",
+     "start": 69.2
+    }
+   ]
+  }
+ ]
+}

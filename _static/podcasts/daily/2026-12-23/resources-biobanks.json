@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "35769638-3dc9-3bbd-b1d5-634b0c1034a8"
+ ],
+ "topic": "Resources: Biobanks",
+ "slug": "resources-biobanks",
+ "date": "2026-12-23",
+ "title": "Resources: Biobanks · Wednesday, December 23",
+ "seconds": 115.0,
+ "drive": "https://drive.google.com/open?id=1hGkqf19vvLPM88Ji3hmlMUrs9rre7SZG",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: Biobanks, for Wednesday, December 23."
+  },
+  {
+   "t": 7.14,
+   "s": "A",
+   "text": "Let's turn to Resources: Biobanks, where today we have one paper about using population reference data to help patients directly."
+  },
+  {
+   "t": 15.83,
+   "s": "B",
+   "text": "It comes from the O'Donnell-Luria lab and is published in Genetics in Medicine. The question is simple: how common are specific rare recessive diseases, based on carrier frequencies in a population database? Patient advocacy groups need that number for planning trials and making their case to funders."
+  },
+  {
+   "t": 35.77,
+   "s": "A",
+   "text": "The authors partnered with eighteen Rare As One patient groups and estimated genetic prevalence for twenty-two autosomal recessive conditions. They used allele frequencies from gnomAD versions 2.1 and 4.1, and they released a public tool called GeniE, short for Genetic Prevalence Estimator."
+  },
+  {
+   "t": 55.46,
+   "s": "B",
+   "text": "In gnomAD 4.1, the conservative carrier frequencies ranged from about one in one hundred sixty-four to one in eleven thousand eight hundred eighty-eight. The part I find most useful is how much the estimates moved between the two releases. The median ratio was about zero point eight."
+  },
+  {
+   "t": 76.02,
+   "s": "A",
+   "text": "So a prevalence figure is a snapshot, not a constant. As the database adds more people and more ancestries, the variant catalog and the frequencies shift, and the estimates have to be recalculated."
+  },
+  {
+   "t": 87.8,
+   "s": "B",
+   "text": "That's also the caveat. These estimates depend on which variants get classified as pathogenic and on who is represented in gnomAD, so underrepresented populations may still be poorly estimated."
+  },
+  {
+   "t": 101.93,
+   "s": "A",
+   "text": "The takeaway is that biobank-scale reference panels can give patient communities real prevalence numbers, as long as everyone treats those numbers as versioned and updates them with each release."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: Biobanks",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-biobanks/papers.html",
+   "papers": [
+    {
+     "title": "The Power of Partnership: Democratizing Genetic Prevalence to Empower Patient Advocacy",
+     "authors": "S M Baxter et al.",
+     "source": "Genetics in Medicine",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.gim.2026.102840",
+     "start": 15.8
+    }
+   ]
+  }
+ ]
+}

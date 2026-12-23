@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "eef0272d-3801-343f-9525-8a3bcb903ff1"
+ ],
+ "topic": "Hearing loss genetics",
+ "slug": "hearing-loss-genetics",
+ "date": "2026-12-23",
+ "title": "Hearing loss genetics · Wednesday, December 23",
+ "seconds": 107.6,
+ "drive": "https://drive.google.com/open?id=1GXZZwU58X0OgdC2zS5PUjKxHVvTeZVyR",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Hearing loss genetics, for Wednesday, December 23."
+  },
+  {
+   "t": 6.95,
+   "s": "A",
+   "text": "Let's turn to Hearing loss genetics, where we have one paper today."
+  },
+  {
+   "t": 11.01,
+   "s": "B",
+   "text": "It's from the Steel lab, published in PLoS One, and it looks at a zinc-finger transcription factor called Zfp719. The question is what this gene does for hearing, and they answer it with mice carrying a knockout-first allele."
+  },
+  {
+   "t": 27.26,
+   "s": "A",
+   "text": "What makes it interesting is the timing. Homozygous mutants heard almost normally at two weeks of age, then lost sensitivity quickly by three weeks, and their outer hair cells degenerated."
+  },
+  {
+   "t": 38.72,
+   "s": "B",
+   "text": "The heterozygotes matter too. With one working copy, the mice developed progressive high-frequency hearing loss as they aged. So the authors argue that Zfp719 is needed to maintain hearing rather than to build the ear."
+  },
+  {
+   "t": 54.81,
+   "s": "A",
+   "text": "To look for the mechanism, they ran bulk RNA sequencing at three ages. Only one gene was consistently misregulated, a long noncoding RNA called Gm15083."
+  },
+  {
+   "t": 67.37,
+   "s": "B",
+   "text": "That's where I'd be careful. Gm15083 exists only in mice, so even if it explains the phenotype, the pathway may not carry over to humans. Bulk RNA sequencing could also miss changes that happen in just a few cell types, like the outer hair cells."
+  },
+  {
+   "t": 86.96,
+   "s": "A",
+   "text": "Also worth knowing: this work was posted as a preprint in June, so the peer-reviewed version is fairly new."
+  },
+  {
+   "t": 93.6,
+   "s": "B",
+   "text": "The takeaway is that Zfp719 adds to the small set of genes that keep the ear working after it has developed, but whether this matters in humans is still an open question."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Hearing loss genetics",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/hearing-loss-genetics/papers.html",
+   "papers": [
+    {
+     "title": "Zfp719 is a transcription factor important for maintenance of hearing in mice",
+     "authors": "Jing Chen et al.",
+     "source": "PLoS One",
+     "date": "2026",
+     "url": "https://doi.org/10.1371/journal.pone.0364792",
+     "start": 11.0
+    }
+   ]
+  }
+ ]
+}

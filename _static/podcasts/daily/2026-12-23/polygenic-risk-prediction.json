@@ -1,0 +1,134 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "194756f8-c9aa-31b8-bdcf-5aa9ce9f4ef8",
+  "426e5cb0-b445-3376-8d39-f0cd3be7cc64",
+  "5790de2a-7436-3740-a7eb-b570b71653d2",
+  "a3075d81-9101-300c-be22-69973885b1f2",
+  "ebb8f07b-1998-394f-8ef0-d5d4fdf24a05"
+ ],
+ "topic": "Polygenic risk prediction",
+ "slug": "polygenic-risk-prediction",
+ "date": "2026-12-23",
+ "title": "Polygenic risk prediction · Wednesday, December 23",
+ "seconds": 164.3,
+ "drive": "https://drive.google.com/open?id=1yZwqUMi2W0_eNOqWU267MAAg5mpxm2si",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Polygenic risk prediction, for Wednesday, December 23."
+  },
+  {
+   "t": 7.29,
+   "s": "A",
+   "text": "Let's turn to Polygenic risk prediction."
+  },
+  {
+   "t": 10.01,
+   "s": "B",
+   "text": "The first paper, from the Conti lab in Nature Communications, asks whether a 451-variant prostate cancer risk score explains why Black men get and die from prostate cancer more often than White men. It follows 9,556 men in the Multiethnic Cohort."
+  },
+  {
+   "t": 30.71,
+   "s": "A",
+   "text": "Black men had higher scores on average, and adjusting for the score removed most of the gap. The relative risk for incidence fell from 1.83 to 0.92, and for mortality from 2.37 to 1.16."
+  },
+  {
+   "t": 45.72,
+   "s": "B",
+   "text": "So the authors argue screening guidelines should use genetic risk instead of race. That's a strong claim from one cohort, so replication matters."
+  },
+  {
+   "t": 55.37,
+   "s": "A",
+   "text": "Screening is also the focus of a medRxiv preprint from the Seviiri lab. It asks whether people in the top 20 percent of a colorectal cancer score actually get screened, in CARTaGENE, UK Biobank and All of Us."
+  },
+  {
+   "t": 69.58,
+   "s": "B",
+   "text": "Mostly they don't. High-score adults were screened no more often than anyone else, and 67 to 84 percent of high-score European-ancestry adults had never been screened. Uptake was even lower in other ancestry groups."
+  },
+  {
+   "t": 85.04,
+   "s": "A",
+   "text": "So finding high-risk people is only half the job; they'd need targeted outreach."
+  },
+  {
+   "t": 90.15,
+   "s": "B",
+   "text": "Another medRxiv preprint, from the Biernacka lab, used LASSO to combine many polygenic scores to predict bipolar disorder and six clinical subphenotypes, using Mayo Clinic biobanks with validation in GAIN-BD."
+  },
+  {
+   "t": 106.56,
+   "s": "A",
+   "text": "A curated panel of 52 psychiatric scores raised the AUC for diagnosis from 0.647 to about 0.69, but adding 490 more scores didn't help. Gains for subphenotypes were small and only partly replicated."
+  },
+  {
+   "t": 124.17,
+   "s": "B",
+   "text": "Briefly, in PLoS One, the Hildebrandt lab found an ejection-fraction score wasn't associated with cardiac function or later cardiovascular disease in 291 survivors of adolescent and young adult cancer."
+  },
+  {
+   "t": 140.65,
+   "s": "A",
+   "text": "And in the Journal of Medical Genetics, the Lin lab found, in 1,094 Chinese hereditary-cancer families, that a breast cancer score adds to family history rather than replacing it."
+  },
+  {
+   "t": 153.2,
+   "s": "B",
+   "text": "The takeaway: polygenic scores can sharpen risk estimates, but they don't always carry over to new settings, and they only help if someone acts on them."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Polygenic risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/polygenic-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Genetic contributions to differences in prostate cancer risk between Black and White participants in the Multiethnic Cohort",
+     "authors": "Christopher A Haiman et al.",
+     "source": "Nature Communications",
+     "date": "2026-12-21",
+     "url": "https://doi.org/10.1038/s41467-026-80259-4",
+     "start": 10.0
+    },
+    {
+     "title": "Polygenic risk scores reveal missed opportunities in colorectal cancer screening",
+     "authors": "A Parasuraman et al.",
+     "source": "medRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.20.26371076",
+     "start": 55.4
+    },
+    {
+     "title": "Investigation of a polygenic risk score for ejection fraction and cardiac function among survivors of adolescent and young adult cancer",
+     "authors": "AN Warner et al.",
+     "source": "PLoS One",
+     "date": "2026",
+     "url": "https://doi.org/10.1371/journal.pone.0364710",
+     "start": 124.2
+    },
+    {
+     "title": "MultiPGS Prediction of Bipolar Disorder Diagnosis and Clinically Relevant Subphenotypes",
+     "authors": "B. J. Coombes et al.",
+     "source": "medRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.18.26370775",
+     "start": 90.2
+    },
+    {
+     "title": "Interpreting family-level breast cancer risk in the genomic era: structured family history, pathogenic variants and polygenic risk",
+     "authors": "S Zeng et al.",
+     "source": "J Med Genet",
+     "date": "2026",
+     "url": "https://doi.org/10.1136/jmg-2026-111938",
+     "start": 140.7
+    }
+   ]
+  }
+ ]
+}

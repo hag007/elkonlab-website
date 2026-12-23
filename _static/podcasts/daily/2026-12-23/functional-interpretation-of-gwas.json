@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2c2f01ef-441a-323d-a818-709425874fe3",
+  "730e88a1-631f-35c3-826c-064ac7adafae"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-23",
+ "title": "Functional interpretation of GWAS · Wednesday, December 23",
+ "seconds": 150.8,
+ "drive": "https://drive.google.com/open?id=1EmY6yoWc8s3oD0NlAWq-AVM3CkGkqrsM",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Wednesday, December 23."
+  },
+  {
+   "t": 7.95,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS, with two psychiatric preprints that both use imputed gene expression to link risk variants to genes."
+  },
+  {
+   "t": 18.07,
+   "s": "B",
+   "text": "The first is from the Epstein lab, on medRxiv. Starting from the latest ADHD GWAS meta-analysis, it asks which ADHD risk genes act through gene regulation in the brain."
+  },
+  {
+   "t": 31.33,
+   "s": "A",
+   "text": "The authors ran transcriptome-wide and proteome-wide association studies. They used expression models for three adult brain regions and six cell types from dorsolateral prefrontal cortex, plus protein abundance from that same region. They then followed up with fine-mapping, colocalization, INTACT, SMR, and colocalization with prenatal brain QTLs."
+  },
+  {
+   "t": 54.12,
+   "s": "B",
+   "text": "Out of 42 associated genes at 14 loci, they prioritized five, and LSM6 and GMPPB were the strongest. They also narrowed a twenty-gene locus on chromosome 1p34 down to one gene, ARTN."
+  },
+  {
+   "t": 71.17,
+   "s": "A",
+   "text": "That narrowing is the most useful part, because going from a crowded locus to a single candidate is the hard step. Still, it's a preprint, and the prioritized genes need experimental confirmation."
+  },
+  {
+   "t": 83.56,
+   "s": "B",
+   "text": "The second paper, from the Huckins lab and also on medRxiv, is about premenstrual dysphoric disorder. The authors derived a phenotype score in adolescents and ran what they describe as the first multi-ancestry GWAS of it."
+  },
+  {
+   "t": 99.48,
+   "s": "A",
+   "text": "They then used PrediXcan to impute expression across 52 tissues and cell types, and found nine significant gene-tissue associations. From those results they point to three genetics-informed drug repurposing candidates."
+  },
+  {
+   "t": 113.95,
+   "s": "B",
+   "text": "The multi-ancestry design is welcome. But the phenotype is a derived score in an adolescent population, so I'd want to see replication in independent samples before taking the repurposing candidates seriously."
+  },
+  {
+   "t": 128.28,
+   "s": "A",
+   "text": "Taken together, the two studies show that expression imputation turns up genes quickly, and the ADHD study shows how much extra filtering it takes before you can trust them."
+  },
+  {
+   "t": 139.31,
+   "s": "B",
+   "text": "The takeaway: imputed expression is a fast way to nominate genes, but colocalization, fine-mapping and replication are what make them believable."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "An integrated multi-omic study of attention-deficit/hyperactivity disorder across brain regions, cell types, and protein in the adult and prenatal brain",
+     "authors": "S. Abrishamcar et al.",
+     "source": "medRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.21.26371166",
+     "start": 18.1
+    },
+    {
+     "title": "Identification of novel genomic risk loci in premenstrual dysphoric disorder via transcriptomic imputation in a multi-ancestral adolescent population",
+     "authors": "K. J. A. Johnston et al.",
+     "source": "medRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.21.26371118",
+     "start": 83.6
+    }
+   ]
+  }
+ ]
+}

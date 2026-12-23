@@ -1,0 +1,93 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "0a4bb1df-a248-316c-84e1-c5fa38798409"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2026-12-23",
+ "title": "Methylation risk prediction · Wednesday, December 23",
+ "seconds": 117.7,
+ "drive": "https://drive.google.com/open?id=1WojbigpEWc06094z8N5IZW-8HXICUZn4",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Wednesday, December 23."
+  },
+  {
+   "t": 7.33,
+   "s": "A",
+   "text": "Let's turn to methylation risk prediction, with one paper today."
+  },
+  {
+   "t": 11.52,
+   "s": "B",
+   "text": "It's from the Gómez-Cabrero lab, published in JHEP Reports. The question is whether blood DNA methylation can predict what happens to patients after an acute decompensation of cirrhosis."
+  },
+  {
+   "t": 24.84,
+   "s": "A",
+   "text": "That's a clinically important moment, because some of these patients go on to acute-on-chronic liver failure, death or transplant. What data did they use?"
+  },
+  {
+   "t": 34.17,
+   "s": "B",
+   "text": "They used EPIC methylation arrays in two cohorts. The discovery cohort was the European PREDICT study, with six hundred twenty-three patients, and the second was the Latin American ACLARA cohort, with one hundred eighty-nine."
+  },
+  {
+   "t": 49.67,
+   "s": "A",
+   "text": "So there are two different ancestries and health systems, which is a plus. What did they find?"
+  },
+  {
+   "t": 54.88,
+   "s": "B",
+   "text": "Age acceleration from epigenetic clocks gave a modest improvement over clinical prediction of ninety-day mortality. That improvement was only nominally significant."
+  },
+  {
+   "t": 67.12,
+   "s": "A",
+   "text": "And at the level of individual CpGs?"
+  },
+  {
+   "t": 70.09,
+   "s": "B",
+   "text": "The associations with progression to acute-on-chronic liver failure, death or transplant were also only nominal. Seventy-eight CpGs came up in both cohorts."
+  },
+  {
+   "t": 81.53,
+   "s": "A",
+   "text": "So we should read this carefully. Nominal significance across hundreds of thousands of sites is weak evidence, and the second cohort is fairly small, so those seventy-eight shared CpGs are a lead to follow up rather than a validated signature."
+  },
+  {
+   "t": 96.9,
+   "s": "B",
+   "text": "Agreed. The clock result is the most usable part, but the gain was modest, so it doesn't replace clinical scores."
+  },
+  {
+   "t": 105.29,
+   "s": "A",
+   "text": "The takeaway: blood methylation may add a little to risk prediction in decompensated cirrhosis, but the signal is weak so far and needs larger, well-powered replication."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Epigenetic Signatures of Acute Decompensation in Cirrhosis: DNA Methylation and Disease Progression",
+     "authors": "E Huergo et al.",
+     "source": "JHEP Reports",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.jhepr.2026.102143",
+     "start": 11.5
+    }
+   ]
+  }
+ ]
+}

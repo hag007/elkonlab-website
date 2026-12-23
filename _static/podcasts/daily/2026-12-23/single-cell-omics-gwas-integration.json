@@ -1,0 +1,93 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "310a034e-4dd6-37a2-9ecc-5d36fdf6cc2d"
+ ],
+ "topic": "Single-cell omics & GWAS integration",
+ "slug": "single-cell-omics-gwas-integration",
+ "date": "2026-12-23",
+ "title": "Single-cell omics & GWAS integration · Wednesday, December 23",
+ "seconds": 106.3,
+ "drive": "https://drive.google.com/open?id=1wM3SJG3uzYiSApYr0DpIJeyM2vUd6QV_",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Single-cell omics & GWAS integration, for Wednesday, December 23."
+  },
+  {
+   "t": 8.35,
+   "s": "A",
+   "text": "Let's turn to single-cell omics and GWAS integration, with one new preprint today."
+  },
+  {
+   "t": 13.73,
+   "s": "B",
+   "text": "It's from the Huang lab, on Research Square. The question is which ovarian cell types carry the genetic risk for age at natural menopause."
+  },
+  {
+   "t": 23.3,
+   "s": "A",
+   "text": "They used mouse single-cell ATAC-seq from twenty-two tissues plus human GTEx expression, and tested where menopause-timing heritability is enriched. What turned up?"
+  },
+  {
+   "t": 34.23,
+   "s": "B",
+   "text": "Granulosa-cell open chromatin was strongly enriched. That makes sense, since granulosa cells support the follicles whose depletion drives menopause."
+  },
+  {
+   "t": 44.33,
+   "s": "A",
+   "text": "The title mentions chromatin aging, though. Did peaks that change with age add anything?"
+  },
+  {
+   "t": 49.44,
+   "s": "B",
+   "text": "They seemed to at first, but that didn't hold up in a power-matched check. The solid result is the cell type, not the aging peaks."
+  },
+  {
+   "t": 57.79,
+   "s": "A",
+   "text": "Good that they reported it. Then a pipeline combining TWAS, colocalization and SMR ranked candidate genes."
+  },
+  {
+   "t": 65.58,
+   "s": "B",
+   "text": "POLG and NBR1 came out on top, then UIMC1 and PRIM1, fitting the genome-maintenance theme in the title."
+  },
+  {
+   "t": 74.25,
+   "s": "A",
+   "text": "Some caveats. The chromatin maps are from mouse, matched to human genetic signals. And it's a preprint without a full abstract, so we can't judge GWAS sample size or ancestry."
+  },
+  {
+   "t": 85.42,
+   "s": "B",
+   "text": "Also, agreement across three methods gives you candidate genes to prioritize, not causal genes. They still need functional follow-up."
+  },
+  {
+   "t": 95.07,
+   "s": "A",
+   "text": "The takeaway: granulosa cells look like the key cell type for menopause-timing genetics, while the extra aging-chromatin signal didn't survive a fair test."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Single-cell omics & GWAS integration",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/single-cell-omics-gwas-integration/papers.html",
+   "papers": [
+    {
+     "title": "Granulosa-cell chromatin aging concentrates menopause-timing heritability and nominates genome-maintenance candidate genes",
+     "authors": "Lianqing Huang",
+     "source": "Research Square",
+     "date": "2026-12-22",
+     "url": "https://doi.org/10.21203/rs.3.rs-12186995/v1",
+     "start": 13.7
+    }
+   ]
+  }
+ ]
+}
