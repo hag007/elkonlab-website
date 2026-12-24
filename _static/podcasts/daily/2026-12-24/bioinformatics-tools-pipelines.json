@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "115982dd-84cb-3f99-b548-87237fb2fff5",
+  "fecfe736-1b77-3483-b547-cfef64d8d90b"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-24",
+ "title": "Bioinformatics tools & pipelines · Thursday, December 24",
+ "seconds": 151.8,
+ "drive": "https://drive.google.com/open?id=1E5NBRTlOYe4znpkgC4ZIGxHZqphAB8bl",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Thursday, December 24."
+  },
+  {
+   "t": 8.23,
+   "s": "A",
+   "text": "Let's turn to bioinformatics tools and pipelines, with two papers from Nucleic Acids Research about the resources we all lean on."
+  },
+  {
+   "t": 16.99,
+   "s": "B",
+   "text": "The first is KRAKEN, from the Rappaport lab. The problem is that biomedical knowledge is scattered across many graphs and databases, so linking a metabolite to a gene to a trait takes a lot of manual stitching."
+  },
+  {
+   "t": 31.24,
+   "s": "A",
+   "text": "The authors combine three large knowledge graphs, Translator KG, RTX-KG2 and ROBOKOP, with multiomic and wellness sources such as RefMet, LIPID MAPS and the PGS Catalog. The result has about 26 million nodes and 121 million edges, and it follows the Biolink standard."
+  },
+  {
+   "t": 51.82,
+   "s": "B",
+   "text": "What I like is the practical side. The build system is modular and can regenerate the whole graph in under 48 gigabytes of memory. There is also a free web interface, a REST API, and a server that lets language model agents query it."
+  },
+  {
+   "t": 68.79,
+   "s": "A",
+   "text": "It supports multi-hop reasoning, subgraph extraction, search and enrichment. For statistical genetics, having the PGS Catalog in there is appealing, because polygenic scores sit alongside molecular data."
+  },
+  {
+   "t": 82.36,
+   "s": "B",
+   "text": "One caution from me: a path through a graph is a hypothesis, not evidence of causality. That's where the provenance tracking in the title matters, since you want to check where each edge came from. We only had a summary to work from, so we can't comment on benchmarks."
+  },
+  {
+   "t": 99.38,
+   "s": "A",
+   "text": "The second paper, from the Fernández lab, is the editorial for the journal's 2027 database issue. It covers 201 papers, including 84 new databases and 107 updates, among them KEGG, InterPro and PubChem."
+  },
+  {
+   "t": 115.55,
+   "s": "B",
+   "text": "The journal's online collection now lists 2,036 resources. The authors added 113 and removed 336 dead links, so this year's cleanup outpaced the additions. They also look at trends over 15 years."
+  },
+  {
+   "t": 132.03,
+   "s": "A",
+   "text": "That bears directly on KRAKEN, because an integrated graph depends on its sources staying alive. It's a good reason to record versions and keep local copies in our own pipelines."
+  },
+  {
+   "t": 142.84,
+   "s": "B",
+   "text": "The takeaway: integration makes public data more useful, but only provenance and steady maintenance keep it trustworthy."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "KRAKEN: a provenance-tracked knowledge graph for multiomic and wellness research",
+     "authors": "A K Glen et al.",
+     "source": "Nucleic Acids Research",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/nar/gkag1113",
+     "start": 17.0
+    },
+    {
+     "title": "The 2027 Nucleic Acids Research database issue and the online molecular biology database collection",
+     "authors": "D J Rigden and X M Fernández",
+     "source": "Nucleic Acids Research",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/nar/gkag1382",
+     "start": 99.4
+    }
+   ]
+  }
+ ]
+}

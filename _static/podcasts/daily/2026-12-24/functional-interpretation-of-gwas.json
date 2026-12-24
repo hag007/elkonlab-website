@@ -1,0 +1,111 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "56bcc72d-12d9-3d28-b265-1a0f12cce1d1",
+  "cb0633c7-bc42-3439-ae0a-a8b5e9fef28c",
+  "fdd8b5b7-8c21-36ce-9fe7-714b919b6fa7"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-24",
+ "title": "Functional interpretation of GWAS · Thursday, December 24",
+ "seconds": 159.8,
+ "drive": "https://drive.google.com/open?id=1r_0GOkNvHFRu5FXj-x_apMCMv30P-A1m",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Thursday, December 24."
+  },
+  {
+   "t": 8.14,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS. Three papers today, all asking where risk variants act, and the first one is a null result."
+  },
+  {
+   "t": 17.02,
+   "s": "B",
+   "text": "It's a Research Square preprint from the Enciso lab. The question: does the heritability of anxiety severity concentrate in genes specific to microglia and perivascular macrophages?"
+  },
+  {
+   "t": 30.05,
+   "s": "A",
+   "text": "It doesn't. The result was null in two human brain atlases and in mouse, while an Alzheimer's disease positive control worked, so the pipeline can detect an enrichment when there is one."
+  },
+  {
+   "t": 41.87,
+   "s": "B",
+   "text": "Exploratory analyses of anxiety, depression, irritability and PTSD gave a mainly neuronal signal. Still, this null doesn't rule out immune involvement. It only says common-variant heritability isn't detectably concentrated in those genes."
+  },
+  {
+   "t": 59.8,
+   "s": "A",
+   "text": "The second paper moves to the airway. It's from the Bønnelykke lab, in Allergy, and asks which genes drive susceptibility to colds in the first three years of life."
+  },
+  {
+   "t": 69.58,
+   "s": "B",
+   "text": "They ran a GWAS in 18,327 Norwegian children and found four loci: CDHR3, OAS1, GSDMB and TBC1D1. Only CDHR3 and OAS1 replicated, so I'd hold the other two more loosely."
+  },
+  {
+   "t": 89.6,
+   "s": "A",
+   "text": "Expression analysis in nasal cells pointed to epithelial antiviral and inflammatory genes. A higher polygenic score for colds also went with more childhood asthma. That suggests shared biology, but doesn't prove colds cause asthma."
+  },
+  {
+   "t": 104.78,
+   "s": "B",
+   "text": "The third is a method, LCSR, in a medRxiv preprint from the Tian lab. It traces each fine-mapped signal through variants and genes to spatial locations in tissue."
+  },
+  {
+   "t": 117.03,
+   "s": "A",
+   "text": "On a mouse embryo section, it recovered 35 to 39 percent of expected core tissues across 58 traits. The existing method gsMap got about 20 percent, at similar false-positive rates. That's better, but most expected tissues are still missed."
+  },
+  {
+   "t": 133.76,
+   "s": "B",
+   "text": "In mouse brain, it linked depression and schizophrenia to neurons, which fits the first paper. Human genetic analyses supported candidates such as SDK1, DPYD and FURIN. The caveat is that the spatial maps come from mouse."
+  },
+  {
+   "t": 149.58,
+   "s": "A",
+   "text": "The takeaway: cell-type claims are most convincing when they come with positive controls, replication and an honest account of what the method misses."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Cell-type heritability enrichment in GWAS phenotypes mapped onto negative valence RDoC constructs: a stratified LD score regression analysis",
+     "authors": "Gerardo Enciso",
+     "source": "Research Square",
+     "date": "2026-12-23",
+     "url": "https://doi.org/10.21203/rs.3.rs-12021082/v1",
+     "start": 17.0
+    },
+    {
+     "title": "Genetic Susceptibility to Early-Life Common Colds and Its Link to Childhood Asthma",
+     "authors": "Yang Luo et al.",
+     "source": "Allergy",
+     "date": "2026",
+     "url": "https://doi.org/10.1111/all.70595",
+     "start": 59.8
+    },
+    {
+     "title": "Conservation-constrained spatial routing of genetic signals to trait-relevant cells",
+     "authors": "B. Yang et al.",
+     "source": "medRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.21.26371183",
+     "start": 104.8
+    }
+   ]
+  }
+ ]
+}

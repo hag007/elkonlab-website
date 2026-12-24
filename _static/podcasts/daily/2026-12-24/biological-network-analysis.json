@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "ddad6a96-515e-3597-aadb-ecf4ffb1c8a0"
+ ],
+ "topic": "Biological network analysis",
+ "slug": "biological-network-analysis",
+ "date": "2026-12-24",
+ "title": "Biological network analysis · Thursday, December 24",
+ "seconds": 102.0,
+ "drive": "https://drive.google.com/open?id=1u1PDPe_TmtRX_W41icZ1yN8bQge-Kz5A",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Biological network analysis, for Thursday, December 24."
+  },
+  {
+   "t": 7.95,
+   "s": "A",
+   "text": "Let's turn to Biological network analysis. There is one new paper, an arXiv preprint from the d'Adamo lab, and it asks how to measure the burden of hypomorphic variants, those that reduce gene function, in small rare-disease cohorts."
+  },
+  {
+   "t": 23.08,
+   "s": "B",
+   "text": "The difficulty is that such cohorts often lean on public controls. Here, unaffected parents differed from those controls as much as the patients did, so an apparent excess in patients can't simply be read as disease signal."
+  },
+  {
+   "t": 37.88,
+   "s": "A",
+   "text": "So the authors work at two levels. A Bayesian hurdle model estimates gene-level burden, and candidate genes must also have support from within the families."
+  },
+  {
+   "t": 47.59,
+   "s": "B",
+   "text": "The network enters as a prior. Genes linked in a STRING-derived network can share information about baseline burden, and the data determine how much the network actually helps."
+  },
+  {
+   "t": 59.33,
+   "s": "A",
+   "text": "They applied it to paediatric cholestasis, with 49 probands and a 621-gene network. Only one gene, ATP7B, passed both levels."
+  },
+  {
+   "t": 69.58,
+   "s": "B",
+   "text": "And the network's contribution was modest. It gave some gain for carrier status, but that didn't meet the authors' own criterion for network support, and it's good to see that reported plainly."
+  },
+  {
+   "t": 81.67,
+   "s": "A",
+   "text": "I'd keep the scale in mind too. This is a single small cohort and a preprint, and we're working from a summary, so the ATP7B result needs replication."
+  },
+  {
+   "t": 91.59,
+   "s": "B",
+   "text": "The takeaway: let the data decide how much a network prior helps, and check external-control signals against evidence from within the families."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Biological network analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/biological-network-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Gene-level burden of hypomorphic variation in rare-disease cohorts with external controls: a Bayesian hurdle model with calibrated within-cohort evidence",
+     "authors": "Paolo Dalena et al.",
+     "source": "arXiv",
+     "date": "2026",
+     "url": "https://doi.org/10.48550/arxiv.2612.37668",
+     "start": 8.0
+    }
+   ]
+  }
+ ]
+}

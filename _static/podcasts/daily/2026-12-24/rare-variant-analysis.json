@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "1476aeb9-bba8-3564-a58e-4a0b44e1a9f1"
+ ],
+ "topic": "Rare variant analysis",
+ "slug": "rare-variant-analysis",
+ "date": "2026-12-24",
+ "title": "Rare variant analysis · Thursday, December 24",
+ "seconds": 109.2,
+ "drive": "https://drive.google.com/open?id=1YMiBH9-9NkpJ2hmVVHzh6X5NCtFKOURn",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Rare variant analysis, for Thursday, December 24."
+  },
+  {
+   "t": 7.2,
+   "s": "A",
+   "text": "Let's turn to Rare variant analysis. Today we have one paper, from the Aragam lab, published in Circulation. It asks why some people with coronary artery disease go on to develop ischemic cardiomyopathy while others don't."
+  },
+  {
+   "t": 21.33,
+   "s": "B",
+   "text": "The idea is that inherited susceptibility to heart-muscle dysfunction might be part of the answer. So the authors tested rare variants in established dilated cardiomyopathy genes, mostly truncating variants in TTN, alongside a polygenic score."
+  },
+  {
+   "t": 39.37,
+   "s": "A",
+   "text": "The scale is impressive. They combined UK Biobank, Mass General Brigham Biobank, All of Us and the Million Veteran Program, with about 776,000 sequenced participants."
+  },
+  {
+   "t": 51.94,
+   "s": "B",
+   "text": "Rare-variant carriers had about 3.4-fold higher odds of ischemic cardiomyopathy. Among people who already had coronary disease, carriers had a 2.4-fold higher hazard of new left ventricular dysfunction. The polygenic score had smaller effects."
+  },
+  {
+   "t": 70.02,
+   "s": "A",
+   "text": "That second result matters most to me, because it looks at progression within patients. It suggests that a cardiomyopathy usually blamed on blocked arteries can also have a genetic muscle component."
+  },
+  {
+   "t": 81.8,
+   "s": "B",
+   "text": "Some caution, though. We only had a short summary, not the full abstract, so check the paper for carrier counts, confidence intervals and results by ancestry. And with mostly TTN variants, the estimate may not apply equally to every gene."
+  },
+  {
+   "t": 98.41,
+   "s": "A",
+   "text": "The takeaway: in coronary artery disease, rare variants in cardiomyopathy genes may help flag who is at higher risk of a failing heart muscle."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Rare variant analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/rare-variant-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Genetic Risk and Progression From Coronary Artery Disease to Ischemic Cardiomyopathy",
+     "authors": "Kelvin Supriami et al.",
+     "source": "Circulation",
+     "date": "2026",
+     "url": "https://doi.org/10.1161/circulationaha.126.081681",
+     "start": 7.2
+    }
+   ]
+  }
+ ]
+}

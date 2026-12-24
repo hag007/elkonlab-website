@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "3ea8ccd7-ec30-3b10-8277-d361dc3c1135"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2026-12-24",
+ "title": "Methylation risk prediction · Thursday, December 24",
+ "seconds": 107.9,
+ "drive": "https://drive.google.com/open?id=1UF1PzlolTUujujVU-O2UK8QvzyJoGStX",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Thursday, December 24."
+  },
+  {
+   "t": 7.44,
+   "s": "A",
+   "text": "Let's turn to Methylation risk prediction. There is one new paper today, from the Grieger lab, in the Journal of Developmental Origins of Health and Disease."
+  },
+  {
+   "t": 17.05,
+   "s": "B",
+   "text": "It asks whether perinatal factors can predict metabolic syndrome in young adults at age 22, and whether biological ageing markers add anything. The data come from the Raine Study, with 752 participants."
+  },
+  {
+   "t": 32.37,
+   "s": "A",
+   "text": "The authors used LASSO to select the perinatal predictors. That model reached an area under the curve of 0.74, which is moderate discrimination from exposures around birth, two decades before the outcome."
+  },
+  {
+   "t": 45.91,
+   "s": "B",
+   "text": "Then comes the methylation part. In the 664 participants with ageing markers, they added DunedinPACE, Hannum age acceleration, or telomere length. The area under the curve was 0.72 to 0.73, against 0.72 without them, so it barely moved."
+  },
+  {
+   "t": 67.38,
+   "s": "A",
+   "text": "That is a useful near-null result. Still, these are general ageing measures, not methylation scores trained on metabolic syndrome, so it doesn't rule out methylation as a predictor here."
+  },
+  {
+   "t": 78.33,
+   "s": "B",
+   "text": "The main caution is validation. It was internal only, in a single cohort of modest size, so we don't know how the model performs in other populations. We also only had a summary to work from, so check the full paper for the selected predictors and calibration."
+  },
+  {
+   "t": 95.83,
+   "s": "A",
+   "text": "The takeaway: in this cohort, perinatal factors carried a moderate signal for early metabolic syndrome, and biological ageing markers added almost nothing on top."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Perinatal exposures and biological ageing markers to predict metabolic syndrome in young adults at age 22; development, validation, and clinical utility of a prediction model",
+     "authors": "Eskedar Getie Mekonnen et al.",
+     "source": "Journal of Developmental Origins of Health and Disease",
+     "date": "2026",
+     "url": "https://doi.org/10.1017/s2040174426101093",
+     "start": 7.4
+    }
+   ]
+  }
+ ]
+}
