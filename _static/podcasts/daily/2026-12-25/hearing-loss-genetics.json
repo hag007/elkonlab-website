@@ -1,0 +1,106 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "65f28e1a-acb3-3398-a266-614e7e2f354b",
+  "6cd303a8-e630-3510-8697-f75d2798b46a",
+  "cf528710-b227-3e84-a926-bd7fa5d54e67"
+ ],
+ "topic": "Hearing loss genetics",
+ "slug": "hearing-loss-genetics",
+ "date": "2026-12-25",
+ "title": "Hearing loss genetics · Friday, December 25",
+ "seconds": 161.7,
+ "drive": "https://drive.google.com/open?id=162erKPXQNORpDoBGK88fIRYxkZ-Ev8L2",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Hearing loss genetics, for Friday, December 25."
+  },
+  {
+   "t": 7.03,
+   "s": "A",
+   "text": "Let's turn to Hearing loss genetics. We have three papers: one rat transcriptomics study and two reviews."
+  },
+  {
+   "t": 13.5,
+   "s": "B",
+   "text": "The rat study is from the Gongga lab, in High Altitude Medicine and Biology. It asks how the cochlea adjusts to low oxygen at altitude, and whether long noncoding RNAs are involved. Rats were moved from about 500 meters to 3,700 meters, and the authors tracked hearing thresholds alongside cochlear RNA."
+  },
+  {
+   "t": 37.32,
+   "s": "A",
+   "text": "Thresholds rose after the move, so hearing got worse. But at 8 and 16 kilohertz they were lower at day 60 than at day 30, which suggests partial recovery. The noncoding RNA networks at both stages included the transcription factors Jun, Sox10 and Sp1."
+  },
+  {
+   "t": 54.82,
+   "s": "B",
+   "text": "I'd treat those networks as hypotheses. There were only five rats per group, the main gene lists used nominal p-values, and none of the predicted interactions were tested experimentally."
+  },
+  {
+   "t": 67.37,
+   "s": "A",
+   "text": "Much closer to patients is a review of gene therapy for hereditary hearing loss, from the Shu lab in Human Gene Therapy. It covers how inner-ear biology shapes vector design, local delivery and treatment strategy."
+  },
+  {
+   "t": 80.93,
+   "s": "B",
+   "text": "Deafness caused by the OTOF gene is furthest along, with clinical trials since 2022 showing that hearing can be restored. Work on other targets, such as GJB2, is starting to move toward the clinic. The main obstacles the authors see are the lack of standard delivery procedures and of shared criteria for clinical evaluation."
+  },
+  {
+   "t": 104.6,
+   "s": "A",
+   "text": "And without shared criteria, comparing results across trials is difficult. The third paper moves from single-gene deafness to a common risk allele. It's a review from the Llano lab, a preprint on Preprints dot org, asking whether APOE epsilon 4 harms hearing on its own."
+  },
+  {
+   "t": 121.48,
+   "s": "B",
+   "text": "That could partly explain why age-related hearing loss and dementia go together. But human studies of peripheral hearing conflict, and most mouse work uses Apoe knockouts, which model losing the protein, not carrying epsilon 4."
+  },
+  {
+   "t": 137.81,
+   "s": "A",
+   "text": "So the authors call the evidence insufficient. They propose altered lipid metabolism in cochlear supporting cells as a mechanism, and ask for longitudinal studies with allele dose, plus APOE knock-in mice."
+  },
+  {
+   "t": 150.7,
+   "s": "B",
+   "text": "The takeaway: gene therapy for OTOF deafness already has clinical support, while the altitude networks and the APOE link still need direct testing."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Hearing loss genetics",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/hearing-loss-genetics/papers.html",
+   "papers": [
+    {
+     "title": "LncRNA-Mediated Transcriptional Regulation in High-Altitude Hypobaric Hypoxia-Induced Hearing Acclimatization",
+     "authors": "Quzong Deji et al.",
+     "source": "High Altitude Medicine & Biology",
+     "date": "2026",
+     "url": "https://doi.org/10.1177/15578682261511787",
+     "start": 13.5
+    },
+    {
+     "title": "Frontiers in Gene Therapy for Hereditary Hearing Loss: From Basic Research to Clinical Breakthroughs",
+     "authors": "Shangxuan Cai et al.",
+     "source": "Human Gene Therapy",
+     "date": "2026",
+     "url": "https://doi.org/10.1177/10430342261515323",
+     "start": 67.4
+    },
+    {
+     "title": "Apolipoprotein E ε4 and the Aging Auditory System",
+     "authors": "Yuan J F Cai et al.",
+     "source": "Preprints.org",
+     "date": "2026-12-23",
+     "url": "https://doi.org/10.20944/preprints202612.2433.v1",
+     "start": 104.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "5a9a9d36-be2f-369b-986c-195ef6052aa1",
+  "81c46b6d-33f0-3e49-8f56-a7dab4ea4020",
+  "afa6d8cb-9630-31ba-998a-659bf877fcd4",
+  "c3387a76-a53d-3c3d-ae54-57742734ca25",
+  "f79f6025-7b23-3584-b154-29135d1e03e2"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-25",
+ "title": "Enhancers & 3D genome · Friday, December 25",
+ "seconds": 177.4,
+ "drive": "https://drive.google.com/open?id=1My8qfK--zFQmF2LG4HKSe7i2CGffrtpx",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Friday, December 25."
+  },
+  {
+   "t": 7.84,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome. The largest dataset today is a Research Square preprint from the Chen lab, asking how somatic structural variants change the regulation of nearby genes in cancer."
+  },
+  {
+   "t": 21.29,
+   "s": "B",
+   "text": "The scale stands out: 9,736 tumors with whole genomes, plus RNA sequencing or methylation data. The authors look for expression changes linked to nearby breakpoints, independent of copy number."
+  },
+  {
+   "t": 37.28,
+   "s": "A",
+   "text": "They report over four times as many significant genes as earlier, smaller studies. Oncogenic genes tend to go up and tumor suppressors down, through moved or deleted enhancers and altered methylation at CpG islands or enhancers."
+  },
+  {
+   "t": 53.01,
+   "s": "B",
+   "text": "It's a useful catalog, but these are associations and it's not yet peer reviewed. I'd want functional follow-up before calling any single gene a driver."
+  },
+  {
+   "t": 63.62,
+   "s": "A",
+   "text": "The second paper also concerns cancer regulation, but earlier in the disease. In Science Translational Medicine, the Velculescu lab profiled chromatin accessibility and genomes in 44 patient-derived colorectal organoids, from healthy, adenoma and cancer tissue."
+  },
+  {
+   "t": 81.91,
+   "s": "B",
+   "text": "And 93 percent of the accessibility changes seen during cancer development were already present in adenomas. Seven transcription factors explained most of the variation."
+  },
+  {
+   "t": 93.78,
+   "s": "A",
+   "text": "They then looked at cell-free DNA from 584 people, where fragmentation reflected tissue-specific accessible regions. That suggests a way to read tumor chromatin from blood, though 44 organoids is a modest number, and culture may not fully mirror tissue."
+  },
+  {
+   "t": 111.54,
+   "s": "B",
+   "text": "Next, a methods paper for anyone with single-cell ATAC data. In Cell Systems, the Pollard lab benchmarked three leading footprinting tools, which infer where transcription factors are bound."
+  },
+  {
+   "t": 124.28,
+   "s": "A",
+   "text": "The tools reproduced each other's calls only to a limited degree, and read coverage at the peak best predicted stable footprints. An ensemble model agreed better with ChIP-seq, so be wary of single-tool calls in low-coverage cell types."
+  },
+  {
+   "t": 139.78,
+   "s": "B",
+   "text": "Two more preprints, briefly. The Tsaniras lab reanalyzed fetal blood data and found weaker opening of B-cell enhancers in trisomy 21, though the evidence is purely computational."
+  },
+  {
+   "t": 153.23,
+   "s": "A",
+   "text": "And on arXiv, the Marenduzzo lab simulated chromatin as a polymer, and proposes that 3D contact networks could act as a physical memory of transcriptional states."
+  },
+  {
+   "t": 164.33,
+   "s": "B",
+   "text": "The takeaway: enhancer changes can appear early and matter widely in disease, but reading them reliably depends on coverage, careful tools and experimental follow-up."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "Comparative evaluation of genomic footprinting algorithms for predicting transcription factor binding sites in single-cell data",
+     "authors": "Amanda Everitt et al.",
+     "source": "Cell Systems",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.cels.2026.101814",
+     "start": 111.5
+    },
+    {
+     "title": "Somatic structural variation-mediated cis-regulatory alterations across 9,736 cancer whole genomes",
+     "authors": "Chad Creighton et al.",
+     "source": "Research Square",
+     "date": "2026-12-23",
+     "url": "https://doi.org/10.21203/rs.3.rs-9998866/v1",
+     "start": 7.8
+    },
+    {
+     "title": "Trisomy 21 impairs B-lineage transcription factor-enhancer priming in fetal haematopoiesis",
+     "authors": "Spyridon Champeris Tsaniras",
+     "source": "Research Square",
+     "date": "2026-12-23",
+     "url": "https://doi.org/10.21203/rs.3.rs-12201908/v1",
+     "start": 139.8
+    },
+    {
+     "title": "Bridging-Induced Phase Separation Creates a Physical Memory of Transcriptional States",
+     "authors": "Nishwal Gora et al.",
+     "source": "arXiv",
+     "date": "2026",
+     "url": "https://doi.org/10.48550/arxiv.2612.39118",
+     "start": 153.2
+    },
+    {
+     "title": "Chromatin landscapes and cell-free DNA fragmentation in colorectal cancer development",
+     "authors": "Nicholas A Vulpescu et al.",
+     "source": "Science Translational Medicine",
+     "date": "2026",
+     "url": "https://doi.org/10.1126/scitranslmed.aee0664",
+     "start": 63.6
+    }
+   ]
+  }
+ ]
+}

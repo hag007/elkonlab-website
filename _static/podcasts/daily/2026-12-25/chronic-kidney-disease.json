@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "7f1b217d-d38a-3b5c-a3f8-5983fe1c48c5"
+ ],
+ "topic": "Chronic Kidney Disease",
+ "slug": "chronic-kidney-disease",
+ "date": "2026-12-25",
+ "title": "Chronic Kidney Disease · Friday, December 25",
+ "seconds": 107.1,
+ "drive": "https://drive.google.com/open?id=1_CJfm6j9EGU4w-EMJJQaKIC24Ewi339w",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Chronic Kidney Disease, for Friday, December 25."
+  },
+  {
+   "t": 7.05,
+   "s": "A",
+   "text": "Let's turn to Chronic Kidney Disease. There is one new paper, from the Wu lab, in Ecotoxicology and Environmental Safety."
+  },
+  {
+   "t": 14.85,
+   "s": "B",
+   "text": "It asks a gene-environment question. Does variation in oxidative stress genes modify the link between melamine exposure, measured in urine, and kidney failure in people with early-stage disease?"
+  },
+  {
+   "t": 28.96,
+   "s": "A",
+   "text": "The design is a candidate-gene study. The authors looked at 48 SNPs in 20 oxidative stress genes, in 157 adults with early-stage chronic kidney disease. Of those, 24 progressed."
+  },
+  {
+   "t": 42.47,
+   "s": "B",
+   "text": "So the event count is the main constraint. Five SNPs were nominally associated with progression, but none survived correction for multiple testing."
+  },
+  {
+   "t": 52.35,
+   "s": "A",
+   "text": "There was also a hint of interaction. A variant in NOX4, rs957140, looked possibly protective when melamine exposure was high. But that signal rested on only two events, and the authors themselves call it exploratory."
+  },
+  {
+   "t": 69.32,
+   "s": "B",
+   "text": "With two events, moving a single patient could change the estimate substantially. We also only had a summary to work from, not the full abstract, so we can't comment on ancestry, follow-up time or any replication."
+  },
+  {
+   "t": 83.5,
+   "s": "A",
+   "text": "The question is still a sensible one, because an exposure can matter more in some genetic backgrounds than others. Testing that properly would take a much larger cohort with many more progression events, plus independent replication."
+  },
+  {
+   "t": 97.01,
+   "s": "B",
+   "text": "The takeaway: treat the NOX4 and melamine result as a hypothesis to test, not as evidence of a protective variant."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Chronic Kidney Disease",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/chronic-kidney-disease/papers.html",
+   "papers": [
+    {
+     "title": "Association between melamine exposure and oxidative stress-related genetic variants in adverse kidney outcomes in patients with early-stage chronic kidney disease",
+     "authors": "Wen-Chi Lee et al.",
+     "source": "Ecotoxicology and Environmental Safety",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.ecoenv.2026.121227",
+     "start": 7.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "2413dd4a-999c-346d-b523-17c1ff2990f3",
+  "888349d4-7533-38d2-92b5-93f87ce7f06e"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-25",
+ "title": "Functional interpretation of GWAS · Friday, December 25",
+ "seconds": 154.3,
+ "drive": "https://drive.google.com/open?id=1fGl_a-6L7jFeLLa7L0l3uU3Xl0fDmaG2",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Friday, December 25."
+  },
+  {
+   "t": 8.06,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS. We have two papers today, both trying to get from risk loci to the genes or cells behind them."
+  },
+  {
+   "t": 17.05,
+   "s": "B",
+   "text": "The first is from the Manning lab, in Diabetes. The question is which genes influence type 2 diabetes risk through their expression, rather than just changing alongside the disease."
+  },
+  {
+   "t": 29.33,
+   "s": "A",
+   "text": "The authors took 45 differentially expressed genes and ran two-sample Mendelian randomization. The instruments were expression QTLs from GTEx and from TIGER, which covers pancreatic islets, and the outcome data came from the DIAMANTE European GWAS."
+  },
+  {
+   "t": 46.68,
+   "s": "B",
+   "text": "The new candidate is SREBF1. Each one standard deviation rise in its blood expression was linked to a 6.8 to 14.8 percent lower risk of type 2 diabetes."
+  },
+  {
+   "t": 59.93,
+   "s": "A",
+   "text": "Two cautions there. That estimate is for expression in blood, which may not be the tissue where the gene acts. And expression instruments can mislead if the variant affects disease by another route, or is only in linkage with the causal one."
+  },
+  {
+   "t": 73.83,
+   "s": "B",
+   "text": "The outcome GWAS is also European, so transfer to other ancestries is an open question. The second paper does come from a different population. It's from the Du lab, in Genomics, Proteomics and Bioinformatics, and asks whether genetic risk for colorectal cancer differs by tumour location."
+  },
+  {
+   "t": 94.53,
+   "s": "A",
+   "text": "They ran a Chinese GWAS meta-analysis with 3,089 cases and 4,843 controls, and combined it with single-cell RNA sequencing. They report three new subsite-specific loci, near OVGP1, FAM19A5 and IGF2BP2."
+  },
+  {
+   "t": 112.87,
+   "s": "B",
+   "text": "At the cell level, the GWAS signal was most enriched in stromal cells. For left-sided tumours, fibroblasts expressing IGF2BP2 and COL11A1 stood out, with supporting immunofluorescence and spatial data."
+  },
+  {
+   "t": 129.94,
+   "s": "A",
+   "text": "That's a modest sample for a GWAS, and splitting by subsite leaves fewer cases per analysis. I'd want to see those loci replicated in larger cohorts and other ancestries."
+  },
+  {
+   "t": 140.94,
+   "s": "B",
+   "text": "The takeaway: expression and single-cell data can turn associations into specific hypotheses, but tissue, ancestry and replication decide how far to trust them."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Exploring Gene Expression Determinants of Type 2 Diabetes: The Causal Impact of SREBF1 Expression Revealed by Two-Sample Mendelian Randomization",
+     "authors": "Afshin Jamshidi et al.",
+     "source": "Diabetes",
+     "date": "2026",
+     "url": "https://doi.org/10.2337/db25-0932",
+     "start": 17.1
+    },
+    {
+     "title": "Distinct Genetic Architecture of Colorectal Cancer Across Anatomical Subsites",
+     "authors": "Junyi Xin et al.",
+     "source": "Genomics, Proteomics & Bioinformatics",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/gpbjnl/qzag126",
+     "start": 73.8
+    }
+   ]
+  }
+ ]
+}

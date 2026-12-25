@@ -1,0 +1,111 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "419a88c7-e7d0-3402-a412-b91321d4bcd2",
+  "6048d0ef-b43e-3b5e-8e2e-898767b3d292",
+  "dc2b1e7d-cb50-38b1-bffc-34294649b550"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-25",
+ "title": "Bioinformatics tools & pipelines · Friday, December 25",
+ "seconds": 164.9,
+ "drive": "https://drive.google.com/open?id=1Vd-1jnK6i9dJfpmjYX3s_aNjEdg9ZPrK",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Friday, December 25."
+  },
+  {
+   "t": 8.14,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines, with three new resources, starting with a preprint on tiny exons that go missing."
+  },
+  {
+   "t": 16.72,
+   "s": "B",
+   "text": "This is MEXverify, from the Choi lab, posted on Research Square. If a gene model misses a very short exon, the protein can look as if it lost a domain, and the gene ends up in the wrong subfamily."
+  },
+  {
+   "t": 31.03,
+   "s": "A",
+   "text": "So an apparent evolutionary loss may just be an annotation error. How does the tool tell the difference?"
+  },
+  {
+   "t": 37.07,
+   "s": "B",
+   "text": "It compares gene families across species, searches the genome itself for the missing exon, and writes a repaired gene model. Across nine plant species, it confirmed 34 missing exons in transcription factor annotations."
+  },
+  {
+   "t": 52.74,
+   "s": "A",
+   "text": "And public RNA-seq supported 25 of those 34 as annotation errors. The other nine need more caution, since a lack of support could simply mean the gene wasn't expressed in the available samples. It's also a preprint, and the evidence is limited to plant transcription factors."
+  },
+  {
+   "t": 70.16,
+   "s": "B",
+   "text": "From repairing annotations to standardizing an analysis. The Soul lab has a protocol in STAR Protocols for NanoString GeoMx whole-transcriptome spatial data, demonstrated on pancreatic ductal adenocarcinoma."
+  },
+  {
+   "t": 86.74,
+   "s": "A",
+   "text": "It runs from metadata curation and quality control through normalization, differential expression and pathway enrichment, with optional spatial deconvolution. The settings for each stage sit in YAML headers, so the workflow can be reused on other GeoMx cohorts."
+  },
+  {
+   "t": 103.75,
+   "s": "B",
+   "text": "That makes the choices visible, but not automatically right. Thresholds that suit pancreatic tumors should be checked again in another tissue. And this is a protocol, so read it as a guide rather than as new biological findings."
+  },
+  {
+   "t": 118.93,
+   "s": "A",
+   "text": "The third paper shares that focus on reusable workflows. Step-mothur, from the Williams-Newkirk lab in Microbiology Resource Announcements, is a Nextflow pipeline from the US CDC for highly multiplexed amplicon sequencing."
+  },
+  {
+   "t": 134.21,
+   "s": "B",
+   "text": "It handles primer removal, merging, filtering, dereplication and denoising, then outputs representative sequences and summary reports. Code and test data are on Zenodo, but the abstract gives no benchmark numbers, so try it on samples of known composition first."
+  },
+  {
+   "t": 153.53,
+   "s": "A",
+   "text": "The takeaway: errors in annotation and early processing carry through to the biology we report, so those steps deserve to be explicit, reusable and checked."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "MEXverify: genome-level detection of missing microexons in plant transcription factor annotations",
+     "authors": "Hyeon Ho Choi",
+     "source": "Research Square",
+     "date": "2026-12-23",
+     "url": "https://doi.org/10.21203/rs.3.rs-12212612/v1",
+     "start": 16.7
+    },
+    {
+     "title": "Protocol for a NanoString GeoMx analysis pipeline for differential expression and pathway analysis in pancreatic ductal adenocarcinoma",
+     "authors": "Matthew Thompson et al.",
+     "source": "STAR Protocols",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.xpro.2026.105071",
+     "start": 70.2
+    },
+    {
+     "title": "Step-mothur: a Nextflow pipeline for quality control of highly multiplexed amplicon sequencing data",
+     "authors": "Jin Rong et al.",
+     "source": "Microbiology Resource Announcements",
+     "date": "2026",
+     "url": "https://doi.org/10.1128/mra.00982-26",
+     "start": 118.9
+    }
+   ]
+  }
+ ]
+}
