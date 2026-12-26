@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "ac727d08-1923-3058-a10c-69170fc66b80"
+ ],
+ "topic": "Rare variant analysis",
+ "slug": "rare-variant-analysis",
+ "date": "2026-12-26",
+ "title": "Rare variant analysis · Saturday, December 26",
+ "seconds": 102.9,
+ "drive": "https://drive.google.com/open?id=1diJEhnD9Ko9DmQODw1KmUQEWWPCyn_Km",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Rare variant analysis, for Saturday, December 26."
+  },
+  {
+   "t": 7.24,
+   "s": "A",
+   "text": "Let's turn to rare variant analysis, where we have one new paper, on iron overload in sickle cell disease."
+  },
+  {
+   "t": 14.29,
+   "s": "B",
+   "text": "It's a preprint on Research Square from the Nekhai lab. The question is which genetic variants contribute to serum ferritin levels and iron overload in people with sickle cell disease."
+  },
+  {
+   "t": 26.56,
+   "s": "A",
+   "text": "The data are whole genomes from four TOPMed cohorts, 4,003 people in total. The authors combined a standard genome-wide association study with gene-based tests and SKAT-O, which pools rare variants and copes with effects that differ in direction."
+  },
+  {
+   "t": 43.13,
+   "s": "B",
+   "text": "They report 38 loci, 37 of them new. But only 19 of those new loci are described as reaching genome-wide significance, so the rest need to be read as more tentative."
+  },
+  {
+   "t": 56.26,
+   "s": "A",
+   "text": "On the rare-variant side, SKAT-O pointed to three genes, SLC35C1, MMP9 and TGM3. That signal came from the HbSS subgroup, so it rests on only part of the sample."
+  },
+  {
+   "t": 69.62,
+   "s": "B",
+   "text": "And about four thousand people is modest for rare variants. That many new loci at this size makes me want to see independent replication. We only had a short summary, so we can't say whether that was done, or how factors like transfusion history were handled."
+  },
+  {
+   "t": 86.59,
+   "s": "A",
+   "text": "That matters, because transfusions themselves raise ferritin."
+  },
+  {
+   "t": 90.27,
+   "s": "B",
+   "text": "The takeaway: whole-genome data in sickle cell disease is yielding interesting candidates for iron overload, but they remain candidates until they are replicated."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Rare variant analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/rare-variant-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Genetic Variants Associated with Ferritin and Iron Overload in Sickle Cell Disease Across TOPMed Cohorts",
+     "authors": "Fayuan Wen et al.",
+     "source": "Research Square",
+     "date": "2026-12-25",
+     "url": "https://doi.org/10.21203/rs.3.rs-12141170/v1",
+     "start": 14.3
+    }
+   ]
+  }
+ ]
+}

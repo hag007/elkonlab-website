@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "b82cc651-7cee-32ee-98ed-2328b239301d"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-26",
+ "title": "Enhancers & 3D genome · Saturday, December 26",
+ "seconds": 108.7,
+ "drive": "https://drive.google.com/open?id=1mOZrJy8ScQ55pUWUhWGIj1o43HS5c3Sv",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Saturday, December 26."
+  },
+  {
+   "t": 7.86,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome. There is one new paper today, a developmental atlas from the Tan lab, published in Developmental Cell."
+  },
+  {
+   "t": 17.19,
+   "s": "B",
+   "text": "The question is how gene regulation unfolds while primate organs form. Those stages are very hard to study in human embryos, so the authors turned to the cynomolgus monkey, covering early to late organogenesis."
+  },
+  {
+   "t": 32.86,
+   "s": "A",
+   "text": "They combine single-cell RNA sequencing with single-cell ATAC-seq, so you get expression alongside chromatin accessibility. From that they map lineage trajectories and the main transcription factor networks in brain, macrophage and trophoblast development."
+  },
+  {
+   "t": 49.38,
+   "s": "B",
+   "text": "They also compare with human, and find both shared and species-specific features. That matters for anyone using the monkey as a stand-in, because some of the regulation will not carry over."
+  },
+  {
+   "t": 61.91,
+   "s": "A",
+   "text": "For our field, the useful step is that they match developmental disorder genes and disease-associated variants to embryonic cell types. That can suggest where and when a noncoding variant might act."
+  },
+  {
+   "t": 73.93,
+   "s": "B",
+   "text": "It is still a hypothesis, though. Accessible chromatin marks a candidate regulatory element, but it does not prove enhancer activity or identify the target gene."
+  },
+  {
+   "t": 85.74,
+   "s": "A",
+   "text": "We should also say that we only had a short summary, not the abstract. So check the paper itself for the number of embryos, the exact stages, and how the variants were mapped across species."
+  },
+  {
+   "t": 96.77,
+   "s": "B",
+   "text": "The takeaway: this atlas offers a primate reference for linking disease variants to embryonic cell types, as long as the species differences are kept in view."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "The single-cell transcriptomic and chromatin accessibility landscape of primate organogenesis in cynomolgus monkey",
+     "authors": "Zihao Li et al.",
+     "source": "Developmental Cell",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.devcel.2026.12.002",
+     "start": 7.9
+    }
+   ]
+  }
+ ]
+}

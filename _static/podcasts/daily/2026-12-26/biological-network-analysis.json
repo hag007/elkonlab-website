@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "b6677709-8f67-3fdc-9b0e-0afda6304535"
+ ],
+ "topic": "Biological network analysis",
+ "slug": "biological-network-analysis",
+ "date": "2026-12-26",
+ "title": "Biological network analysis · Saturday, December 26",
+ "seconds": 106.3,
+ "drive": "https://drive.google.com/open?id=1ERTGGekUa-lxc11u0aTLVdAZfM6f9qvc",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Biological network analysis, for Saturday, December 26."
+  },
+  {
+   "t": 7.93,
+   "s": "A",
+   "text": "Let's turn to Biological network analysis. We have one paper today, from the Huang lab, published in Bioinformatics. It presents a graph framework called Deep-GLOC."
+  },
+  {
+   "t": 18.03,
+   "s": "B",
+   "text": "The question is a practical one. Cholesterol genes are usually scored as a single set, so you can't tell whether synthesis, uptake, esterification or excretion is changing."
+  },
+  {
+   "t": 30.65,
+   "s": "A",
+   "text": "To separate them, the authors merge co-expression and protein interaction networks into a liver-focused graph. Graph attention then starts from known seed genes and grows a distinct signature for each process."
+  },
+  {
+   "t": 43.5,
+   "s": "B",
+   "text": "They tested it by hiding seed genes and trying to recover them. Deep-GLOC had better area under the precision-recall curve, and better recall, than random walk with restart, DeepWalk, node2vec and a graph convolutional network."
+  },
+  {
+   "t": 59.23,
+   "s": "A",
+   "text": "The gain wasn't uniform, though. On mean reciprocal rank and AUROC, it was similar to the graph convolutional network. So the advantage over that baseline depends on the metric."
+  },
+  {
+   "t": 69.58,
+   "s": "B",
+   "text": "They also derived a cholesterol-loading score, which tracked fatty liver severity, fibrosis and survival. That's useful, but it's an association, and it doesn't show that cholesterol loading drives the disease."
+  },
+  {
+   "t": 83.89,
+   "s": "A",
+   "text": "We only had a short summary, without cohort sizes or replication details, so check those in the full paper. And since the graph is liver-focused, I wouldn't assume the signatures transfer to other tissues."
+  },
+  {
+   "t": 95.97,
+   "s": "B",
+   "text": "The takeaway: splitting a broad pathway into network-derived programs can show which process is shifting, not just that something is."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Biological network analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/biological-network-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Deep-GLOC: a knowledge-guided graph framework for resolving cholesterol metabolic programs and quantifying free cholesterol loading",
+     "authors": "Jiayue Qiu et al.",
+     "source": "Bioinformatics",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/bioinformatics/btag963",
+     "start": 7.9
+    }
+   ]
+  }
+ ]
+}

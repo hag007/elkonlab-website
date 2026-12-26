@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "37f52c5b-c95f-35fa-b39e-860ebb7abba7",
+  "40a95e2a-d0d8-3b2b-8ec7-0fcef05ad4b6"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-26",
+ "title": "Bioinformatics tools & pipelines · Saturday, December 26",
+ "seconds": 151.1,
+ "drive": "https://drive.google.com/open?id=1fbNjAMdjJsF6G7zF8ps_PT32qFAdrILf",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Saturday, December 26."
+  },
+  {
+   "t": 8.31,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines, with two papers on making routine measurements faster or more trustworthy."
+  },
+  {
+   "t": 16.36,
+   "s": "B",
+   "text": "The first is an arXiv preprint from the Alser lab, called Metalign-on-Steroids. Metagenomic profilers that rely on alignment, such as Metalign, are accurate but slow, so the question is whether you can speed one up without losing that accuracy."
+  },
+  {
+   "t": 33.74,
+   "s": "A",
+   "text": "On the sample they report, profiling drops from 68.1 minutes to 34.4, so about twice as fast. The slowest phase, mapping and read processing, goes from 44.9 minutes to 12.2, which is 3.7 times faster."
+  },
+  {
+   "t": 50.0,
+   "s": "B",
+   "text": "And accuracy seems to hold. In the OPAL evaluation, true positives are the same as Metalign's, while false positives fall slightly, from 833 to 797. The authors explain that a single part minimap2 index stops reads from being counted twice."
+  },
+  {
+   "t": 69.64,
+   "s": "A",
+   "text": "So the indexing choice affects the results, not only the runtime. Still, nearly 800 false positives is a lot, and those figures come from one sample in a preprint. I'd want to see other communities and sequencing depths."
+  },
+  {
+   "t": 82.91,
+   "s": "B",
+   "text": "The second paper also deals with a hidden technical choice. It's from the Stice lab, in BioTechniques, and presents qPCR Guru, a free browser tool for analysing quantitative PCR, with a focus on microRNA."
+  },
+  {
+   "t": 99.58,
+   "s": "A",
+   "text": "It estimates the quantification cycle for each well in two ways: from the instrument threshold, and from a fit to the whole amplification curve. Wells get flagged when the two disagree or the curve looks abnormal."
+  },
+  {
+   "t": 112.2,
+   "s": "B",
+   "text": "For messenger RNA and plasma microRNA, the two estimates matched. In low-input serum microRNA, default instrument settings caused threshold errors of up to 20 cycles, and the curve fit largely avoided them."
+  },
+  {
+   "t": 128.06,
+   "s": "A",
+   "text": "Twenty cycles is enormous on a log scale, so that matters for anyone validating circulating microRNAs. But largely avoided isn't always avoided, so flagged wells still deserve a look by eye."
+  },
+  {
+   "t": 140.87,
+   "s": "B",
+   "text": "The takeaway: default settings and indexing details can quietly shape your results, so they deserve the same scrutiny as the biology."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "Metalign-on-Steroids: Scalable Database Construction and High-Throughput Taxonomic Profiling",
+     "authors": "Ritesh Yadav et al.",
+     "source": "arXiv",
+     "date": "2026",
+     "url": null,
+     "start": 16.4
+    },
+    {
+     "title": "qPCR Guru, a free browser-based platform, strengthens automated microRNA analyses using full-curve Cq estimation",
+     "authors": "Amar M Singh et al.",
+     "source": "BioTechniques",
+     "date": "2026-12-24",
+     "url": "https://doi.org/10.1080/07366205.2026.2780809",
+     "start": 82.9
+    }
+   ]
+  }
+ ]
+}
