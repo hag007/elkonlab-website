@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "8d80e1df-1697-3dda-bf58-7689dd7602fe"
+ ],
+ "topic": "Chronic Kidney Disease",
+ "slug": "chronic-kidney-disease",
+ "date": "2026-12-26",
+ "title": "Chronic Kidney Disease · Saturday, December 26",
+ "seconds": 106.6,
+ "drive": "https://drive.google.com/open?id=1JvD5NKnU-_2tnUr-kPxhm6zk99BgVefW",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Chronic Kidney Disease, for Saturday, December 26."
+  },
+  {
+   "t": 7.12,
+   "s": "A",
+   "text": "Let's turn to Chronic Kidney Disease. We have one paper, from the Yang lab, in the Chinese obstetrics and gynecology journal Zhonghua Fu Chan Ke Za Zhi. It asks how often stepwise genetic testing explains kidney and urinary tract malformations seen on prenatal ultrasound."
+  },
+  {
+   "t": 25.09,
+   "s": "B",
+   "text": "The design is a single-centre study in Shenzhen. The authors ran chromosomal microarray in 225 fetuses, then exome sequencing in 64 that were microarray-negative."
+  },
+  {
+   "t": 38.65,
+   "s": "A",
+   "text": "Microarray found aneuploidy in 5 fetuses, and pathogenic or likely pathogenic copy number variants in 12. The most frequent was the 17q12 microdeletion."
+  },
+  {
+   "t": 50.2,
+   "s": "B",
+   "text": "Exome sequencing then found a genetic cause in 13 of the 64, about 20 percent. The genes included PKD1, PKD2 and PKHD1, all well known from polycystic kidney disease."
+  },
+  {
+   "t": 66.4,
+   "s": "A",
+   "text": "The yield also depended on the presentation. It was 8 of 18 when other organs were affected, but only 5 of 46 when the kidney or urinary tract finding was isolated. That difference could matter for counselling families."
+  },
+  {
+   "t": 80.78,
+   "s": "B",
+   "text": "Those are small groups, though, so the exact rates are uncertain. Only a subset had exome sequencing, and results from one centre may not carry over elsewhere. We also worked from a summary here, not the full abstract."
+  },
+  {
+   "t": 95.15,
+   "s": "A",
+   "text": "The takeaway: exome sequencing after a negative microarray can add diagnoses in these fetuses, with the higher yield seen when other organs are involved."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Chronic Kidney Disease",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/chronic-kidney-disease/papers.html",
+   "papers": [
+    {
+     "title": "Application of chromosomal microarray analysis combined with whole exome sequencing in prenatal diagnosis of fetuses with congenital anomalies of the kidney and urinary tract",
+     "authors": "R C Huang et al.",
+     "source": "Zhonghua Fu Chan Ke Za Zhi",
+     "date": "2026-12-25",
+     "url": "https://doi.org/10.3760/cma.j.cn112141-20260910-00472",
+     "start": 7.1
+    }
+   ]
+  }
+ ]
+}
