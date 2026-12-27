@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "181b7135-ce47-3acc-8aa0-21f14c1abbc8",
+  "88a0f39f-1c49-34fd-a803-84a0a27c2f8e"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-27",
+ "title": "Bioinformatics tools & pipelines · Sunday, December 27",
+ "seconds": 143.0,
+ "drive": "https://drive.google.com/open?id=1bG1WwJrMxUjgUHh56Iq8u7tNEYbGmmNZ",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Sunday, December 27."
+  },
+  {
+   "t": 8.2,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines, with two papers that tackle the practical plumbing of genomic analysis."
+  },
+  {
+   "t": 16.25,
+   "s": "B",
+   "text": "The first is from the Greenhouse lab, in Bioinformatics. The question is simple: how should we store targeted sequencing data from amplicon and molecular inversion probe panels? There is no agreed format, which makes sharing data and building tools harder."
+  },
+  {
+   "t": 32.84,
+   "s": "A",
+   "text": "Their proposal is the Portable Microhaplotype Object, or PMO. It is a lossless standard based on JSON that keeps phased haplotypes together with their metadata. That matters because phase is easily lost when variants are reported one site at a time."
+  },
+  {
+   "t": 48.46,
+   "s": "B",
+   "text": "They also provide an open-source Python package and a simple web app for creating and converting files. Example datasets from Plasmodium, Anopheles, E. coli and Staph aureus show it working across quite different organisms."
+  },
+  {
+   "t": 63.87,
+   "s": "A",
+   "text": "The caveat is one that applies to any standard: its value depends on adoption. Examples show that the format can work, not that the community will settle on it."
+  },
+  {
+   "t": 73.63,
+   "s": "B",
+   "text": "The second paper moves from formats to images. It comes from the Conesa lab, in Genomics, Proteomics and Bioinformatics, and presents STIMA, an open-source R package for aligning pairs of spatial transcriptomics slides."
+  },
+  {
+   "t": 89.89,
+   "s": "A",
+   "text": "The key choice is that alignment uses only the tissue image. Expression plays no part, so data from different subjects stay independent. If expression guided the alignment, a later comparison of expression between those subjects could become circular."
+  },
+  {
+   "t": 104.88,
+   "s": "B",
+   "text": "STIMA offers three alignment approaches. On human spinal cord and mouse brain sections, it aligned more accurately than widely used tools, and its geometric transformation model performed best."
+  },
+  {
+   "t": 118.95,
+   "s": "A",
+   "text": "Those are two nervous system tissues, though, so I would check performance on my own samples before relying on it, especially where the anatomy is less regular."
+  },
+  {
+   "t": 128.68,
+   "s": "B",
+   "text": "The takeaway: both tools protect information early in the workflow, whether that is haplotype phase or independence between subjects, so that downstream analyses rest on firmer ground."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "The Portable Microhaplotype Object and Tools",
+     "authors": "Nicholas J Hathaway et al.",
+     "source": "Bioinformatics",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/bioinformatics/btag958",
+     "start": 16.2
+    },
+    {
+     "title": "STIMA: An R Package for Image-based Spatial Transcriptomics Alignment",
+     "authors": "Victor A Gaya-Martín et al.",
+     "source": "Genomics, Proteomics & Bioinformatics",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/gpbjnl/qzag127",
+     "start": 73.6
+    }
+   ]
+  }
+ ]
+}
