@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "f6484ff5-79f3-3093-ac27-1cbbc3af2da9"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-28",
+ "title": "Bioinformatics tools & pipelines · Monday, December 28",
+ "seconds": 96.3,
+ "drive": "https://drive.google.com/open?id=1xJhujGfClIBOkFOb7Krse1rabvSofjkG",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Monday, December 28."
+  },
+  {
+   "t": 7.97,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines. There is one new paper today, a bioRxiv preprint from the Skehel lab, and it introduces a desktop application called ProteomeFlow."
+  },
+  {
+   "t": 19.88,
+   "s": "B",
+   "text": "The question is a practical one. Once the database search has finished and you have your proteomics results, how do you explore them properly, especially when the experiment has more than one factor?"
+  },
+  {
+   "t": 32.52,
+   "s": "A",
+   "text": "The authors' answer is a node-based pipeline editor. You build the analysis by connecting steps, combining interactive data loading, statistics, quality control and customizable plots. It is free and open source, and aimed at both newcomers and experienced users."
+  },
+  {
+   "t": 49.15,
+   "s": "B",
+   "text": "The multi-factor support is what interests me. Think of treatment crossed with time point, for instance. In designs like that, the comparison you choose really matters, and a visible pipeline could make those choices easier to inspect."
+  },
+  {
+   "t": 63.81,
+   "s": "A",
+   "text": "There is a caution, though. We only have a short summary to go on, and it reports no benchmark against other tools. So we can't say how its statistics compare with established workflows."
+  },
+  {
+   "t": 74.21,
+   "s": "B",
+   "text": "And it is a preprint, so it may not have been peer reviewed yet. A sensible first step would be to rerun a dataset you have already analyzed and check that the conclusions agree."
+  },
+  {
+   "t": 85.4,
+   "s": "A",
+   "text": "The takeaway: ProteomeFlow looks like an accessible way to explore complex proteomics experiments, but test it on familiar data before relying on it."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "ProteomeFlow: Interactive Visual Analysis of Multi-factor Proteomics Data",
+     "authors": "Y. Zhang et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.17.771069",
+     "start": 8.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "05ceec61-1693-32fe-b6d3-590baba013cc"
+ ],
+ "topic": "Biological network analysis",
+ "slug": "biological-network-analysis",
+ "date": "2026-12-28",
+ "title": "Biological network analysis · Monday, December 28",
+ "seconds": 109.4,
+ "drive": "https://drive.google.com/open?id=1tgcktN1TI3zh56-Lwf4lscXVJ73Qqr-7",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Biological network analysis, for Monday, December 28."
+  },
+  {
+   "t": 7.69,
+   "s": "A",
+   "text": "Let's turn to Biological network analysis. There is one new paper, a medRxiv preprint from the Li lab, and it asks how to find disease-relevant methylation changes when a rare-disease cohort is too small for standard tests."
+  },
+  {
+   "t": 22.1,
+   "s": "B",
+   "text": "Their answer is to borrow strength from network structure. They build a disease-specific co-methylation network, then train a graph attention network on it to score individual CpG sites for pathogenicity."
+  },
+  {
+   "t": 36.29,
+   "s": "A",
+   "text": "They then probe the top loci with a virtual knockout. That is a perturbation inside the model, not an experiment in cells, so it tells us what the model depends on rather than what causes disease."
+  },
+  {
+   "t": 47.89,
+   "s": "B",
+   "text": "The test case is Sotos syndrome. The model reached an AUC of 0.744, which I would call moderate, and it proposed 831 high-confidence CpGs that traditional methods had not detected."
+  },
+  {
+   "t": 64.11,
+   "s": "A",
+   "text": "Those extra sites could be real signal that small samples hide, or they could be artifacts of the network. The AUC alone doesn't settle that for any single site."
+  },
+  {
+   "t": 73.91,
+   "s": "B",
+   "text": "The knockout results need similar care. The strongest effects in males were on the X chromosome, near TAZ, G6PD and IKBKG. Methylation there differs between the sexes, so I would want to see how sex was handled."
+  },
+  {
+   "t": 88.81,
+   "s": "A",
+   "text": "And none of this has been validated in independent cohorts yet, so replication is the obvious next step."
+  },
+  {
+   "t": 95.67,
+   "s": "B",
+   "text": "The takeaway: networks may help prioritize methylation sites in very small cohorts, but for now these CpGs are hypotheses to test, not established findings."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Biological network analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/biological-network-analysis/papers.html",
+   "papers": [
+    {
+     "title": "A GNN-PU framework with virtual knockout for small-sample rare disease epigenomics",
+     "authors": "T. Wang et al.",
+     "source": "medRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.24.26371433",
+     "start": 7.7
+    }
+   ]
+  }
+ ]
+}
