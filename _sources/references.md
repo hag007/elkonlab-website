@@ -1,6 +1,6 @@
 # References
 
-1129 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+1130 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -1033,7 +1033,8 @@
 125. QX Yue, Y Shen, C Dai, et al.. quantmsdiann: a scalable SDRF-driven DIA-NN workflow for reanalysis of single-cell, spatial, and bulk proteomics datasets. *Molecular & Cellular Proteomics*. 2026. doi: [10.1016/j.mcpro.2026.101720](https://doi.org/10.1016/j.mcpro.2026.101720) PMID: [43148650](https://pubmed.ncbi.nlm.nih.gov/43148650/)
 126. Wanxing Zhang, Steven Foltz, Rita Mormando, et al.. CoMMpass Explorer enables multiple myeloma patient cohort comparison using integrated clinical, genomic, and gene expression resources. *bioRxiv*. 2026. doi: [10.64898/2026.12.17.774253](https://doi.org/10.64898/2026.12.17.774253)
 127. Baoshan Zhang, Chunyi Kuang, Xiaohan Liu, et al.. OmicsNCyc: An Integrated Pipeline for Fast Analysis of Nitrogen Cycle Functional Genes With a Curated Database. *Molecular ecology resources*. 2026. doi: [10.1111/1755-0998.70240](https://doi.org/10.1111/1755-0998.70240) PMID: [43074523](https://pubmed.ncbi.nlm.nih.gov/43074523/)
-128. Guangyan Zhou, Gordon Li, Danielle M Simons, et al.. ProteoAnalyst: Connecting biological context and peptide-level evidence in quantitative proteomics and phosphoproteomics. *Protein science : a publication of the Protein Society*. 2026. doi: [10.1002/pro.70851](https://doi.org/10.1002/pro.70851) PMID: [43018090](https://pubmed.ncbi.nlm.nih.gov/43018090/)
+128. Y. Zhang, L. M. A. R. Carvalho, J. M. Skehel. ProteomeFlow: Interactive Visual Analysis of Multi-factor Proteomics Data. *bioRxiv*. 2026. doi: [10.64898/2026.12.17.771069](https://doi.org/10.64898/2026.12.17.771069)
+129. Guangyan Zhou, Gordon Li, Danielle M Simons, et al.. ProteoAnalyst: Connecting biological context and peptide-level evidence in quantitative proteomics and phosphoproteomics. *Protein science : a publication of the Protein Society*. 2026. doi: [10.1002/pro.70851](https://doi.org/10.1002/pro.70851) PMID: [43018090](https://pubmed.ncbi.nlm.nih.gov/43018090/)
 
 ## Alternative polyadenylation
 
