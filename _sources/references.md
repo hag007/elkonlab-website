@@ -1,6 +1,6 @@
 # References
 
-1128 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+1129 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -594,11 +594,12 @@
 32. B. Snel. STRING: a web-server to retrieve and display the repeatedly occurring neighbourhood of a gene. *Nucleic Acids Research*. 2000. doi: [10.1093/nar/28.18.3442](https://doi.org/10.1093/nar/28.18.3442) PMID: [10982861](https://pubmed.ncbi.nlm.nih.gov/10982861/)
 33. Michael Sun, Ece Gamsiz Uzun, Sean Lawler, et al.. Patient-specific prediction of glioblastoma recurrence networks with a variational graph autoencoder. *bioRxiv*. 2026. doi: [10.64898/2026.12.11.773291](https://doi.org/10.64898/2026.12.11.773291)
 34. Oron Vanunu, Oded Magger, Eytan Ruppin, et al.. Associating Genes and Protein Complexes with Disease via Network Propagation. *PLoS Comput Biol*. 2010. doi: [10.1371/journal.pcbi.1000641](https://doi.org/10.1371/journal.pcbi.1000641) PMID: [20090828](https://pubmed.ncbi.nlm.nih.gov/20090828/)
-35. H Yang, L Chen, A Li, et al.. OMIGAT: Multi-Feature Enhanced Collaborative Attention and Graph Convolution Model for Cancer Driver Gene Identification. *Interdisciplinary sciences, computational life sciences*. 2026. doi: [10.1007/s12539-026-00887-8](https://doi.org/10.1007/s12539-026-00887-8) PMID: [43062793](https://pubmed.ncbi.nlm.nih.gov/43062793/)
-36. Mustafa Can Yılmaz. Comparative dairy-trait QTL analysis in ruminants with stability-aware network prioritization in cattle. *Mammalian Genome*. 2026. doi: [10.1007/s00335-026-10304-6](https://doi.org/10.1007/s00335-026-10304-6) PMID: [43155297](https://pubmed.ncbi.nlm.nih.gov/43155297/)
-37. Carme Zambrana, Sam F L Windels, Noël Malod-Dognin, et al.. Pan-viral disease mechanisms unveil the sweet spot for therapeutic intervention. *Journal of the Royal Society, Interface*. 2026. doi: [10.1098/rsif.2025.1275](https://doi.org/10.1098/rsif.2025.1275) PMID: [43154583](https://pubmed.ncbi.nlm.nih.gov/43154583/)
-38. N. Zarate, P. E. Anderson, J. M. Davidson. Ensemble graph attention networks for interpretable biomarker discovery in cancer transcriptomics. *bioRxiv*. 2026. doi: [10.64898/2026.12.08.772298](https://doi.org/10.64898/2026.12.08.772298)
-39. H Zhang, Y Xia, Z Mo, et al.. Seed exposure and normalization sensitivity in network-propagation drug ranking by gene-set averaging: An adrenocortical carcinoma audit with breast-cancer and melanoma comparisons. *PLoS One*. 2026. doi: [10.1371/journal.pone.0358301](https://doi.org/10.1371/journal.pone.0358301) PMID: [43138175](https://pubmed.ncbi.nlm.nih.gov/43138175/)
+35. T. Wang, T. Wang, J. Wang, et al.. A GNN-PU framework with virtual knockout for small-sample rare disease epigenomics. *medRxiv*. 2026. doi: [10.64898/2026.12.24.26371433](https://doi.org/10.64898/2026.12.24.26371433)
+36. H Yang, L Chen, A Li, et al.. OMIGAT: Multi-Feature Enhanced Collaborative Attention and Graph Convolution Model for Cancer Driver Gene Identification. *Interdisciplinary sciences, computational life sciences*. 2026. doi: [10.1007/s12539-026-00887-8](https://doi.org/10.1007/s12539-026-00887-8) PMID: [43062793](https://pubmed.ncbi.nlm.nih.gov/43062793/)
+37. Mustafa Can Yılmaz. Comparative dairy-trait QTL analysis in ruminants with stability-aware network prioritization in cattle. *Mammalian Genome*. 2026. doi: [10.1007/s00335-026-10304-6](https://doi.org/10.1007/s00335-026-10304-6) PMID: [43155297](https://pubmed.ncbi.nlm.nih.gov/43155297/)
+38. Carme Zambrana, Sam F L Windels, Noël Malod-Dognin, et al.. Pan-viral disease mechanisms unveil the sweet spot for therapeutic intervention. *Journal of the Royal Society, Interface*. 2026. doi: [10.1098/rsif.2025.1275](https://doi.org/10.1098/rsif.2025.1275) PMID: [43154583](https://pubmed.ncbi.nlm.nih.gov/43154583/)
+39. N. Zarate, P. E. Anderson, J. M. Davidson. Ensemble graph attention networks for interpretable biomarker discovery in cancer transcriptomics. *bioRxiv*. 2026. doi: [10.64898/2026.12.08.772298](https://doi.org/10.64898/2026.12.08.772298)
+40. H Zhang, Y Xia, Z Mo, et al.. Seed exposure and normalization sensitivity in network-propagation drug ranking by gene-set averaging: An adrenocortical carcinoma audit with breast-cancer and melanoma comparisons. *PLoS One*. 2026. doi: [10.1371/journal.pone.0358301](https://doi.org/10.1371/journal.pone.0358301) PMID: [43138175](https://pubmed.ncbi.nlm.nih.gov/43138175/)
 
 ## Enhancers & 3D genome
 
