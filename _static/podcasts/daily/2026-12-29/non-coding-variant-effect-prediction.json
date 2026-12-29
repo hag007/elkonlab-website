@@ -1,0 +1,68 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "7a33147d-0833-3724-84b5-f6bbb88ce549"
+ ],
+ "topic": "Non-coding variant effect prediction",
+ "slug": "non-coding-variant-effect-prediction",
+ "date": "2026-12-29",
+ "title": "Non-coding variant effect prediction · Tuesday, December 29",
+ "seconds": 107.8,
+ "drive": "https://drive.google.com/open?id=1Z6pkS2cCHyqzJBme4sCJmScupDU6N2Ik",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Non-coding variant effect prediction, for Tuesday, December 29."
+  },
+  {
+   "t": 7.8,
+   "s": "A",
+   "text": "Let's turn to non-coding variant effect prediction. There is one new paper, a bioRxiv preprint from the Shavit lab. It asks whether genomic language models trained on short sequences, namely DNABERT-2 and Evo2, can be cheaply extended to long contexts."
+  },
+  {
+   "t": 24.34,
+   "s": "B",
+   "text": "That matters because regulatory elements can sit far from the genes they control, so a short window can miss them. The authors compare two fixes to the position encoding, called YaRN and DRoPE, with a new pretraining scheme, SparsePT. It samples ordered, separated windows from large genomic regions."
+  },
+  {
+   "t": 46.3,
+   "s": "A",
+   "text": "So the model sees pieces of a long region, in order, rather than every base. SparsePT gave the best precision for linking enhancers to their target genes. For tissue-specific eQTL prediction, though, the gains were small, and no method won on every task."
+  },
+  {
+   "t": 62.72,
+   "s": "B",
+   "text": "There is a useful detail on context length. As the context grew, the adapted models lost less eQTL signal than the baselines did. So part of the benefit is less degradation, which is different from a large jump in accuracy."
+  },
+  {
+   "t": 78.45,
+   "s": "A",
+   "text": "And there is a cost. Adapted DNABERT-2 got clearly worse at short-context, zero-shot scoring of expression-effect and disease variants. If that is your use case, compare it with the original model before switching."
+  },
+  {
+   "t": 91.75,
+   "s": "B",
+   "text": "We also worked from a summary without effect sizes, and this is a preprint, so check the full benchmarks. The takeaway: longer context can help with enhancer-gene links, but it does not automatically improve variant scoring."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Non-coding variant effect prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/non-coding-variant-effect-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Extending the Receptive Field of Genomic Foundation Models through Positional Adaptation and Sparse Pretraining",
+     "authors": "Elay Dahan et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.17.774749",
+     "start": 7.8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "37dec94e-3f70-3928-9113-454dc232f56e"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-29",
+ "title": "Functional interpretation of GWAS · Tuesday, December 29",
+ "seconds": 107.4,
+ "drive": "https://drive.google.com/open?id=165JwGd66uVJlGviUjmcRCe4hz9u3Ap6T",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Tuesday, December 29."
+  },
+  {
+   "t": 8.06,
+   "s": "A",
+   "text": "Let's turn to functional interpretation of GWAS. We have one new paper, a medRxiv preprint from the Kong lab on the genetics of skull-vault shape."
+  },
+  {
+   "t": 17.46,
+   "s": "B",
+   "text": "The question has two parts: which variants shape different regions of the skull vault, and which cells and developmental programs do they act through? The authors ran GWAS on 24 wall and surface traits in 46,292 UK Biobank participants."
+  },
+  {
+   "t": 36.49,
+   "s": "A",
+   "text": "They report 213 associated regions, and 37 of those are described as new skeletal loci. The signals were enriched in embryonic dural-sutural cells and in preosteoblasts, the precursors of bone-forming cells."
+  },
+  {
+   "t": 51.67,
+   "s": "B",
+   "text": "What I like is that the traits separate biologically. Thickness and volume pointed to cartilage-related development, while surface area pointed to neural development."
+  },
+  {
+   "t": 62.3,
+   "s": "A",
+   "text": "And the surface area signal has a concrete example. At the EGFR-SEC61G locus, it colocalized with thalamic volume, which suggests a genetic link between skull and brain size."
+  },
+  {
+   "t": 74.79,
+   "s": "B",
+   "text": "Colocalization supports a shared signal, but it doesn't tell us the direction, or which gene is responsible. Cell type enrichment is also indirect evidence, and it depends on the reference cells available."
+  },
+  {
+   "t": 88.73,
+   "s": "A",
+   "text": "We only had a summary to work from, so check the full text for replication and ancestry. It's also a single cohort, and not yet peer reviewed."
+  },
+  {
+   "t": 97.08,
+   "s": "B",
+   "text": "The takeaway: splitting a structure into regional traits can reveal distinct developmental programs behind its genetic associations."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Genetic architecture and multisystem associations of regional human calvarial morphology",
+     "authors": "M. Shao et al.",
+     "source": "medRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.27.26371413",
+     "start": 8.1
+    }
+   ]
+  }
+ ]
+}

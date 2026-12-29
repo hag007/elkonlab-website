@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "9848610c-c0dd-33cc-9bfc-ecc08c3652d7"
+ ],
+ "topic": "Single-cell omics & GWAS integration",
+ "slug": "single-cell-omics-gwas-integration",
+ "date": "2026-12-29",
+ "title": "Single-cell omics & GWAS integration · Tuesday, December 29",
+ "seconds": 108.6,
+ "drive": "https://drive.google.com/open?id=1YNR1Y4C0kGF9tvZ36OuSA65x_YL9JrVq",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Single-cell omics & GWAS integration, for Tuesday, December 29."
+  },
+  {
+   "t": 8.31,
+   "s": "A",
+   "text": "Let's turn to Single-cell omics and GWAS integration. We have one new paper, a medRxiv preprint from the Hu lab, about genetic variants that affect kidney function."
+  },
+  {
+   "t": 18.94,
+   "s": "B",
+   "text": "The question is what tubule injury does to the genes those variants act through. The authors compared injured and reference tubule nuclei within the same individuals, using 1.39 million nuclei. They then added spatial transcriptomics of 8,924 proximal tubules."
+  },
+  {
+   "t": 39.62,
+   "s": "A",
+   "text": "The within-person comparison is a nice choice, because differences between people, like age or genotype, are largely held constant. And the result is very consistent. Expression scores for genes associated with eGFR, the estimated filtration rate, were lower in adaptive than in reference proximal tubule nuclei in 194 of 195 participants."
+  },
+  {
+   "t": 64.25,
+   "s": "B",
+   "text": "The spatial data add context. In tissue, those scores tracked how intact each tubule looked. So the decline follows loss of cell identity in individual tubules, rather than a uniform change across the kidney."
+  },
+  {
+   "t": 78.72,
+   "s": "A",
+   "text": "That matters for anyone mapping risk variants to cell types. If cell state shifts the expression of these genes, a bulk or cell-type average could mix healthy and injured tubules."
+  },
+  {
+   "t": 89.4,
+   "s": "B",
+   "text": "Some caution, though. This is a preprint, we only had a short summary to work from, and an association with injury state doesn't tell us which change comes first."
+  },
+  {
+   "t": 100.07,
+   "s": "A",
+   "text": "The takeaway: when linking kidney function variants to genes, the state of each tubule may matter as much as its cell type."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Single-cell omics & GWAS integration",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/single-cell-omics-gwas-integration/papers.html",
+   "papers": [
+    {
+     "title": "Single-cell and spatial profiling links kidney function genes to tubule identity in human kidney disease",
+     "authors": "Huiqian Hu",
+     "source": "medRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.27.26371534",
+     "start": 8.3
+    }
+   ]
+  }
+ ]
+}

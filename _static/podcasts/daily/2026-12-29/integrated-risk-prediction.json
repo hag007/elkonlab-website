@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "ef55938f-d769-3c21-a6e2-fb26458415d2"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-29",
+ "title": "Integrated risk prediction · Tuesday, December 29",
+ "seconds": 101.3,
+ "drive": "https://drive.google.com/open?id=1c09Qy4osBTZNaKrUXDHhs04A4e6mUTWO",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Tuesday, December 29."
+  },
+  {
+   "t": 7.35,
+   "s": "A",
+   "text": "Let's turn to Integrated risk prediction. There is one new paper, a narrative review from the Albawardi lab in the European Journal of Breast Health, on how genetic susceptibility informs breast cancer management."
+  },
+  {
+   "t": 20.46,
+   "s": "B",
+   "text": "The question is how to use the different layers of inherited risk together. The review treats risk as a continuum. At one end are high-penetrance genes such as BRCA1 and BRCA2, then come moderate- and low-risk variants and polygenic scores, and finally familial clustering."
+  },
+  {
+   "t": 40.5,
+   "s": "A",
+   "text": "And genetics is not considered alone. The authors discuss how these layers, together with epidemiological risk factors, inform risk assessment, prevention and treatment."
+  },
+  {
+   "t": 51.32,
+   "s": "B",
+   "text": "One point they stress is that germline information has different clinical value in unaffected people and in patients. For someone without cancer, the natural use is estimating future risk and guiding prevention. For a patient, the question shifts toward managing a disease that is already there."
+  },
+  {
+   "t": 70.34,
+   "s": "A",
+   "text": "That matters for anyone building models, because a score that is useful in one setting should not be assumed to be useful in the other."
+  },
+  {
+   "t": 78.03,
+   "s": "B",
+   "text": "A caution, though. This is a narrative review, and we only had a short summary to work from, which describes no new model or data. So take it as a framework, not as evidence that a combined model performs better."
+  },
+  {
+   "t": 92.07,
+   "s": "A",
+   "text": "The takeaway: inherited breast cancer risk is best seen as a continuum, and its clinical meaning depends on who is being assessed."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Genetic Susceptibility in Breast Cancer Management: From Risk Stratification, Prevention to Clinical Translation",
+     "authors": "Dhanya Saraswathiamma and Alia Albawardi",
+     "source": "European journal of breast health",
+     "date": "2026",
+     "url": "https://doi.org/10.4274/ejbh.galenos.2026.2026-9-5",
+     "start": 7.3
+    }
+   ]
+  }
+ ]
+}
