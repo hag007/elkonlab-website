@@ -1,6 +1,6 @@
 # References
 
-1165 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+1166 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -896,7 +896,8 @@
 30. S Wu, P Zhu, S Gao, et al.. Genome-wide association study identifies risk loci for intracerebral hemorrhage in 2,024,474 individuals primarily of European and East Asian ancestry. *Nature Aging*. 2026. doi: [10.1038/s43587-026-01274-0](https://doi.org/10.1038/s43587-026-01274-0) PMID: [43173287](https://pubmed.ncbi.nlm.nih.gov/43173287/)
 31. Shihao Wu, Chen Jin, Mengping Wang, et al.. Novel insight into genetic predisposition and ethnic variations in smoking behaviors. *Addiction*. 2026. doi: [10.1111/add.70713](https://doi.org/10.1111/add.70713) PMID: [43120161](https://pubmed.ncbi.nlm.nih.gov/43120161/)
 32. Loïc Yengo, Sailaja Vedantam, Eirini Marouli, et al.. A saturated map of common genetic variants associated with human height. *Nature*. 2022. doi: [10.1038/s41586-022-05275-y](https://doi.org/10.1038/s41586-022-05275-y) PMID: [36224396](https://pubmed.ncbi.nlm.nih.gov/36224396/)
-33. Wei Zhou, Masahiro Kanai, Kuan-Han H. Wu, et al.. Global Biobank Meta-analysis Initiative: Powering genetic discovery across human disease. *Cell Genomics*. 2022. doi: [10.1016/j.xgen.2022.100192](https://doi.org/10.1016/j.xgen.2022.100192) PMID: [36777996](https://pubmed.ncbi.nlm.nih.gov/36777996/)
+33. Xingzhong Zhao, Ziqian Xie, Sheikhmuhammadsaiful Islam, et al.. Brain2M: millimeter-resolution genetic atlas of the human brain. *medRxiv*. 2026. doi: [10.64898/2026.12.28.26371619](https://doi.org/10.64898/2026.12.28.26371619)
+34. Wei Zhou, Masahiro Kanai, Kuan-Han H. Wu, et al.. Global Biobank Meta-analysis Initiative: Powering genetic discovery across human disease. *Cell Genomics*. 2022. doi: [10.1016/j.xgen.2022.100192](https://doi.org/10.1016/j.xgen.2022.100192) PMID: [36777996](https://pubmed.ncbi.nlm.nih.gov/36777996/)
 
 ## Resources: Atlases
 
