@@ -1,6 +1,6 @@
 # References
 
-1156 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+1157 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -613,6 +613,7 @@
 40. Carme Zambrana, Sam F L Windels, Noël Malod-Dognin, et al.. Pan-viral disease mechanisms unveil the sweet spot for therapeutic intervention. *Journal of the Royal Society, Interface*. 2026. doi: [10.1098/rsif.2025.1275](https://doi.org/10.1098/rsif.2025.1275) PMID: [43154583](https://pubmed.ncbi.nlm.nih.gov/43154583/)
 41. N. Zarate, P. E. Anderson, J. M. Davidson. Ensemble graph attention networks for interpretable biomarker discovery in cancer transcriptomics. *bioRxiv*. 2026. doi: [10.64898/2026.12.08.772298](https://doi.org/10.64898/2026.12.08.772298)
 42. H Zhang, Y Xia, Z Mo, et al.. Seed exposure and normalization sensitivity in network-propagation drug ranking by gene-set averaging: An adrenocortical carcinoma audit with breast-cancer and melanoma comparisons. *PLoS One*. 2026. doi: [10.1371/journal.pone.0358301](https://doi.org/10.1371/journal.pone.0358301) PMID: [43138175](https://pubmed.ncbi.nlm.nih.gov/43138175/)
+43. C. Zhang, J. Wang, Y. Li, et al.. Deciphering gene co-expression regulatory networks in skeletal muscle of pig breeds with different intramuscular fat content. *bioRxiv*. 2026. doi: [10.64898/2026.12.24.776607](https://doi.org/10.64898/2026.12.24.776607)
 
 ## Enhancers & 3D genome
 
