@@ -1,0 +1,116 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "71064ac7-5f95-345a-9e3e-00b2ac4a24f6",
+  "a32eaa57-28cc-3cf4-8220-cf2a58b24a83",
+  "dac01414-8288-36ad-9013-0260e2a55edd"
+ ],
+ "topic": "Biological network analysis",
+ "slug": "biological-network-analysis",
+ "date": "2026-12-30",
+ "title": "Biological network analysis · Wednesday, December 30",
+ "seconds": 178.3,
+ "drive": "https://drive.google.com/open?id=1oh49RpM2HY8diJG7WmK76H1-wig6Qren",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Biological network analysis, for Wednesday, December 30."
+  },
+  {
+   "t": 7.54,
+   "s": "A",
+   "text": "Let's turn to Biological network analysis. We have three preprints, and all of them use networks to pull structure out of long gene lists."
+  },
+  {
+   "t": 15.74,
+   "s": "B",
+   "text": "The first is on medRxiv, from the Rajabi lab. Expression and methylation genes reported for war-related post-traumatic stress disorder replicate poorly, so the authors ask whether they at least converge on shared protein interaction modules."
+  },
+  {
+   "t": 32.47,
+   "s": "A",
+   "text": "They took 127 genes from 24 studies and placed them on a STRING network rebuilt without text-mining evidence. That matters, because text mining can favor genes that are simply written about a lot."
+  },
+  {
+   "t": 45.86,
+   "s": "B",
+   "text": "They also tested against random and degree-matched gene sets. 82 genes were connected, more than expected by chance, and they formed seven modules, including steroid-hormone response and JAK-STAT and cytokine signalling."
+  },
+  {
+   "t": 62.08,
+   "s": "A",
+   "text": "The hubs include TNF, AKT1, EP300 and CREB1. Those are heavily studied proteins, so I'd be careful about reading hub status as disease specificity. And convergence doesn't replace replication of the individual genes."
+  },
+  {
+   "t": 76.77,
+   "s": "B",
+   "text": "The next two build co-expression networks with WGCNA. On bioRxiv, the Cheng lab studied malaria parasite transcriptomes from 60 Kenyan children, 20 of them with severe malarial anemia."
+  },
+  {
+   "t": 91.6,
+   "s": "A",
+   "text": "They found a 495-gene module associated with severe anemia, enriched for microtubule and motor-protein functions. Correcting for parasite developmental stage also raised the number of differentially expressed genes from 162 to 253."
+  },
+  {
+   "t": 109.85,
+   "s": "B",
+   "text": "So stage composition was an important source of variation to model. Enrichment for microtubule-based movement also appeared in a Gambian severe-malaria cohort, but the overall programs differed, so that's partial support, from a modest sample."
+  },
+  {
+   "t": 126.8,
+   "s": "A",
+   "text": "The last one, also on bioRxiv, is from the Chen lab. It asks why Laiwu pigs store far more fat within muscle than Duroc pigs, using whole-transcriptome sequencing of skeletal muscle."
+  },
+  {
+   "t": 138.88,
+   "s": "B",
+   "text": "They got 26 modules, 19 of them correlated with breed, then narrowed to a 29-gene subnetwork with two candidate regulatory axes linking long noncoding RNAs, microRNAs and messenger RNAs."
+  },
+  {
+   "t": 155.45,
+   "s": "A",
+   "text": "The catch is that the modules track breed, not fat content directly. Any other difference between the breeds could drive them, so the hub genes remain candidates."
+  },
+  {
+   "t": 164.82,
+   "s": "B",
+   "text": "The takeaway: networks can organize noisy gene lists into testable modules, but what those modules mean depends on the null model, the confounders and independent replication."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Biological network analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/biological-network-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Deciphering gene co-expression regulatory networks in skeletal muscle of pig breeds with different intramuscular fat content",
+     "authors": "C. Zhang et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.24.776607",
+     "start": 126.8
+    },
+    {
+     "title": "Protein-protein interaction network, modules, and functional enrichment of gene expression and DNA methylation signatures in war-related post-traumatic stress disorder",
+     "authors": "S. A. Enjavi-Arsanjan and A. H. Rajabi",
+     "source": "medRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.27.26371455",
+     "start": 15.7
+    },
+    {
+     "title": "Integrated Transcriptomics Reveals the Functional Architecture of Plasmodium falciparum Transcriptional Networks in Severe Malarial Anemia",
+     "authors": "D. J. Perkins et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.28.777147",
+     "start": 76.8
+    }
+   ]
+  }
+ ]
+}

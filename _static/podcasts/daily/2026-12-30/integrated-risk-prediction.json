@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "6fbfd4d5-883f-372a-af68-b45c8eeb6371"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2026-12-30",
+ "title": "Integrated risk prediction · Wednesday, December 30",
+ "seconds": 112.2,
+ "drive": "https://drive.google.com/open?id=1EgaBfxnIvhMStXV0HMUqi51mthsWnXoB",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Wednesday, December 30."
+  },
+  {
+   "t": 7.03,
+   "s": "A",
+   "text": "Let's turn to Integrated risk prediction. There is one new paper, from the Kraft lab, in the Journal of the National Cancer Institute. It asks how well established breast cancer risk models perform in women from the general population."
+  },
+  {
+   "t": 20.93,
+   "s": "B",
+   "text": "The scale is impressive. The authors compared five models in about 1.6 million women, from 21 cohorts across North America, Europe and Australia. They used only classical questionnaire risk factors, so no polygenic score was included."
+  },
+  {
+   "t": 38.34,
+   "s": "A",
+   "text": "For five-year risk, discrimination was modest and nearly identical across models. The pooled age-adjusted AUC was 0.57 to 0.58, so on ranking women of similar age, there is little to separate them."
+  },
+  {
+   "t": 53.39,
+   "s": "B",
+   "text": "Calibration is where they differed. The ratio of expected to observed cases ran from 0.83 to 1.25, so some models under-predicted and others over-predicted. Risk was also often overestimated in women predicted to be at 3 percent or higher, which matters if a threshold in that range guides decisions."
+  },
+  {
+   "t": 76.36,
+   "s": "A",
+   "text": "Using race-specific incidence rates improved calibration. The authors take that as support for one unified model, combined with population-specific rates."
+  },
+  {
+   "t": 86.33,
+   "s": "B",
+   "text": "Two cautions. The cohorts come from three regions, so performance elsewhere remains open. And these results describe the questionnaire-only versions, so they don't tell us how the models would do with genetic data added."
+  },
+  {
+   "t": 100.39,
+   "s": "A",
+   "text": "The takeaway: with questionnaire factors alone, the choice of model barely changes discrimination, but getting the underlying incidence rates right matters for calibration."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Performance of general-population breast cancer risk prediction models in an international consortium",
+     "authors": "Kristen D Brantley et al.",
+     "source": "Journal of the National Cancer Institute",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/jnci/djag504",
+     "start": 7.0
+    }
+   ]
+  }
+ ]
+}

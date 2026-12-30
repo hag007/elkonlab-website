@@ -1,0 +1,92 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "239e5d72-bc22-3a56-8b1b-b6507172d7f8",
+  "89d4aa00-8238-312b-8f6d-962e3d34f06a"
+ ],
+ "topic": "Chronic Kidney Disease",
+ "slug": "chronic-kidney-disease",
+ "date": "2026-12-30",
+ "title": "Chronic Kidney Disease · Wednesday, December 30",
+ "seconds": 142.8,
+ "drive": "https://drive.google.com/open?id=1wxG7UEgLgC_KdhkatOIHgjonnHKFYBuH",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Chronic Kidney Disease, for Wednesday, December 30."
+  },
+  {
+   "t": 6.6,
+   "s": "A",
+   "text": "Let's turn to Chronic Kidney Disease. We have two preprints today, both on Research Square, and they sit at opposite ends of the scale: one genome-wide, one a single patient."
+  },
+  {
+   "t": 17.25,
+   "s": "B",
+   "text": "The first, from the Ma lab, asks whether diabetic kidney disease causally raises the risk of acute kidney injury, and through which genes. They ran two-sample Mendelian randomization using two GWAS sources for diabetic nephropathy, and the results supported a causal effect."
+  },
+  {
+   "t": 36.48,
+   "s": "A",
+   "text": "Then they turned to human kidney single-cell data. In proximal tubule cells, 219 genes shifted in the same direction in both diseases. Network analysis singled out PXDN, a gene related to the extracellular matrix, and it was also raised in independent bulk datasets."
+  },
+  {
+   "t": 55.59,
+   "s": "B",
+   "text": "The bulk support is useful, but keep the layers of evidence separate. The Mendelian randomization speaks to the link between the diseases, not to PXDN itself. Shared expression changes could be a common response to injury, and no functional experiments are described in the summary we have."
+  },
+  {
+   "t": 74.5,
+   "s": "A",
+   "text": "So PXDN is a candidate to test, not an established driver. I'd also want to check the ancestry and sample overlap of the GWAS sources, which our summary doesn't cover."
+  },
+  {
+   "t": 85.41,
+   "s": "B",
+   "text": "The second paper, from the Gao lab, is a case report. A 46-year-old man with inherited hypertrophic osteoarthropathy also had biopsy-proven IgA nephropathy, plus low potassium suggesting a Bartter-like tubulopathy."
+  },
+  {
+   "t": 102.33,
+   "s": "A",
+   "text": "Exome sequencing found a homozygous pathogenic splice variant in SLCO2A1, which encodes a prostaglandin transporter. His urine protein fell on tofacitinib plus colchicine, and the authors suggest kidney screening in such patients."
+  },
+  {
+   "t": 118.81,
+   "s": "B",
+   "text": "With one patient, though, the IgA nephropathy could be a coincidence, and the treatment response is uncontrolled. Whether the transporter defect causes the glomerular disease remains unproven."
+  },
+  {
+   "t": 131.6,
+   "s": "A",
+   "text": "The takeaway: both preprints offer a specific gene to follow up in the kidney, but in each case the step from association to mechanism still has to be shown."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Chronic Kidney Disease",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/chronic-kidney-disease/papers.html",
+   "papers": [
+    {
+     "title": "Integrative single-cell and Mendelian randomization analyses identify PXDN as a shared extracellular-matrix hub linking diabetic kidney disease to acute kidney injury through proximal tubule reprogramming",
+     "authors": "Bai Xu et al.",
+     "source": "Research Square",
+     "date": "2026-12-28",
+     "url": "https://doi.org/10.21203/rs.3.rs-11844856/v1",
+     "start": 17.2
+    },
+    {
+     "title": "IgA Nephropathy and Bartter-like Tubulopathy in Primary Hypertrophic Osteoarthropathy with Homozygous SLCO2A1 Mutation: A Case Report",
+     "authors": "Wangxi Zhao et al.",
+     "source": "Research Square",
+     "date": "2026-12-28",
+     "url": "https://doi.org/10.21203/rs.3.rs-11687974/v1",
+     "start": 85.4
+    }
+   ]
+  }
+ ]
+}

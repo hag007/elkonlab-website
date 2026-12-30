@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "7b3a4aa6-7fc2-32ee-8f79-33d4ca16c456"
+ ],
+ "topic": "Polygenic risk prediction",
+ "slug": "polygenic-risk-prediction",
+ "date": "2026-12-30",
+ "title": "Polygenic risk prediction · Wednesday, December 30",
+ "seconds": 111.7,
+ "drive": "https://drive.google.com/open?id=1nIAhjmTUE6Ac5L5kVxUvAJrlJjIbyDtJ",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Polygenic risk prediction, for Wednesday, December 30."
+  },
+  {
+   "t": 7.05,
+   "s": "A",
+   "text": "Let's turn to Polygenic risk prediction. Today there's one new paper, a medRxiv preprint from the GP2 lab, on Parkinson's disease in Central Asia and the South Caucasus."
+  },
+  {
+   "t": 18.98,
+   "s": "B",
+   "text": "The question is whether risk findings from European genome-wide studies, including a polygenic score, carry over to these populations. The authors use a new biobank spanning five countries, with 6,270 cases and controls left after quality control."
+  },
+  {
+   "t": 38.49,
+   "s": "A",
+   "text": "And the score does carry over, to a degree. In the two largest ancestry groups, the European-derived score was associated with disease, with an odds ratio of about 1.5 per standard deviation."
+  },
+  {
+   "t": 51.3,
+   "s": "B",
+   "text": "But association is not the same as prediction. Adding the score moved the area under the curve from 0.765 to 0.790, so the gain in discrimination is modest. Most of the performance was already there without it."
+  },
+  {
+   "t": 68.25,
+   "s": "A",
+   "text": "They also ran a genome-wide association study in the biobank itself. It confirmed SNCA, the well-known Parkinson's locus. A new signal on chromosome 12 also appeared, but it did not replicate elsewhere."
+  },
+  {
+   "t": 82.04,
+   "s": "B",
+   "text": "So I'd treat chromosome 12 as provisional. It could be a false positive, or something specific to these populations, and we can't tell which from the summary we have. For a genome-wide scan, this is also a fairly small sample, and it's not yet peer reviewed."
+  },
+  {
+   "t": 99.52,
+   "s": "A",
+   "text": "The takeaway: a European-derived Parkinson's score does carry signal in these underrepresented populations, but it adds only modestly to telling cases from controls."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Polygenic risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/polygenic-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Parkinson's disease in Central Asia and the South Caucasus: biobank and genome-wide association study",
+     "authors": "Rauan Kaiyrzhanov et al.",
+     "source": "medRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.27.26371521",
+     "start": 7.0
+    }
+   ]
+  }
+ ]
+}

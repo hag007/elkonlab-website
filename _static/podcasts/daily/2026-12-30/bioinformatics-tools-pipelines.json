@@ -1,0 +1,143 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "1e873a38-3c1a-325b-a224-fd21ff72884d",
+  "4a169823-77d7-3001-b63c-ea04378085c7",
+  "4aef9b13-aa45-3728-b35d-3139decd6dcf",
+  "8667a583-4dd7-3a6a-927d-7dc91b1bf335",
+  "b9b4d724-1a14-36ae-abe7-6d3d4bd0e6eb",
+  "eeba4acb-55a4-36a5-a5f2-c664a013b64c"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2026-12-30",
+ "title": "Bioinformatics tools & pipelines · Wednesday, December 30",
+ "seconds": 180.4,
+ "drive": "https://drive.google.com/open?id=1awfNJ4s8F6j8aFBdVEFYfTzVDYBirPLr",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Wednesday, December 30."
+  },
+  {
+   "t": 7.78,
+   "s": "A",
+   "text": "Let's turn to bioinformatics tools and pipelines. There are six new preprints today, so nothing here has been peer reviewed yet."
+  },
+  {
+   "t": 15.4,
+   "s": "B",
+   "text": "I'd start with CATIG, from the Lyu lab on bioRxiv. CRISPR interference and activation guides are usually placed near a reference transcription start site, but your cells may be using a different one."
+  },
+  {
+   "t": 29.11,
+   "s": "A",
+   "text": "So this web server picks start sites from FANTOM5 promoter activity, across 1,112 human and 643 mouse contexts, and designs guides around them. In four interference design tasks, it returned at least one guide for 89.2 percent of gene-context pairs."
+  },
+  {
+   "t": 48.72,
+   "s": "B",
+   "text": "But it returned all four requested guides for only 57.4 percent, so check coverage before ordering a library. Those numbers also describe design yield, not how well the guides knock down their targets."
+  },
+  {
+   "t": 63.86,
+   "s": "A",
+   "text": "Closer to our daily work is bulkaudit, an R package from the Yan lab on Research Square. It asks whether a gene's correlation with a cell-type score in bulk tissue is specific, or just reflects expression level or cell mix."
+  },
+  {
+   "t": 77.88,
+   "s": "B",
+   "text": "It compares that correlation with those of expression-matched control genes. In 600 audits of random genes, rejection rates at the 0.05 level ran from 0.033 to 0.073, so roughly nominal. The authors call it a screening step, and passing it does not establish cellular origin or causality."
+  },
+  {
+   "t": 102.49,
+   "s": "A",
+   "text": "Third is cdot, from the Scott lab on bioRxiv, for clinical variant names that cite outdated transcripts or are badly formatted. It supplies 2.4 million transcript-genome alignments to existing tools and cleans up malformed names."
+  },
+  {
+   "t": 118.11,
+   "s": "B",
+   "text": "It matched ClinVar for 99.8 percent of historical submissions, against 82.3 percent for UTA. VVTA reached 99.5, so the gain there is small."
+  },
+  {
+   "t": 131.37,
+   "s": "A",
+   "text": "Briefly, also on bioRxiv: Annotrieve, from the Guigo lab, gives unified access to 19,436 eukaryotic genome annotations from 9,210 species."
+  },
+  {
+   "t": 144.97,
+   "s": "B",
+   "text": "TEAnnotate, from the Khrameeva lab, merges several transposable element finders in one Nextflow workflow, and beat the standalone tools on four of nine held-out genomes."
+  },
+  {
+   "t": 157.63,
+   "s": "A",
+   "text": "And Genin2, from the Fusaro lab, uses machine learning to genotype European H5 avian influenza viruses, though the summary we have gives no accuracy figures."
+  },
+  {
+   "t": 169.18,
+   "s": "B",
+   "text": "The takeaway: check the defaults you inherit, whether that's a start site, a transcript version or a bulk correlation, before you interpret what comes out."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "TEAnnotate: a standardized workflow for automated discovery, curation, and classification of eukaryotic transposable elements",
+     "authors": "L. A. Sidorov and E. E. Khrameeva",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.22.772838",
+     "start": 145.0
+    },
+    {
+     "title": "Annotrieve: unified access to eukaryotic genome annotations facilitates biodiversity genomics",
+     "authors": "F. Zanarello et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.22.776184",
+     "start": 131.4
+    },
+    {
+     "title": "CATIG: a web server for context-aware CRISPR guide RNA library design",
+     "authors": "X. Guo et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.28.777063",
+     "start": 15.4
+    },
+    {
+     "title": "cdot: resolving as many real-world HGVS strings as possible",
+     "authors": "D. M. Lawrence et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.27.777047",
+     "start": 102.5
+    },
+    {
+     "title": "bulkaudit: expression-matched negative controls for interpreting bulk transcriptomic single-gene associations",
+     "authors": "Qiong Wang et al.",
+     "source": "Research Square",
+     "date": "2026-12-28",
+     "url": "https://doi.org/10.21203/rs.3.rs-12092985/v1",
+     "start": 63.9
+    },
+    {
+     "title": "Genin2: rapid genotyping tool for European avian influenza A(H5) viruses of clade 2.3.4.4b",
+     "authors": "A. Sartori et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.23.775754",
+     "start": 157.6
+    }
+   ]
+  }
+ ]
+}

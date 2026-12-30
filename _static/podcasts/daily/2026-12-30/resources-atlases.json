@@ -1,0 +1,78 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "48ba42b5-5a02-3b6e-be38-73360c7ac5a9"
+ ],
+ "topic": "Resources: Atlases",
+ "slug": "resources-atlases",
+ "date": "2026-12-30",
+ "title": "Resources: Atlases · Wednesday, December 30",
+ "seconds": 112.0,
+ "drive": "https://drive.google.com/open?id=1VZFEO4JzAlxg5qcjnlVO43hDdtTCuTNM",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: Atlases, for Wednesday, December 30."
+  },
+  {
+   "t": 6.82,
+   "s": "A",
+   "text": "Let's turn to Resources: Atlases. There is one new paper, a bioRxiv preprint from the Treutlein lab, and it asks how closely the mouse models early development of the human central nervous system."
+  },
+  {
+   "t": 19.35,
+   "s": "B",
+   "text": "To get at that, the authors merged 13 single-cell and single-nucleus RNA-seq datasets into one reference atlas covering both species. It holds 2.75 million cells."
+  },
+  {
+   "t": 32.8,
+   "s": "A",
+   "text": "The broad picture is reassuring for mouse work: cell types and expression are largely conserved. But 4,118 genes still differ robustly between the species once dataset effects are controlled, and the telencephalon diverges the most."
+  },
+  {
+   "t": 49.0,
+   "s": "B",
+   "text": "That control matters. When you combine many studies, a species difference can easily be a protocol or lab difference in disguise. So how the correction was done is the first thing I would check in the full text."
+  },
+  {
+   "t": 62.85,
+   "s": "A",
+   "text": "They also mapped neural organoids onto the atlas. The organoids reproduce the human-mouse differences, which supports using them to study species-specific biology."
+  },
+  {
+   "t": 74.06,
+   "s": "B",
+   "text": "With a caveat, though. Organoids also depart from primary human cells, but largely in separate gene programs. So it is worth checking whether your gene of interest sits in one of those programs before trusting the model."
+  },
+  {
+   "t": 89.3,
+   "s": "A",
+   "text": "The same goes for following up a genetic finding in mouse, especially for genes acting in the telencephalon. And we only had a summary to work from, for a study that is still a preprint."
+  },
+  {
+   "t": 100.06,
+   "s": "B",
+   "text": "The takeaway: mouse and organoid models both capture much of early human brain development, but how far to trust them depends on the gene and the brain region."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: Atlases",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-atlases/papers.html",
+   "papers": [
+    {
+     "title": "A human-mouse cell atlas reveals conserved and divergent programs of early brain development recapitulated in organoids",
+     "authors": "Zhisong He et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.28.777022",
+     "start": 6.8
+    }
+   ]
+  }
+ ]
+}

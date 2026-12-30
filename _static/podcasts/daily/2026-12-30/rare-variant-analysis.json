@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "dcde88e4-2a7e-3654-992d-50bfb9a3d53d"
+ ],
+ "topic": "Rare variant analysis",
+ "slug": "rare-variant-analysis",
+ "date": "2026-12-30",
+ "title": "Rare variant analysis · Wednesday, December 30",
+ "seconds": 117.3,
+ "drive": "https://drive.google.com/open?id=1JxP5y_Qa1PmVAavEo2_G7J7gWD2HZ5w6",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Rare variant analysis, for Wednesday, December 30."
+  },
+  {
+   "t": 6.8,
+   "s": "A",
+   "text": "Let's turn to rare variant analysis, with one paper today on bicuspid aortic valve disease. It comes from the Schumacher lab and is published in Circulation."
+  },
+  {
+   "t": 16.79,
+   "s": "B",
+   "text": "The question is which genes carry rare risk variants for this condition. The authors ran rare-variant burden analyses on exomes from 1,030 European patients, then looked for replication in UK Biobank exomes."
+  },
+  {
+   "t": 32.93,
+   "s": "A",
+   "text": "The main hit is FBN2, the gene encoding fibrillin-2. Deleterious variants turned up in 2.1 percent of cases, which is more than all previously implicated monogenic genes combined. And the enrichment replicated in UK Biobank."
+  },
+  {
+   "t": 48.32,
+   "s": "B",
+   "text": "They also went beyond association, with tests in patient fibroblasts and zebrafish. The variants caused fibrillin-2 deficiency, with disturbed TGF-beta and BMP signaling, so there is a plausible mechanism behind the statistics."
+  },
+  {
+   "t": 65.03,
+   "s": "A",
+   "text": "The clinical picture is interesting too. Carriers often had brachydactyly, meaning short fingers or toes, but they showed no excess of valve-related complications. So a visible hand or foot feature might hint at carrier status, without implying a worse valve outcome."
+  },
+  {
+   "t": 81.49,
+   "s": "B",
+   "text": "Some caution, though. At 2.1 percent of about a thousand patients, that is only around twenty carriers, so the comparison of complications is probably imprecise. The discovery cohort is also European, so other ancestries need testing, and we only had a summary to work from, not the full abstract."
+  },
+  {
+   "t": 102.6,
+   "s": "A",
+   "text": "The takeaway: rare FBN2 variants look like a leading monogenic contributor to bicuspid aortic valve, with replication and functional support, yet they still explain only a small fraction of cases."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Rare variant analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/rare-variant-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Rare Functional Variants in <i>FBN2</i> Are Major Genetic Determinants of Bicuspid Aortic Valve Disease",
+     "authors": "Laura L Koebbe et al.",
+     "source": "Circulation",
+     "date": "2026",
+     "url": "https://doi.org/10.1161/circulationaha.126.080610",
+     "start": 6.8
+    }
+   ]
+  }
+ ]
+}

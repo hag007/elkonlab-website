@@ -1,0 +1,115 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "793f9dcc-b40d-37f3-80e9-15b4e14ea1d4",
+  "bddcc457-d912-3786-9b23-dd6098793956",
+  "e73bac76-4963-3137-a32c-468acec79f4b",
+  "f4db6dd6-faee-3616-b11b-6882cd567e90"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2026-12-30",
+ "title": "Enhancers & 3D genome · Wednesday, December 30",
+ "seconds": 164.6,
+ "drive": "https://drive.google.com/open?id=14QfREfsYpOzO8J7XjUACbWjZQiT7d238",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Wednesday, December 30."
+  },
+  {
+   "t": 7.27,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome. The paper closest to our own work comes from the Gottardi lab, in Genes Chromosomes Cancer. It asks whether variation across patients can link enhancers to their target genes in acute myeloid leukemia."
+  },
+  {
+   "t": 22.7,
+   "s": "B",
+   "text": "They used paired accessibility and RNA data from 1,394 patients, which gave about 167,000 links to roughly 10,500 genes. Then they added those links to ENCODE-rE2G, the perturbation-trained map, to see whether they brought new information."
+  },
+  {
+   "t": 44.49,
+   "s": "A",
+   "text": "And the answer depends on the benchmark. Prediction of fine-mapped blood eQTLs improved, but prediction of CRISPR-perturbed pairs did not. So the choice of validation set matters a lot when you compare these maps."
+  },
+  {
+   "t": 57.81,
+   "s": "B",
+   "text": "There is also a warning for anyone working with tumors. Copy-number changes could imitate genotype-specific regulation, so the authors advise controlling for them explicitly."
+  },
+  {
+   "t": 69.38,
+   "s": "A",
+   "text": "That caution about confounders carries over to a bioRxiv preprint from the Bhattarcharjee lab. It asks how much large-scale connectivity in Hi-C and Micro-C maps simply reflects uneven coverage and distance decay."
+  },
+  {
+   "t": 83.52,
+   "s": "B",
+   "text": "They applied bond percolation, which tracks how connected clusters emerge in a network, along with null models in three human cell lines. Neither property was enough alone, but together they reproduced most of the observed scaling offset. Coverage also explained most of the difference between Hi-C and Micro-C."
+  },
+  {
+   "t": 103.94,
+   "s": "A",
+   "text": "So their suggestion is to test against that baseline before crediting loops, domains or compartments. It is only three cell lines and not yet peer reviewed, but the check sounds sensible."
+  },
+  {
+   "t": 115.41,
+   "s": "B",
+   "text": "Also on bioRxiv, the Nicodemi lab modelled extrachromosomal DNA in a gastric cancer cell line, where simulated BRD4-mediated contacts were enough to form condensates that matched HiChIP data with a correlation of 0.9, though the evidence is simulation."
+  },
+  {
+   "t": 136.64,
+   "s": "A",
+   "text": "And a bioRxiv preprint from the Elsässer lab introduces CxxC-CUT&Tag, a single assay that maps unmethylated CpG islands and transcription factor footprints, with sharper island enrichment than ATAC-seq in human and mouse cells."
+  },
+  {
+   "t": 153.63,
+   "s": "B",
+   "text": "The takeaway: before reading biology into an enhancer link or a contact map, check what copy number, coverage and distance already explain."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "CxxC-CUT&Tag tracks unmethylated CpG islands and enables detection of transcription factor footprints in CpG-rich regions",
+     "authors": "O. Fotouhi and S. J. Elsässer",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.22.776230",
+     "start": 136.6
+    },
+    {
+     "title": "EcDNA condensates self-organise into specialised oncogene regulatory machines",
+     "authors": "M. Conte et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.23.776357",
+     "start": 115.4
+    },
+    {
+     "title": "Spatial organisation of contact heterogeneity shapes collective scaling in chromosome contact networks",
+     "authors": "K. P. Keshava et al.",
+     "source": "bioRxiv",
+     "date": "2026",
+     "url": "https://doi.org/10.64898/2026.12.27.777038",
+     "start": 69.4
+    },
+    {
+     "title": "Enhancer-Gene Coupling Across 1394 Patients With Acute Myeloid Leukemia Complements Perturbation-Trained Maps",
+     "authors": "Federico De Marchi and Michele Gottardi",
+     "source": "Genes Chromosomes Cancer",
+     "date": "2026",
+     "url": "https://doi.org/10.1002/gcc.70209",
+     "start": 7.3
+    }
+   ]
+  }
+ ]
+}

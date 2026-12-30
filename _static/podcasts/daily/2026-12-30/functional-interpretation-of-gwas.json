@@ -1,0 +1,115 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "12423b12-eafb-3159-b072-4de8546ad178",
+  "b8e08105-d7e3-340a-9513-685ea361f8fb",
+  "c2bcd3aa-50fa-36e9-8050-a0f3e10177d8",
+  "ce2309f4-06d9-3d8e-bf93-e4e7f84c1083"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2026-12-30",
+ "title": "Functional interpretation of GWAS · Wednesday, December 30",
+ "seconds": 172.3,
+ "drive": "https://drive.google.com/open?id=1JopJ3Jhe1KldkrNbDbktHWa5MhN7p-oL",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Wednesday, December 30."
+  },
+  {
+   "t": 7.63,
+   "s": "A",
+   "text": "Let's turn to functional interpretation of GWAS, where today's papers share a theme: how easily a genetic signal can be misread."
+  },
+  {
+   "t": 16.07,
+   "s": "B",
+   "text": "The broadest example is a medRxiv preprint from the Cai lab. It asks how far genetic signals for health-record diagnoses reflect engagement with healthcare rather than disease biology."
+  },
+  {
+   "t": 29.62,
+   "s": "A",
+   "text": "The authors propose a model that separates the two by contrasting record-based measures with other measures of the same diseases. The engagement factor was conserved across FinnGen, the Million Veteran Program and BioBank Japan, so it doesn't look like a quirk of one health system."
+  },
+  {
+   "t": 46.99,
+   "s": "B",
+   "text": "The interpretation result is striking. The brain enrichment of a cross-disease factor turned out to be a mixture: risk-factor pathways, plus an engagement component enriched in dorsal spinal cord neurons. So a cell type enrichment can partly reflect who gets diagnosed."
+  },
+  {
+   "t": 65.88,
+   "s": "A",
+   "text": "Next, a target validation question from the Jithesh lab, also on medRxiv. Do variants in SLC5A2, used as proxies for SGLT2 inhibition, reproduce the effects of the drugs? The authors combined Mendelian randomization, colocalization and tissue expression look-ups."
+  },
+  {
+   "t": 85.01,
+   "s": "B",
+   "text": "And they often don't. Variants proxying lower HbA1c were linked to higher blood pressure, not lower. The HbA1c signal and the blood expression signal also appeared to have distinct causal variants."
+  },
+  {
+   "t": 100.1,
+   "s": "A",
+   "text": "Signals shared with neighbouring genes, and opposite directions in kidney and blood, further limit attribution to SLC5A2. A variant near a drug target isn't automatically a good instrument for the drug."
+  },
+  {
+   "t": 113.14,
+   "s": "B",
+   "text": "Colocalization is also stress-tested in PLoS One by the Lu lab, using 51 gene-tissue pairs for heart failure in GTEx fat and skeletal muscle. Seven colocalized in HERMES, but only PSRC1 in skeletal muscle survived a stricter prior and the multi-signal analysis. None of the seven reached the threshold in FinnGen."
+  },
+  {
+   "t": 137.68,
+   "s": "A",
+   "text": "Finally, a medRxiv preprint from the Hansen lab used single-cell multi-omics of liver biopsies, and found that subpopulations of regenerative hepatocytes and activated stellate cells selectively mediate type 2 diabetes genetic risk in patients with fibrosis."
+  },
+  {
+   "t": 156.42,
+   "s": "B",
+   "text": "Three of these four are preprints, so treat them as provisional. The takeaway: before naming a gene or cell type, check what the phenotype really measures, and whether the signal survives other priors, tissues and cohorts."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Single-cell multi-omics reveal liver fibrosis-dependent genetic risk for diabetes mellitus",
+     "authors": "Laura Maarit Pikkupeura et al.",
+     "source": "medRxiv",
+     "date": "2026-12-29",
+     "url": "https://doi.org/10.64898/2026.12.28.26371618",
+     "start": 137.7
+    },
+    {
+     "title": "From disease liability to diagnosis liability: an expanded view of electronic health record genetics",
+     "authors": "Yazheng Di and Na Cai",
+     "source": "medRxiv",
+     "date": "2026-12-29",
+     "url": "https://doi.org/10.64898/2026.12.28.26371650",
+     "start": 16.1
+    },
+    {
+     "title": "Dissecting genetic and pharmacological discordance at the SLC5A2 locus: implications for drug-target validation",
+     "authors": "Nismabi Nisamudheen et al.",
+     "source": "medRxiv",
+     "date": "2026-12-29",
+     "url": "https://doi.org/10.64898/2026.12.28.26371597",
+     "start": 65.9
+    },
+    {
+     "title": "Sensitivity and independent replication of adipose and skeletal muscle regulatory colocalization signals for heart failure",
+     "authors": "Yuan Liu et al.",
+     "source": "PLoS One",
+     "date": "2026",
+     "url": "https://doi.org/10.1371/journal.pone.0359494",
+     "start": 113.1
+    }
+   ]
+  }
+ ]
+}
