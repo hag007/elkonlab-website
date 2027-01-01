@@ -1,0 +1,150 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "0957336b-6813-3947-9610-660812c7e755",
+  "206b244b-b2c9-3283-af2a-d89f41b850ec",
+  "4009b2ef-04a4-3aed-bea1-95f177b508b1",
+  "49bd403c-5bcb-3ebc-9c3e-81c95377046f",
+  "7cf83f2f-497a-33f3-9f5d-426f535c8d89",
+  "8a2db41c-fe8b-3645-8e3c-8865b711edf0",
+  "93d6541b-9177-38ae-bf10-78a0870a02ad",
+  "a4196ee1-aeee-3b51-8932-07efda387c5b"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2027-01-01",
+ "title": "Bioinformatics tools & pipelines · Friday, January 1",
+ "seconds": 174.8,
+ "drive": "https://drive.google.com/open?id=1UbmhoYN97L8rOOOgcyBF_yj3Vkbf2fw2",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Friday, January 1."
+  },
+  {
+   "t": 7.67,
+   "s": "A",
+   "text": "Let's turn to bioinformatics tools and pipelines, where all but one of today's papers are preprints. We'll start with READs, from the Giunta lab on bioRxiv, which tackles repetitive DNA."
+  },
+  {
+   "t": 19.58,
+   "s": "B",
+   "text": "Repeat reads map to many places, so they are often left out. This pipeline handles multimapping reads and measures repeat enrichment in short-read data, giving more than 96 percent of aligned reads a unique annotation label."
+  },
+  {
+   "t": 35.85,
+   "s": "A",
+   "text": "On public datasets, it pointed to two human satellites, HSat1A and HSat1B, as DNA damage hotspots with opposite repair dynamics. I'd want independent experiments on that, since a unique label is not the same as a unique genomic position."
+  },
+  {
+   "t": 52.77,
+   "s": "B",
+   "text": "Next, AnnoTuneAgent, from the Li lab on bioRxiv, annotates single-cell clusters with a small local language model. It escalates selectively to the cloud, and logs why each cluster was named, left open or escalated."
+  },
+  {
+   "t": 68.91,
+   "s": "A",
+   "text": "On 16 held-out datasets, the offline version named about 66 percent of clusters, with about 90 percent ontology-compatible precision. So roughly a third stayed unnamed, and compatible may not mean the finest cell type."
+  },
+  {
+   "t": 83.92,
+   "s": "B",
+   "text": "The Yang lab's bioRxiv preprint shares that audit trail idea. It links genomic positions to regulatory elements and target genes by pairing an interval index, genogrove, with an AI agent, canopy, that turns plain questions into sandboxed, recorded programs."
+  },
+  {
+   "t": 103.38,
+   "s": "A",
+   "text": "Overlap queries at 100,000 intervals took at most about twice as long as the fastest tool tested. That speaks to speed, though, not to whether the agent's biological answers are right."
+  },
+  {
+   "t": 115.4,
+   "s": "B",
+   "text": "Also on bioRxiv, CoreEnrich from the Mesirov lab uses embedded language models to write reports on gene set enrichment results. Modern Tree View, from the Zhao lab, turns manual tree edits into runnable R code."
+  },
+  {
+   "t": 131.75,
+   "s": "A",
+   "text": "The Martens lab's AOP-Wiki dashboard, another bioRxiv preprint, shows that 35 percent of 209 adverse outcome pathways changed their key events between 2018 and 2026, so report your release. On medRxiv, Coronavirus GenBrowser 2.0 streams only the visible part of enormous viral trees."
+  },
+  {
+   "t": 155.59,
+   "s": "B",
+   "text": "And in The Plant Genome, the Sinha lab's HapGUI combines GWAS and haplotype analysis for breeders, identifying 48 rice genes with superior haplotypes. The takeaway: convenient tools are most useful when they also record how each answer was reached."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "Modern Tree View: a script-GUI hybrid workflow with many alternative layouts for interactive phylogenetic and clustering tree visualization",
+     "authors": "D. Yu et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.27.776856",
+     "start": 115.4
+    },
+    {
+     "title": "CoreEnrich: A Local LLM-Assisted Tool for Interpreting GSEA Results",
+     "authors": "A. S. Castanza et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.28.774338",
+     "start": 115.4
+    },
+    {
+     "title": "AOP-Wiki RDF Dashboard: following the AOP-Wiki across releases with transparent SPARQL queries",
+     "authors": "M. Martens",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.28.777156",
+     "start": 131.8
+    },
+    {
+     "title": "AnnoTuneAgent: reliable local-first cell-type annotation with selective cloud escalation",
+     "authors": "Z. Li et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.29.777346",
+     "start": 52.8
+    },
+    {
+     "title": "An agentic AI system for reproducible multi-omics-based discovery",
+     "authors": "R. A. Schaefer et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.28.777166",
+     "start": 83.9
+    },
+    {
+     "title": "Repeat Enrichment Analysis of sequencing Datasets (READs) identifies transcription and repair dynamics of human satellites",
+     "authors": "V. Marselli et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.26.776836",
+     "start": 7.7
+    },
+    {
+     "title": "CGB 2.0: an interactive framework for ultra-large mutation-annotated time trees",
+     "authors": "D. Yu et al.",
+     "source": "medRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.29.26371662"
+    },
+    {
+     "title": "Mining genebank resources for elite haplotypes in crops using HapGUI",
+     "authors": "Niranjani Gnanapragasam et al.",
+     "source": "The Plant Genome",
+     "date": "2026",
+     "url": "https://doi.org/10.1002/tpg2.70364",
+     "start": 155.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "13cc7be5-5ed0-3ba4-bb61-428c89ebb604",
+  "49ce96de-5195-3a0b-a9e0-3e94edd3794e",
+  "54df0a07-e7b0-3f3c-abce-827fcd5bcd6e",
+  "6cdc30d7-2165-3948-b87c-e94c64d0d47e",
+  "833b4342-3cb6-38d8-b29b-1c4831d3fc48",
+  "a2458dbf-745e-3482-b8b4-ef231083fb99",
+  "e7336307-7a0c-3f60-b6d5-c245818d23d0"
+ ],
+ "topic": "Non-coding variant effect prediction",
+ "slug": "non-coding-variant-effect-prediction",
+ "date": "2027-01-01",
+ "title": "Non-coding variant effect prediction · Friday, January 1",
+ "seconds": 185.6,
+ "drive": "https://drive.google.com/open?id=1rwmyIapZIwC8KSfUT3NIzMrpTC7f0N0S",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Non-coding variant effect prediction, for Friday, January 1."
+  },
+  {
+   "t": 7.44,
+   "s": "A",
+   "text": "Let's turn to non-coding variant effect prediction, with seven new preprints. First, GeneLACE, from the Cao lab on bioRxiv, tackles a known weak spot: sequence models struggle to predict how expression differs between people for genes they weren't trained on."
+  },
+  {
+   "t": 23.51,
+   "s": "B",
+   "text": "GeneLACE learns one rule, shared across genes, for weighting cis variants. It uses personal sequence embeddings, local linkage disequilibrium and regulatory annotations. It beat six sequence-based models in GEUVADIS, and kept its lead in the independent MAGE cohort."
+  },
+  {
+   "t": 42.02,
+   "s": "A",
+   "text": "That replication is reassuring, but the test genes were chosen for being genetically predictable, so we can't assume the same performance genome-wide."
+  },
+  {
+   "t": 51.33,
+   "s": "B",
+   "text": "From differences between people to differences between species. The Pollen lab, also on bioRxiv, asks how sequence changes on the human lineage altered neuronal activity responses. They fine-tuned a sequence-to-function model on single-nucleus accessibility and expression from co-cultured human and macaque cortical cells."
+  },
+  {
+   "t": 74.46,
+   "s": "A",
+   "text": "The model reproduced measured species differences and nominated 890 candidate human-divergent, activity-regulated elements. AP-1 motif changes explained the largest share of predicted variant effects, while CRE motif gains were tied to earlier chromatin opening. Reporter assays supported selected elements, so most of that list is still candidates."
+  },
+  {
+   "t": 98.6,
+   "s": "B",
+   "text": "Closer to the clinic, the Motameny lab, on medRxiv, built an atlas of about 6.7 million single-nucleotide variants in the DMD gene, combining protein stability and splicing predictions. At a cutoff of 0.2, OpenSpliceAI detected 6 of 13 RNA-validated intronic variants, against 12 of 13 for SpliceAI and Pangolin."
+  },
+  {
+   "t": 125.91,
+   "s": "A",
+   "text": "Thirteen variants is tiny, but the authors' warning is practical: score cutoffs don't transfer between splicing models."
+  },
+  {
+   "t": 133.6,
+   "s": "B",
+   "text": "Quickly, on bioRxiv, the Hakonarson lab found that AlphaGenome predicts higher sensitivity at true transcription start sites and splice donors than at matched controls. And EvoLoop uses researcher-steered AI coding agents to build regulatory models, with many architectures performing about equally well."
+  },
+  {
+   "t": 155.99,
+   "s": "A",
+   "text": "There are also two DNA language model families: FishNALM for fish genomes, from the Xia lab on bioRxiv, and FunDLM for fungi, from the Liu lab on Research Square, though FunDLM's reported variant tests are on coding changes."
+  },
+  {
+   "t": 172.42,
+   "s": "B",
+   "text": "The takeaway: these models are reaching new genes, species and clinical questions, but how far to trust a score still depends on the genes, cutoffs and validation behind it."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Non-coding variant effect prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/non-coding-variant-effect-prediction/papers.html",
+   "papers": [
+    {
+     "title": "GeneLACE predicts inter-individual expression variation at held-out genes by modeling local linkage disequilibrium",
+     "authors": "Zongyong Hu et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.30.777298",
+     "start": 7.4
+    },
+    {
+     "title": "FishNALM: A Family of DNA Language Models for Economically Important Fish Genomics",
+     "authors": "Bo Wang et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.30.777456",
+     "start": 156.0
+    },
+    {
+     "title": "AlphaGenome-Predicted Molecular Sensitivity Characterizes Human Gene Architecture Beyond Sequence Composition and Evolutionary Conservation",
+     "authors": "Hui-Qi Qu and Hakon Hakonarson",
+     "source": "bioRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.30.777617",
+     "start": 133.6
+    },
+    {
+     "title": "FunDLM: A Foundation DNA Language Model for Fungi",
+     "authors": "Nikesh Gyawali et al.",
+     "source": "Research Square",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.21203/rs.3.rs-11887310/v1",
+     "start": 156.0
+    },
+    {
+     "title": "Automating model development for scientific investigation",
+     "authors": "Peter Koo and Koo Lab",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.23.776578"
+    },
+    {
+     "title": "Evolution of activity-dependent regulatory grammar in human cortical neurons",
+     "authors": "Jenelle L. Wallace et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.27.776887",
+     "start": 51.3
+    },
+    {
+     "title": "Domain-Matched Structural Templates and Cross-Model Splicing Audits Resolve Pitfalls in DMD Variant Triage Across a 6.73-Million-SNV Atlas",
+     "authors": "Sebahattin Cirak et al.",
+     "source": "medRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.30.26371754",
+     "start": 98.6
+    }
+   ]
+  }
+ ]
+}

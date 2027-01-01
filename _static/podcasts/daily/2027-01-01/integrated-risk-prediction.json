@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "e3dff4c9-4dae-32f4-96e6-19cc9dbd74e2"
+ ],
+ "topic": "Integrated risk prediction",
+ "slug": "integrated-risk-prediction",
+ "date": "2027-01-01",
+ "title": "Integrated risk prediction · Friday, January 1",
+ "seconds": 113.7,
+ "drive": "https://drive.google.com/open?id=1DscBrP4yb5Uy9NXhzwjTvj0PMLSOFaBI",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Integrated risk prediction, for Friday, January 1."
+  },
+  {
+   "t": 6.86,
+   "s": "A",
+   "text": "Let's turn to Integrated risk prediction. There is one new paper, a medRxiv preprint from the Ngeow lab, and it asks a practical question: can a single sequencing assay capture both the polygenic and the rare-variant sides of breast cancer risk?"
+  },
+  {
+   "t": 22.66,
+   "s": "B",
+   "text": "The authors piloted three workflows: low-coverage whole-genome sequencing, a blended genome-exome approach, and long-read sequencing with targeted adaptive sampling. Each had to measure a polygenic score of 313 variants, plus pathogenic variants in BRCA1, BRCA2 and PALB2."
+  },
+  {
+   "t": 45.38,
+   "s": "A",
+   "text": "On the polygenic side, all three gave the same risk categories. The rare variants separated them. The long-read assay found seven of seven known pathogenic variants and the blended assay six of six, including some that low-coverage sequencing missed."
+  },
+  {
+   "t": 60.97,
+   "s": "B",
+   "text": "Those are tiny denominators, though. Perfect detection in six or seven cases still leaves a lot of uncertainty about true sensitivity, so I'd call it feasibility rather than validation."
+  },
+  {
+   "t": 73.75,
+   "s": "A",
+   "text": "They also tested the combined model in European and Asian ancestry samples from UK Biobank, and in a clinical cohort from Singapore. Combining the risk components was more sensitive than any single one, with positive net reclassification estimates."
+  },
+  {
+   "t": 90.1,
+   "s": "B",
+   "text": "Including Asian ancestry data is welcome. But higher sensitivity can come with more false positives, so I'd check specificity and calibration in each group, and remember this is not yet peer reviewed."
+  },
+  {
+   "t": 104.09,
+   "s": "A",
+   "text": "The takeaway: one assay for both polygenic and rare-variant breast cancer risk looks feasible, but it needs much larger validation."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Integrated risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/integrated-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Toward single-assay genomic profiling for combined breast cancer risk stratification",
+     "authors": "Kevin Nathanael Ramanto et al.",
+     "source": "medRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.29.26371426",
+     "start": 6.9
+    }
+   ]
+  }
+ ]
+}

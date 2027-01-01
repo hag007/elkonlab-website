@@ -1,0 +1,111 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "615620c4-561b-3509-ba98-1f050319659c",
+  "79d5907c-0a46-31fc-b8d3-d85188009148",
+  "9245b694-febe-3995-8f0e-3a3f69abac8f"
+ ],
+ "topic": "Functional interpretation of GWAS",
+ "slug": "functional-interpretation-of-gwas",
+ "date": "2027-01-01",
+ "title": "Functional interpretation of GWAS · Friday, January 1",
+ "seconds": 185.6,
+ "drive": "https://drive.google.com/open?id=1ATn4vhj4fa3M68htYUk_lv3AmOUNBCnd",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Functional interpretation of GWAS, for Friday, January 1."
+  },
+  {
+   "t": 7.52,
+   "s": "A",
+   "text": "Let's turn to Functional interpretation of GWAS. Three papers today, all asking where inherited risk acts, in joints, the cardiovascular system and the developing brain."
+  },
+  {
+   "t": 18.45,
+   "s": "B",
+   "text": "The first is from the Ouyang lab, in PLoS Computational Biology. It asks whether inherited risk can show which synovial fibroblast state matters in knee osteoarthritis. The authors tested heritability enrichment across several single-cell atlases and GWAS."
+  },
+  {
+   "t": 37.3,
+   "s": "A",
+   "text": "One state ranked first of thirteen, marked by PRG4, SOX5, ITGB8 and PCSK6. A set of 230 genes shared by two independent atlases was also nominally enriched in two GWAS."
+  },
+  {
+   "t": 52.0,
+   "s": "B",
+   "text": "Nominally is the key word. No continuous readout survived study-wide multiple-testing correction, and a similar signal appeared for type 2 diabetes, so disease specificity is open. I'd treat this state as a candidate for follow-up, not a conclusion."
+  },
+  {
+   "t": 69.72,
+   "s": "A",
+   "text": "The second paper moves from one disease to nine. It's a medRxiv preprint from the Lin lab on how the shared genetics of cardiovascular diseases is organized. The authors used genomic structural equation modeling in FinnGen, with replication in the Million Veteran Program."
+  },
+  {
+   "t": 87.2,
+   "s": "B",
+   "text": "Three correlated factors emerged: cardiac regulation, ischemic and vascular. Across them, they report 128 factor-locus associations and prioritize 54 candidate genes."
+  },
+  {
+   "t": 101.46,
+   "s": "A",
+   "text": "The biology differs by factor. Cardiac regulation maps to electrophysiology and contraction, ischemic to lipid metabolism and vascular remodeling, and vascular to immune regulation and hemostasis. Still, the factors are correlated, so they aren't cleanly separate mechanisms, and the genes remain candidates."
+  },
+  {
+   "t": 122.2,
+   "s": "B",
+   "text": "The third is also a medRxiv preprint, from the Hernandez lab, on sensory over-responsivity in childhood. It combines GWAS and functional annotation in 9,558 children from the ABCD Study."
+  },
+  {
+   "t": 137.59,
+   "s": "A",
+   "text": "SNP heritability was 0.43, with one genome-wide significant locus, on chromosome 3, and enrichment in inhibitory interneurons. Genetic correlations, and polygenic scores in a small autism cohort, also pointed to thalamic-sensorimotor connectivity."
+  },
+  {
+   "t": 156.25,
+   "s": "B",
+   "text": "That's a modest sample for a GWAS, so the single locus needs independent replication, and the small autism cohort calls for similar caution. Like the osteoarthritis study, it offers a specific cellular hypothesis to test."
+  },
+  {
+   "t": 172.19,
+   "s": "A",
+   "text": "The takeaway: genetic enrichment can narrow the search for relevant cell states and pathways, but replication, specificity checks and experiments have to turn those priorities into mechanisms."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Functional interpretation of GWAS",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/functional-interpretation-of-gwas/papers.html",
+   "papers": [
+    {
+     "title": "Heritability-informed multi-atlas mapping prioritizes a candidate synovial fibroblast state in knee osteoarthritis",
+     "authors": "Xinyu Wang et al.",
+     "source": "PLoS Computational Biology",
+     "date": "2026",
+     "url": "https://doi.org/10.1371/journal.pcbi.1015043",
+     "start": 18.4
+    },
+    {
+     "title": "Molecular and clinical heterogeneity across three shared genetic dimensions of cardiovascular disease",
+     "authors": "Y. Hu and X. Lin",
+     "source": "medRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.30.26371810",
+     "start": 69.7
+    },
+    {
+     "title": "Genetic Architecture of Childhood Sensory Over-Responsivity",
+     "authors": "L. Sportelli et al.",
+     "source": "medRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.30.26371443",
+     "start": 122.2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "149a67a3-ea4a-3809-a77d-7d54cef8999c",
+  "1d7433ca-1e14-31ce-a07b-607884ee88c6",
+  "2e337c04-9364-3b89-aab9-e25b90946d16",
+  "4cd68bb8-803b-383f-98da-e73d1c6cbcf6",
+  "7f975844-838a-3913-b33b-af25ab971e0a",
+  "b7eb1783-f51c-398f-a6c2-97b5440b6913"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2027-01-01",
+ "title": "Enhancers & 3D genome · Friday, January 1",
+ "seconds": 181.7,
+ "drive": "https://drive.google.com/open?id=1TLr7F2h1dJ-dYIq7Iahq6znq3JjXIAs3",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Friday, January 1."
+  },
+  {
+   "t": 7.27,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome. Six new papers, and a shared question: how much does genome folding actually matter for gene expression?"
+  },
+  {
+   "t": 16.84,
+   "s": "B",
+   "text": "A good place to start is a preprint from the Kumar lab on bioRxiv, asking why disrupting TADs has such variable effects on expression. They combine Hi-C and single-cell RNA-seq from a human lymphoblastoid line with polymer modelling."
+  },
+  {
+   "t": 34.59,
+   "s": "A",
+   "text": "In the model, boundary strength mainly controls communication between TADs, while TAD size sets how confined the enhancer's search is within one. So the authors see TADs as biasing distance and contact duration, not as deterministic regulatory units."
+  },
+  {
+   "t": 52.42,
+   "s": "B",
+   "text": "The caution is that this is one cell line, and the mechanism comes from a model, so it needs perturbation experiments."
+  },
+  {
+   "t": 60.23,
+   "s": "A",
+   "text": "Viral infection is a natural perturbation of sorts. A bioRxiv preprint from the Steadman lab follows host cells infected with human coronavirus 229E, using Hi-C, CUT&Tag for CTCF, RAD21 and lamin B1, and RNA-seq."
+  },
+  {
+   "t": 78.99,
+   "s": "B",
+   "text": "The global shift is large. Interchromosomal interactions rise from 8.2 to 27.6 percent, and many regions switch compartment. Yet only about 1 percent of loops change significantly, and those are preferentially linked to lasting expression differences."
+  },
+  {
+   "t": 97.8,
+   "s": "A",
+   "text": "That's still an association, so it doesn't show that the loops drive expression."
+  },
+  {
+   "t": 102.37,
+   "s": "B",
+   "text": "For enhancers in development, the Xie lab reports in Nucleic Acids Research on mouse cortex. Tcf4 associates with chromatin indirectly, with Lhx2, in progenitors, then binds DNA directly with NFI factors in neurons, activating stage-specific enhancers."
+  },
+  {
+   "t": 123.58,
+   "s": "A",
+   "text": "And they have a genetic test. Cortex-specific loss of Tcf4 disturbs chromatin landscapes and neuronal diversification, especially in layer four."
+  },
+  {
+   "t": 133.98,
+   "s": "B",
+   "text": "Briefly, three more bioRxiv preprints. The Tan lab maps contacts between chromosomes in human and monkey brains, and finds six chromosomes forming a heterochromatic core in human cerebellar granule cells, but not in monkey or mouse."
+  },
+  {
+   "t": 151.34,
+   "s": "A",
+   "text": "The Wang lab's scPRIME embeds cells, peaks and motifs together, with the best overall clustering against eight methods on ten single-cell ATAC datasets. And the Sun lab's CAFE-seq reads accessibility and transcription factor footprints at single-base resolution in plants."
+  },
+  {
+   "t": 169.56,
+   "s": "B",
+   "text": "The takeaway: genome architecture seems to tune the odds of enhancer contact, while specific loops and transcription factors may matter more than global folding."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "Three-dimensional genome structure of human and monkey brains reveals dark genome topology",
+     "authors": "Lynette Chan et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.25.776715",
+     "start": 134.0
+    },
+    {
+     "title": "Boundary Strength and Domain Scale Shape Enhancer-Promoter Communication in Three-Dimensional Genome",
+     "authors": "Swayamshree Senapati et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.24.776643",
+     "start": 16.8
+    },
+    {
+     "title": "Single-base mapping of occupancy and cooperativity across plant transcription factor families using deaminase-based CAFE-seq",
+     "authors": "Lei Li et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.27.776713",
+     "start": 151.3
+    },
+    {
+     "title": "scPRIME: path-based regulatory inference and multi-entity embedding for single-cell chromatin accessibility",
+     "authors": "Xize Du and Jianxin Wang",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.28.777128",
+     "start": 151.3
+    },
+    {
+     "title": "Multiscale chromatin remodeling and structural protein redistribution during viral infection reshape genome structure-function relationships",
+     "authors": "Cullen J.N. Roth et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.28.777168",
+     "start": 60.2
+    },
+    {
+     "title": "Indirect-to-direct chromatin engagement licenses enhancers to ensure transcriptional precision and lineage continuity",
+     "authors": "Dan Li et al.",
+     "source": "Nucleic Acids Research",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/nar/gkag1417",
+     "start": 102.4
+    }
+   ]
+  }
+ ]
+}

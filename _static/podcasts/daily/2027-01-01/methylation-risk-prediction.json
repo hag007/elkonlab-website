@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "8cf04c59-72a0-3534-81d4-46dc56fb4791"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2027-01-01",
+ "title": "Methylation risk prediction · Friday, January 1",
+ "seconds": 114.3,
+ "drive": "https://drive.google.com/open?id=1LFttoVvzEH5yq8BjbOQyX8f6QpHmzoJv",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Friday, January 1."
+  },
+  {
+   "t": 6.92,
+   "s": "A",
+   "text": "Let's turn to methylation risk prediction. There's one new paper, a medRxiv preprint from the Lan lab, on lung cancer in women who never smoked."
+  },
+  {
+   "t": 16.08,
+   "s": "B",
+   "text": "That's a useful group to study, because smoking leaves such a strong mark on blood methylation that it can drown out other signals. The question here is whether methylation measured before diagnosis is linked to later lung cancer."
+  },
+  {
+   "t": 31.19,
+   "s": "A",
+   "text": "The design is a case-control study nested in the Shanghai Women's Health Study, with 686 cases and 683 matched controls profiled on EPIC arrays. Since the blood was drawn before diagnosis, a diagnosed cancer or its treatment is less likely to explain the differences."
+  },
+  {
+   "t": 51.02,
+   "s": "B",
+   "text": "Undetected early disease could still contribute, though. The scan found 44 CpG sites at a false discovery rate below 0.05. One is at NSMF, a site previously tied to arsenic exposure, and another is at IRF4, a known lung cancer susceptibility locus."
+  },
+  {
+   "t": 72.64,
+   "s": "A",
+   "text": "So the hits touch on both environmental exposure and inherited risk, though association alone doesn't establish either mechanism. Several measures of epigenetic age acceleration also went with higher risk."
+  },
+  {
+   "t": 86.09,
+   "s": "B",
+   "text": "Some cautions. It's a preprint, the findings still need replication, and a single cohort of women in Shanghai may not transfer to other populations. We also saw no risk score or prediction accuracy reported in the summary we had."
+  },
+  {
+   "t": 102.61,
+   "s": "A",
+   "text": "The takeaway: blood methylation carries signals linked to future lung cancer in never-smoking women, but whether they can predict individual risk remains to be shown."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Pre-diagnostic blood DNA methylation signatures associated with lung cancer risk in never-smoking women",
+     "authors": "Mohammad L. Rahman et al.",
+     "source": "medRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.29.26371705",
+     "start": 6.9
+    }
+   ]
+  }
+ ]
+}

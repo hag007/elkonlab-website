@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "cef63260-12c8-3938-9416-8969da8245fe",
+  "f48b4651-13fe-3342-b6da-6ff2c3a5ba4d"
+ ],
+ "topic": "Biological network analysis",
+ "slug": "biological-network-analysis",
+ "date": "2027-01-01",
+ "title": "Biological network analysis · Friday, January 1",
+ "seconds": 147.2,
+ "drive": "https://drive.google.com/open?id=12uAAp6SNoY5i4d5_qyAlqGX8k1L8lt6g",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Biological network analysis, for Friday, January 1."
+  },
+  {
+   "t": 7.39,
+   "s": "A",
+   "text": "Let's turn to Biological network analysis. Two papers today, and both find a shared core network underneath different biological contexts."
+  },
+  {
+   "t": 16.29,
+   "s": "B",
+   "text": "The first is a bioRxiv preprint from the Brun lab, presenting a method called OBiWalk. The question is how a signal that starts at one activated protein spreads through an interaction network and ends up producing different outcomes."
+  },
+  {
+   "t": 32.43,
+   "s": "A",
+   "text": "The starting point is random walk with restart, a diffusion method many of us use to propagate signal over a network. The authors recast it as a linear program, so the weights on the protein interactions are learned from phosphoproteomic data."
+  },
+  {
+   "t": 47.48,
+   "s": "B",
+   "text": "They apply it to data collected after optogenetic activation of the kinase SRC. For two SRC-driven phenotypes, the recovered networks share a common core, surrounded by interactions specific to each condition."
+  },
+  {
+   "t": 62.66,
+   "s": "A",
+   "text": "That is appealing, because a generic interaction map doesn't tell you which edges matter in a given condition. But it is a preprint, and the example we have centers on one kinase, so I'd want to see it tested on other signaling systems."
+  },
+  {
+   "t": 76.51,
+   "s": "B",
+   "text": "The second paper moves from signaling to transcription. It's from the Nestler lab, in the Proceedings of the National Academy of Sciences, and it asks whether resilience to chronic stress involves the same gene programs in both sexes."
+  },
+  {
+   "t": 92.09,
+   "s": "A",
+   "text": "They compared four brain regions from female mice after social defeat with existing male data. Resilience programs converged between the sexes more than susceptibility programs did, most strongly in the nucleus accumbens."
+  },
+  {
+   "t": 106.5,
+   "s": "B",
+   "text": "The co-expression modules tied to resilience differed in composition between males and females, yet they shared a core. They were also preserved in human depression-associated networks."
+  },
+  {
+   "t": 118.86,
+   "s": "A",
+   "text": "Two cautions there. The male data already existed, so differences between datasets could be mixed in with sex differences. And co-expression and preservation are associations, so they don't show that the core program causes resilience."
+  },
+  {
+   "t": 132.87,
+   "s": "B",
+   "text": "The takeaway: in both studies, comparing networks across conditions separates a shared core from the context-specific parts, and that core is a natural place to look first in follow-up experiments."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Biological network analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/biological-network-analysis/papers.html",
+   "papers": [
+    {
+     "title": "OBiWalk: Learning specific signaling interaction networks from a diffusion-based model using phosphoproteomic data",
+     "authors": "Jeremie Perrin et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.24.776624",
+     "start": 16.3
+    },
+    {
+     "title": "Nucleus accumbens transcriptional networks converge on a shared program associated with stress resilience in male and female mice",
+     "authors": "Trevonn M Gyles et al.",
+     "source": "Proceedings of the National Academy of Sciences of the United States of America",
+     "date": "2027",
+     "url": "https://doi.org/10.1073/pnas.2632830124",
+     "start": 76.5
+    }
+   ]
+  }
+ ]
+}

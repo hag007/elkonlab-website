@@ -1,0 +1,92 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "749d2ef2-ecb4-3aa6-a70e-4d573a51c00b",
+  "946a9ecf-f74b-34cc-ab7a-4c2f5f3d99da"
+ ],
+ "topic": "Hearing loss genetics",
+ "slug": "hearing-loss-genetics",
+ "date": "2027-01-01",
+ "title": "Hearing loss genetics · Friday, January 1",
+ "seconds": 127.6,
+ "drive": "https://drive.google.com/open?id=1gpb3qW_-u4AM_Q9Z-eFz6u4b-O1Otpot",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Hearing loss genetics, for Friday, January 1."
+  },
+  {
+   "t": 6.6,
+   "s": "A",
+   "text": "Let's turn to hearing loss genetics, with two papers on how hair cells build and mature their sensory machinery."
+  },
+  {
+   "t": 13.39,
+   "s": "B",
+   "text": "The first is a bioRxiv preprint from the Bird lab, about myosin-15, the product of a known deafness gene. The question is how this motor protein builds condensates at the tips of stereocilia, the protrusions that detect sound."
+  },
+  {
+   "t": 29.64,
+   "s": "A",
+   "text": "The authors combined live imaging with reconstitution. They show that the motor concentrates itself at the tips until it phase-separates. Then a second protein, centrin-2, acts as a light chain on the myosin and stabilizes the resulting gel."
+  },
+  {
+   "t": 44.94,
+   "s": "B",
+   "text": "And there is a functional consequence. Disrupting the interface between the two proteins disorganizes the condensates and leads to progressive hearing loss. That ties a biophysical property to a hearing phenotype, which is often the missing step in condensate studies."
+  },
+  {
+   "t": 62.31,
+   "s": "A",
+   "text": "It has not been peer reviewed yet, though. We also only had a short summary to work from, so check the full text for how specifically the disruption affects that one interface."
+  },
+  {
+   "t": 72.16,
+   "s": "B",
+   "text": "The second paper is from the Kros lab, in PNAS. It asks what ASIC1b, a proton-gated ion channel, does in the cochlea, using ASIC1b and ASIC1 knockout mice."
+  },
+  {
+   "t": 85.12,
+   "s": "A",
+   "text": "Without ASIC1b, acid-evoked currents in immature hair cells fell by about half or more. Potassium currents did not mature normally, and neither did the ribbon synapses of inner hair cells. So the channel seems to matter for development."
+  },
+  {
+   "t": 98.76,
+   "s": "B",
+   "text": "The hearing loss was mild, and it did not progress between four and twelve weeks of age. That contrasts with the progressive loss in the myosin study. These are mouse knockouts, so the summary alone doesn't tell us whether variants in the human gene affect hearing."
+  },
+  {
+   "t": 115.49,
+   "s": "A",
+   "text": "The takeaway: disturbing hair cell development at different points, from stereocilia tips to currents and synapses, can impair hearing, but with quite different severity and time course."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Hearing loss genetics",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/hearing-loss-genetics/papers.html",
+   "papers": [
+    {
+     "title": "Centrin-2 Tunes Myosin Biomolecular Condensates in Developing Hair Cell Stereocilia",
+     "authors": "Elli Hartig et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.29.776222",
+     "start": 13.4
+    },
+    {
+     "title": "ASIC1b contributes to hair cell maturation and cochlear function",
+     "authors": "Shinya Ugawa et al.",
+     "source": "Proceedings of the National Academy of Sciences of the United States of America",
+     "date": "2027",
+     "url": "https://doi.org/10.1073/pnas.2619979124",
+     "start": 72.2
+    }
+   ]
+  }
+ ]
+}

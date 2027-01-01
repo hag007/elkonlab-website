@@ -1,0 +1,114 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "3109786d-6c05-3ba3-affe-540caacd5e82",
+  "319cfb24-2697-3715-9fc7-a9879f367bb3",
+  "798845bc-5062-3778-ae0f-78fdf0d721fd",
+  "f13704d2-364d-3396-9f94-2ad0b9b79e34"
+ ],
+ "topic": "Single-cell omics & GWAS integration",
+ "slug": "single-cell-omics-gwas-integration",
+ "date": "2027-01-01",
+ "title": "Single-cell omics & GWAS integration · Friday, January 1",
+ "seconds": 173.2,
+ "drive": "https://drive.google.com/open?id=1465xpqFZw4dMQgECIG8HRSAJYCR4UrCX",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Single-cell omics & GWAS integration, for Friday, January 1."
+  },
+  {
+   "t": 8.06,
+   "s": "A",
+   "text": "Let's turn to Single-cell omics & GWAS integration, with four new preprints. The first, from the Zhang lab on Research Square, asks whether inherited cardiovascular risk sits in fetal-like or mature regulatory elements of the heart."
+  },
+  {
+   "t": 22.92,
+   "s": "B",
+   "text": "The authors combine fetal and adult single-nucleus chromatin accessibility with stratified LD score regression, fine-mapping and enhancer-gene evidence. Atrial fibrillation heritability was enriched in mature cardiomyocyte elements, and coronary artery disease heritability in vascular cell elements."
+  },
+  {
+   "t": 45.65,
+   "s": "A",
+   "text": "And fetal-enriched cardiomyocyte elements showed no enrichment for the primary traits. That's useful when choosing a reference atlas, though a lack of enrichment doesn't rule out developmental effects at individual loci."
+  },
+  {
+   "t": 58.73,
+   "s": "B",
+   "text": "They prioritize ZFHX3 and CDKN2B as target genes, but the KCNN3 locus stayed unresolved. Experimental validation is still needed."
+  },
+  {
+   "t": 71.54,
+   "s": "A",
+   "text": "If cell state matters that much, we also need to map genetic effects along continuous states. That's the goal of SPINE, from the Li lab on bioRxiv. It tackles dynamic eQTL mapping when donors' cells are spread unevenly along a differentiation trajectory."
+  },
+  {
+   "t": 87.93,
+   "s": "B",
+   "text": "SPINE compares donors by the Wasserstein similarity of their pseudotime distributions, then feeds that into a rank-based association test. So no donor is dropped, and no shape is assumed for the genetic effect over time."
+  },
+  {
+   "t": 103.24,
+   "s": "A",
+   "text": "In simulations it was well calibrated and recovered more associations under complex dynamic regulation. In cardiomyocyte and hepatocyte differentiation data it found complementary signals, including GSTO1 and SMDT1. I'd want to see those replicated, and to know how sensitive they are to the pseudotime estimate."
+  },
+  {
+   "t": 124.64,
+   "s": "B",
+   "text": "Also on bioRxiv, LMM-eGene from the Xu lab is a linear mixed model for finding eGenes with repeated measures or related individuals, and it detected more true eGenes than FastQTL in simulations while generally running faster."
+  },
+  {
+   "t": 142.96,
+   "s": "A",
+   "text": "And Cleo, a bioRxiv pipeline from the Spivakov lab, uses single-cell multiomics and prior knowledge to link transcription factors, enhancers and target genes, with applications in monocytes and in beta cells from healthy and type 2 diabetes donors."
+  },
+  {
+   "t": 160.29,
+   "s": "B",
+   "text": "The takeaway: linking risk variants to function depends on choosing the right cell state, and on statistical models that respect how donors and cells are actually sampled."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Single-cell omics & GWAS integration",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/single-cell-omics-gwas-integration/papers.html",
+   "papers": [
+    {
+     "title": "Cleo: Reconstruction of enhancer-based gene regulatory networks from multi-sample single-cell multiomics data augmented by prior knowledge",
+     "authors": "Shvetangi Acharya et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.30.777461",
+     "start": 143.0
+    },
+    {
+     "title": "Developmental-state resolution of cardiac cis-regulatory elements shows mature-specific heritability enrichment",
+     "authors": "弛 张 and 萍 张",
+     "source": "Research Square",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.21203/rs.3.rs-12245054/v1"
+    },
+    {
+     "title": "SPINE: A scalable distribution-aware eQTL mapping statistical framework for heterogeneous cellular differentiation systems",
+     "authors": "Suvo Chatterjee et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.24.776716",
+     "start": 71.5
+    },
+    {
+     "title": "LMM-eGene: A unified and efficient linear mixed model framework for eGene identification",
+     "authors": "Junlin Zou et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-30",
+     "url": "https://doi.org/10.64898/2026.12.24.776706",
+     "start": 124.6
+    }
+   ]
+  }
+ ]
+}
