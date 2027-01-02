@@ -1,0 +1,97 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "27d8b409-8e92-394c-9980-b96e14e20aac",
+  "d69120bf-8501-3f00-a4c9-60a3312a5026"
+ ],
+ "topic": "Polygenic risk prediction",
+ "slug": "polygenic-risk-prediction",
+ "date": "2027-01-02",
+ "title": "Polygenic risk prediction · Saturday, January 2",
+ "seconds": 147.7,
+ "drive": "https://drive.google.com/open?id=17G0h-jtqTmgV_ovjLqAU4sPuEb9JsaTD",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Polygenic risk prediction, for Saturday, January 2."
+  },
+  {
+   "t": 6.99,
+   "s": "A",
+   "text": "Let's turn to Polygenic risk prediction. We have two papers, and both question an assumption behind standard linear scores."
+  },
+  {
+   "t": 14.49,
+   "s": "B",
+   "text": "The first is from the He lab, in Science Advances. It asks which variants matter for a given person, when genetic effects shift gradually with ancestry instead of differing between fixed groups."
+  },
+  {
+   "t": 27.4,
+   "s": "A",
+   "text": "Their method is called PFstatistics. It fits a Lasso model with genotype-by-ancestry interactions, and combines it with model-X knockoffs, which are synthetic variants that act as negative controls. Each person gets their own variant set, with a controlled false discovery rate."
+  },
+  {
+   "t": 44.54,
+   "s": "B",
+   "text": "They applied it to sequencing data from 51,665 ancestrally diverse participants in Alzheimer's studies. It recovered the known ancestry dependence of APOE, which is a reassuring positive control."
+  },
+  {
+   "t": 60.46,
+   "s": "A",
+   "text": "It also offers an explanation for why European-trained polygenic scores lose accuracy in other populations. I'd keep in mind that this is one disease, with one very strong locus. Weaker, more polygenic signals could be a harder test."
+  },
+  {
+   "t": 75.64,
+   "s": "B",
+   "text": "The second paper relaxes a different assumption, additivity. It's a medRxiv preprint from the Ioannidis lab, asking whether modeling interactions between variants improves on linear scores."
+  },
+  {
+   "t": 88.45,
+   "s": "A",
+   "text": "Their tool, GenomEn, trains nonlinear, tree-based models on subsets of variants, including the X chromosome, and then combines the predictions. They tested it on 20 traits in 337,129 UK Biobank participants."
+  },
+  {
+   "t": 105.29,
+   "s": "B",
+   "text": "On average it beat linear methods, and decomposing the models suggested that non-additive effects account for part of the gain. Only part, though, so I wouldn't read the whole improvement as epistasis."
+  },
+  {
+   "t": 118.97,
+   "s": "A",
+   "text": "And an average can hide differences between traits. It hasn't been peer reviewed, and our summary doesn't mention replication outside UK Biobank, so portability across ancestries is the question I'd bring from the first paper."
+  },
+  {
+   "t": 133.08,
+   "s": "B",
+   "text": "The takeaway: letting variant effects depend on ancestry, or on other variants, can reveal signal that a single fixed weight per variant may miss, but how well those gains transfer still needs testing."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Polygenic risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/polygenic-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Individual-level variable selection with false discovery rate control for genetic studies under continuous heterogeneity",
+     "authors": "Julie Fangran Wang et al.",
+     "source": "Science Advances",
+     "date": "2027",
+     "url": "https://doi.org/10.1126/sciadv.aej1766",
+     "start": 14.5
+    },
+    {
+     "title": "Biobank-scale Polygenic Risk Prediction with Nonlinear Estimators",
+     "authors": "Christophe Thomassin et al.",
+     "source": "medRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.30.26371790",
+     "start": 75.6
+    }
+   ]
+  }
+ ]
+}
