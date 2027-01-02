@@ -1,6 +1,6 @@
 # References
 
-1233 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
+1234 papers. {download}`Download all as BibTeX <_static/library/references.bib>`
 
 ## Functional interpretation of GWAS
 
@@ -111,9 +111,10 @@
 105. Z. Zeng, X. Song, M. Wang, et al.. Decoding context-dependent regulatory landscapes across cells, tissues and species. *bioRxiv*. 2026. doi: [10.64898/2026.12.21.775554](https://doi.org/10.64898/2026.12.21.775554)
 106. Yifan Zhang, Shuang Li, Chenlu Hou, et al.. Cell-type-resolved eQTL analysis identifies SESN3 as a protective T-cell signal in myasthenia gravis. *Frontiers in Immunology*. 2026. doi: [10.3389/fimmu.2026.1963865](https://doi.org/10.3389/fimmu.2026.1963865) PMID: [43225167](https://pubmed.ncbi.nlm.nih.gov/43225167/)
 107. Yujiao Zhang, Xu Yang, Shirui Li, et al.. Single-instrument Mendelian randomization of cardiac splicing tests locus overlap, not causation: a transcriptome-wide calibration study in atrial fibrillation. *medRxiv*. 2026. doi: [10.64898/2026.12.02.26369292](https://doi.org/10.64898/2026.12.02.26369292)
-108. Rijiang Zhou, Jiashun Xiao, Xianghong Hu, et al.. TACO: Leveraging Trans-Ancestry Gene Co-Regulation for Transcriptome-Wide Association Studies. *medRxiv*. 2026. doi: [10.64898/2026.12.14.26370481](https://doi.org/10.64898/2026.12.14.26370481)
-109. Huijing Zhou, Qiang Liu, Hao Yan, et al.. Multi-Omics Mendelian Randomization Prioritizes Candidate Druggable Genes for Major Depressive Disorder. *Genes, Brain and Behavior*. 2026. doi: [10.1111/gbb.70079](https://doi.org/10.1111/gbb.70079) PMID: [43004653](https://pubmed.ncbi.nlm.nih.gov/43004653/)
-110. Lingxuan Zhu, Yuchao Jiang. EPIC2: integrating single-cell chromatin accessibility with human genetics to identify trait-relevant cell types. *bioRxiv*. 2026. doi: [10.64898/2026.11.12.766196](https://doi.org/10.64898/2026.11.12.766196)
+108. Kun Zhang, Yanqing Wang. Integrative transcriptome- and proteome-wide analyses prioritize candidate genes for eczema susceptibility. *Clinical and Experimental Immunology*. 2027. doi: [10.1093/cei/uxag077](https://doi.org/10.1093/cei/uxag077) PMID: [43006830](https://pubmed.ncbi.nlm.nih.gov/43006830/)
+109. Rijiang Zhou, Jiashun Xiao, Xianghong Hu, et al.. TACO: Leveraging Trans-Ancestry Gene Co-Regulation for Transcriptome-Wide Association Studies. *medRxiv*. 2026. doi: [10.64898/2026.12.14.26370481](https://doi.org/10.64898/2026.12.14.26370481)
+110. Huijing Zhou, Qiang Liu, Hao Yan, et al.. Multi-Omics Mendelian Randomization Prioritizes Candidate Druggable Genes for Major Depressive Disorder. *Genes, Brain and Behavior*. 2026. doi: [10.1111/gbb.70079](https://doi.org/10.1111/gbb.70079) PMID: [43004653](https://pubmed.ncbi.nlm.nih.gov/43004653/)
+111. Lingxuan Zhu, Yuchao Jiang. EPIC2: integrating single-cell chromatin accessibility with human genetics to identify trait-relevant cell types. *bioRxiv*. 2026. doi: [10.64898/2026.11.12.766196](https://doi.org/10.64898/2026.11.12.766196)
 
 ## Non-coding variant effect prediction
 
