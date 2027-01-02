@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "64147ed6-6f22-32e7-95d4-f2d743ff4672"
+ ],
+ "topic": "Methylation risk prediction",
+ "slug": "methylation-risk-prediction",
+ "date": "2027-01-02",
+ "title": "Methylation risk prediction · Saturday, January 2",
+ "seconds": 113.0,
+ "drive": "https://drive.google.com/open?id=1oIZpYLPw8FiXWKdkQVszfzrg4m8Yciug",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Methylation risk prediction, for Saturday, January 2."
+  },
+  {
+   "t": 6.97,
+   "s": "A",
+   "text": "Let's turn to methylation risk prediction. There is one new paper, from the Sesso lab in the Journal of the National Cancer Institute, and it asks whether blood DNA methylation can capture smoking history, and its health risk, better than self-report."
+  },
+  {
+   "t": 22.38,
+   "s": "B",
+   "text": "The authors built methylation predictors for two quantities, pack-years and years since quitting. They used 10,571 older male physicians in the US, with 1,327 participants from COSMOS and VITAL for external validation."
+  },
+  {
+   "t": 41.16,
+   "s": "A",
+   "text": "The predictors tracked the reported values reasonably well. Correlations were about 0.70 to 0.77 for pack-years, and 0.66 to 0.69 for years since quitting."
+  },
+  {
+   "t": 54.95,
+   "s": "B",
+   "text": "The mortality result is the more interesting part, because it was independent of self-report. Per standard deviation, the hazard ratio for all-cause mortality was 1.21 for predicted pack-years, and 0.76 for predicted years since quitting."
+  },
+  {
+   "t": 73.35,
+   "s": "A",
+   "text": "And a predicted exposure of 10 or more pack-years went with higher mortality whatever smoking status people stated. So the methylation signal adds information that the questionnaire misses."
+  },
+  {
+   "t": 84.79,
+   "s": "B",
+   "text": "I would be careful about generalizing, though. Older male physicians are a narrow group, and the authors themselves call for replication in more diverse populations. These are also associations, so they don't show that methylation itself drives the risk."
+  },
+  {
+   "t": 101.66,
+   "s": "A",
+   "text": "The takeaway: blood methylation can act as a record of smoking that complements self-report for mortality risk, but it still needs testing in broader populations."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Methylation risk prediction",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/methylation-risk-prediction/papers.html",
+   "papers": [
+    {
+     "title": "Smoking and cessation, DNA methylation, and mortality",
+     "authors": "Sidong Li et al.",
+     "source": "Journal of the National Cancer Institute",
+     "date": "2026",
+     "url": "https://doi.org/10.1093/jnci/djag513",
+     "start": 7.0
+    }
+   ]
+  }
+ ]
+}

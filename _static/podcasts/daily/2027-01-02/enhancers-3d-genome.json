@@ -1,0 +1,102 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "5f2c1d60-0371-37f5-9b10-ffc06ce6eaec",
+  "97ecba9a-a3b4-3fc6-8eae-204ac66cb5e0"
+ ],
+ "topic": "Enhancers & 3D genome",
+ "slug": "enhancers-3d-genome",
+ "date": "2027-01-02",
+ "title": "Enhancers & 3D genome · Saturday, January 2",
+ "seconds": 145.9,
+ "drive": "https://drive.google.com/open?id=1-zxVJ4badZab-dsQ0m13i492DoZLnyC7",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Enhancers & 3D genome, for Saturday, January 2."
+  },
+  {
+   "t": 7.31,
+   "s": "A",
+   "text": "Let's turn to Enhancers and 3D genome. Two papers today, and both ask how tightly chromatin contacts are tied to regulatory activity."
+  },
+  {
+   "t": 16.34,
+   "s": "B",
+   "text": "The first comes from the Bickmore lab, in Molecular Cell. The question is how cohesin-driven loop extrusion affects activation by distant enhancers, and the authors tested it with synthetic activators in mouse embryonic stem cells."
+  },
+  {
+   "t": 32.59,
+   "s": "A",
+   "text": "They slowed extrusion through loss of NIPBL, and long-range activation weakened in a dose-dependent way. Perturbing BRD4 also altered distal activation, but without changing chromatin contacts. So contact and activation can be tuned separately."
+  },
+  {
+   "t": 48.87,
+   "s": "B",
+   "text": "They also activated two sites together and got more than additive output. A nonlinear response model predicted that behavior across site combinations and cohesin perturbations, which is a useful test of the idea."
+  },
+  {
+   "t": 63.54,
+   "s": "A",
+   "text": "The caution is that these are synthetic activators in one cell type. That gives clean control, but native enhancers may not follow the same rules."
+  },
+  {
+   "t": 72.48,
+   "s": "B",
+   "text": "The second paper moves to a changing cell identity. It's a bioRxiv preprint from the Hodgkinson lab, using Micro-C to map 3D genome changes as fibroblasts are directly converted to cardiomyocytes, alongside expression, accessibility, nucleosome and ChIP-seq data."
+  },
+  {
+   "t": 93.87,
+   "s": "A",
+   "text": "The main finding is about order. New loops and domain boundaries arise at sites that were already active and accessible before the change, so the architecture seems to build on an existing landscape."
+  },
+  {
+   "t": 105.91,
+   "s": "B",
+   "text": "Then they knocked down PurB. Many loops and boundaries were lost, but the underlying chromatin features stayed intact, which suggests the two layers are controlled separately."
+  },
+  {
+   "t": 117.57,
+   "s": "A",
+   "text": "That echoes the first paper, where BRD4 perturbation changed activation and left contacts alone. Here, contacts change and the local chromatin state stays."
+  },
+  {
+   "t": 128.41,
+   "s": "B",
+   "text": "It hasn't been peer reviewed, though, and it's one conversion system, so I'd want to see whether the pattern holds in others."
+  },
+  {
+   "t": 136.27,
+   "s": "A",
+   "text": "The takeaway: 3D contacts and chromatin activity work together, but each can be perturbed without the other, so it's worth measuring both."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Enhancers & 3D genome",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/enhancers-3d-genome/papers.html",
+   "papers": [
+    {
+     "title": "Loop extrusion dynamics and cooperative activation independently regulate enhancer-driven transcription",
+     "authors": "Elias T Friman et al.",
+     "source": "Molecular Cell",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.molcel.2026.12.014",
+     "start": 16.3
+    },
+    {
+     "title": "3D genome remodeling during reprogramming occurs within a pre-existing chromatin landscape",
+     "authors": "Iqra Anwar et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.31.777690",
+     "start": 72.5
+    }
+   ]
+  }
+ ]
+}

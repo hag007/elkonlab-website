@@ -1,0 +1,111 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "086a04ba-ee05-3723-886c-e77616a9fc8f",
+  "240eac2b-6215-3b8e-9629-4d90858263e3",
+  "740b5f31-2bb9-3bf2-8a09-503198406943"
+ ],
+ "topic": "Biological network analysis",
+ "slug": "biological-network-analysis",
+ "date": "2027-01-02",
+ "title": "Biological network analysis · Saturday, January 2",
+ "seconds": 165.6,
+ "drive": "https://drive.google.com/open?id=1ccUkFW_ReVzTg_EXj8UrSJ5A87OrbQqW",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Biological network analysis, for Saturday, January 2."
+  },
+  {
+   "t": 7.42,
+   "s": "A",
+   "text": "Let's turn to Biological network analysis. Three papers today, and two of them ask the same thing: when is a co-expression module real, and not an artifact of one dataset or one threshold?"
+  },
+  {
+   "t": 19.48,
+   "s": "B",
+   "text": "The first is from the Gültas lab, in PLoS One, on bovine mastitis. Studies of this disease differ in pathogen and design, so the authors combined a meta-analysis of three RNA-seq datasets with consensus WGCNA to find shared modules."
+  },
+  {
+   "t": 38.67,
+   "s": "A",
+   "text": "Out of 32 modules, an immune module went up with disease and a lipid-metabolism module went down. Both held up when each dataset was left out in turn."
+  },
+  {
+   "t": 48.41,
+   "s": "B",
+   "text": "They also proposed upstream regulators of the immune module, including MAX, SP1 and IRF1. Those are computational candidates that still need experimental testing, and three datasets is a small base."
+  },
+  {
+   "t": 63.63,
+   "s": "A",
+   "text": "The second paper tackles the threshold problem directly. CoreSpan, a bioRxiv preprint from the Nam lab, looks for gene groups that stay connected over a range of correlation cutoffs."
+  },
+  {
+   "t": 75.24,
+   "s": "B",
+   "text": "In two human fetal intestine sections, its top two modules separated annotated cell populations more clearly than hdWGCNA and Smoothie. In midbrain organoids, its edge rankings agreed better between discovery and held-out samples than those of hdWGCNA and CS-CORE."
+  },
+  {
+   "t": 97.63,
+   "s": "A",
+   "text": "The held-out comparison is the useful part, because it tests reproducibility. But it's a narrow benchmark, and it's not yet peer reviewed."
+  },
+  {
+   "t": 105.78,
+   "s": "B",
+   "text": "The third paper starts from known interactions instead. The Haque lab, in Biochim Biophys Acta Molecular Basis of Disease, asked which genes link hypoxia and nitric oxide signalling in acute myocardial infarction. They ranked 259 curated genes in a STRING network."
+  },
+  {
+   "t": 126.36,
+   "s": "A",
+   "text": "Ten genes were prioritized and checked in expression data, where changes varied by gene, time and tissue. A GWAS Catalog screen found direct coronary disease or infarction associations involving NOS3 and BCL2."
+  },
+  {
+   "t": 142.18,
+   "s": "B",
+   "text": "One caution: a curated list can favor well-studied genes, and the work is entirely computational. So the genetic support is encouraging, but it doesn't establish a mechanism."
+  },
+  {
+   "t": 154.45,
+   "s": "A",
+   "text": "The takeaway: networks are good at prioritizing genes, but trust grows when the result survives new datasets, new cutoffs and, eventually, experiments."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Biological network analysis",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/biological-network-analysis/papers.html",
+   "papers": [
+    {
+     "title": "Integrated transcriptomic meta-analysis and consensus co-expression networks reveal reproducible immune gene modules and candidate master regulators in bovine mastitis",
+     "authors": "Muhammad Jawad et al.",
+     "source": "PLoS One",
+     "date": "2026",
+     "url": "https://doi.org/10.1371/journal.pone.0364674",
+     "start": 19.5
+    },
+    {
+     "title": "CoreSpan: persistence-based selection of edge-preserving co-expression modules in single-cell and spatial transcriptomes",
+     "authors": "GeunTae Im and Dougu Nam",
+     "source": "bioRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.30.777670",
+     "start": 63.6
+    },
+    {
+     "title": "Network-based molecular representation of hypoxia-nitric oxide crosstalk identifies multi-target regulators and therapeutic nodes in acute myocardial infarction",
+     "authors": "Ghulam Mehdi Dar et al.",
+     "source": "Biochim Biophys Acta Mol Basis Dis",
+     "date": "2026",
+     "url": "https://doi.org/10.1016/j.bbadis.2026.168578",
+     "start": 105.8
+    }
+   ]
+  }
+ ]
+}
