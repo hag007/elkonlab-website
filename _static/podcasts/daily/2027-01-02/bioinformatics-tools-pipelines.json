@@ -1,0 +1,143 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "25aa2bba-c54f-394a-8214-5e22f1c26cac",
+  "4c1d8e99-7616-373e-9bf6-28521da861be",
+  "59894089-dc25-3f45-a531-3c08c59ba1b1",
+  "a8880b97-954e-3200-b51b-7b51cc5d1d91",
+  "bca5b3ec-629f-306d-95c2-cad9c9983fe2",
+  "d02bf522-1bf5-33b1-ba87-c70b4853aafa"
+ ],
+ "topic": "Bioinformatics tools & pipelines",
+ "slug": "bioinformatics-tools-pipelines",
+ "date": "2027-01-02",
+ "title": "Bioinformatics tools & pipelines · Saturday, January 2",
+ "seconds": 173.0,
+ "drive": "https://drive.google.com/open?id=1F7yMvstOrZQQOId2ShdNieYLo-yLRZXl",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Bioinformatics tools & pipelines, for Saturday, January 2."
+  },
+  {
+   "t": 7.69,
+   "s": "A",
+   "text": "Let's turn to Bioinformatics tools and pipelines. The common thread today is speed, and we start with RustScenic, a bioRxiv preprint from the Huang lab."
+  },
+  {
+   "t": 17.62,
+   "s": "B",
+   "text": "SCENIC infers transcription factor networks from single-cell RNA data, and it gets heavy at atlas scale. RustScenic is a compiled version of that workflow. On 1.31 million mouse brain cells it took 43 minutes and 7 gigabytes of memory, against 180 minutes and 119 gigabytes for pySCENIC."
+  },
+  {
+   "t": 40.65,
+   "s": "A",
+   "text": "The benchmarking also exposed a silent problem. With scikit-learn 1.3 or later, the GRNBoost2 step stops training too early, which lowers agreement between repeat runs."
+  },
+  {
+   "t": 52.03,
+   "s": "B",
+   "text": "So if you run SCENIC, check your environment. The authors advise recording the library version and the tree counts."
+  },
+  {
+   "t": 59.52,
+   "s": "A",
+   "text": "Next is Skope, from the Loman lab, also on bioRxiv. It asks whether a genome or metagenome contains given target sequences, by streaming the reads and sampling evenly spaced k-mers called open syncmers."
+  },
+  {
+   "t": 73.48,
+   "s": "B",
+   "text": "At matched sampling density, that halved the containment error of random k-mer sampling. It also ran 4 to 14 times faster than Sylph, and over 100 times faster than Sourmash."
+  },
+  {
+   "t": 86.18,
+   "s": "A",
+   "text": "And screening 10 gigabases of long reads for respiratory viruses needed only 62 megabytes of memory. It is a preprint, though, so I'd test it on your own samples and targets first."
+  },
+  {
+   "t": 97.78,
+   "s": "B",
+   "text": "For family genetics, there is inferRecom, a Bioconductor package from the Shields lab, on bioRxiv. It locates meiotic recombination events in families with two parents and at least two children, filtering likely artifacts and phasing informative markers along whole chromosomes."
+  },
+  {
+   "t": 118.24,
+   "s": "A",
+   "text": "Family structure matters there. You need three or more children to tell which child carries the recombination."
+  },
+  {
+   "t": 124.61,
+   "s": "B",
+   "text": "Briefly, in bioRxiv preprints, CMflash from the Fukunaga lab rewrites the RNA motif finder CMfinder, running 41 times faster on an Rfam benchmark with comparable accuracy. And dbVisuals, from the Dries lab, offers interactive, database-backed views of very large spatial omics datasets."
+  },
+  {
+   "t": 148.6,
+   "s": "A",
+   "text": "Finally, X-Pro, from the Thiyagarajan lab in Acta Crystallographica Section F, is a browser tool showing how a point mutation changes a residue's contacts within a protein structure."
+  },
+  {
+   "t": 160.98,
+   "s": "B",
+   "text": "The takeaway: faster tools make larger analyses practical, but record your software versions, because a routine update can quietly change your results."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Bioinformatics tools & pipelines",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/bioinformatics-tools-pipelines/papers.html",
+   "papers": [
+    {
+     "title": "dbVisuals: interactive, database-backed visualization of spatial omics data",
+     "authors": "T. Rizvanov et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.30.777593",
+     "start": 124.6
+    },
+    {
+     "title": "Skope: streaming containment estimation using syncmers",
+     "authors": "B. Constantinides et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.30.777594",
+     "start": 59.5
+    },
+    {
+     "title": "inferRecom: a Bioconductor package for detection of meiotic recombination in nuclear families",
+     "authors": "C. F. Mahoney et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.29.775746",
+     "start": 97.8
+    },
+    {
+     "title": "X-Pro: a web-based tool for structural analysis of point mutations in protein structures",
+     "authors": "Nadimpally Sai Tharun Goud et al.",
+     "source": "Acta Crystallographica Section F: Structural Biology Communications",
+     "date": "2027-01-01",
+     "url": "https://doi.org/10.1107/s2053230x26012203",
+     "start": 148.6
+    },
+    {
+     "title": "RustScenic accelerates atlas-scale SCENIC and shows how a scikit-learn update silently truncates GRNBoost2 training",
+     "authors": "E. Kahraman et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.19.775521",
+     "start": 7.7
+    },
+    {
+     "title": "CMflash: a faster reimplementation of CMfinder for RNA structural motif discovery",
+     "authors": "T. Fukunaga",
+     "source": "bioRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.30.777523",
+     "start": 17.6
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "kind": "daily",
+ "voice": "5",
+ "version": "5",
+ "papers": [
+  "edc39e87-fecf-3bbd-b6be-d09c10fbdfd8"
+ ],
+ "topic": "Resources: Biobanks",
+ "slug": "resources-biobanks",
+ "date": "2027-01-02",
+ "title": "Resources: Biobanks · Saturday, January 2",
+ "seconds": 114.4,
+ "drive": "https://drive.google.com/open?id=1gahL8zSR3UxACrA4z7XfqE8TjFTTlNoI",
+ "transcript": [
+  {
+   "t": 0.0,
+   "s": "A",
+   "text": "This is the Paper Library daily on Resources: Biobanks, for Saturday, January 2."
+  },
+  {
+   "t": 6.86,
+   "s": "A",
+   "text": "Let's turn to Resources: Biobanks. There is one new paper, a bioRxiv preprint from the Ma lab, and it asks a practical question: if a population dataset was released only as unphased genotypes, can it still serve as a reference panel for local ancestry inference?"
+  },
+  {
+   "t": 24.55,
+   "s": "B",
+   "text": "That matters because local ancestry inference assigns each stretch of an admixed genome to a source population, and reference panels are often expected to come as phased haplotypes. Here the workflow phases the reference statistically with Beagle, then runs a tool called Lumiria on admixed genomes that stay unphased."
+  },
+  {
+   "t": 46.47,
+   "s": "A",
+   "text": "They tested it on simulated individuals with mixed CEU and YRI ancestry, so European and West African reference populations. On chromosome 1, accuracy was over 99 percent per SNP."
+  },
+  {
+   "t": 60.16,
+   "s": "B",
+   "text": "The obvious worry is phasing errors in the reference. The authors stressed that directly by adding 10,000 artificial phase switches, and accuracy only fell to 97.6 percent."
+  },
+  {
+   "t": 72.94,
+   "s": "A",
+   "text": "They also looked at real data, four ASW genomes, which are African American samples. The calls matched the main ancestry tracts from a phased pipeline."
+  },
+  {
+   "t": 83.15,
+   "s": "B",
+   "text": "Four genomes is a small check, though, and agreement with another pipeline is not the same as ground truth. The simulations also cover a two-way mixture of well-separated populations, so I would want to see closely related sources or more complex admixture before generalizing."
+  },
+  {
+   "t": 102.1,
+   "s": "A",
+   "text": "So the takeaway: genotype-only datasets may be quite usable as local ancestry references after statistical phasing, but this is an early result that needs broader testing."
+  }
+ ],
+ "chapters": [
+  {
+   "title": "Resources: Biobanks",
+   "start": 0,
+   "page": "https://hag007.github.io/elkonlab-website/topics/resources-biobanks/papers.html",
+   "papers": [
+    {
+     "title": "Enabling genotype-only local ancestry inference using statistically phased reference panels",
+     "authors": "S. Xu et al.",
+     "source": "bioRxiv",
+     "date": "2026-12-31",
+     "url": "https://doi.org/10.64898/2026.12.29.777350",
+     "start": 6.9
+    }
+   ]
+  }
+ ]
+}
